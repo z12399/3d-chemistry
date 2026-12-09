@@ -1,0 +1,2724 @@
+{
+  "generated": "2026-12-09",
+  "title": "食品微生物學名詞解釋集",
+  "intro": "名詞解釋是食品微生物學的固定題型：110、113、114、115 學年都有一大題，5 個英文名詞，每個 2–4 分、約 3 分鐘。每個名詞固定寫四句：定義、機制、食品例、與相近名詞的區別。先遮住內容自己寫，再對照；每句的依據標在旁邊。",
+  "basisText": {
+    "read": "讀到原文",
+    "secondary": "二手摘要",
+    "background": "背景知識"
+  },
+  "groups": [
+    {
+      "id": "basics",
+      "title": "基礎微生物"
+    },
+    {
+      "id": "growth",
+      "title": "微生物的生長"
+    },
+    {
+      "id": "factors",
+      "title": "影響生長的因素"
+    },
+    {
+      "id": "spoilage",
+      "title": "微生物與食品腐敗"
+    },
+    {
+      "id": "pathogens",
+      "title": "食品中的病原微生物"
+    },
+    {
+      "id": "control",
+      "title": "控制微生物的方法"
+    },
+    {
+      "id": "safety",
+      "title": "食品安全管理系統"
+    },
+    {
+      "id": "indicators",
+      "title": "指標微生物"
+    },
+    {
+      "id": "fermentation",
+      "title": "發酵、益生菌與釀酒"
+    },
+    {
+      "id": "detection",
+      "title": "檢測、純化與保存"
+    }
+  ],
+  "sources": {
+    "T1": {
+      "label": "Ibrahim SA 等，Lactic Acid Bacteria as Antimicrobial Agents，Foods 2021;10(12):3131",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8701396",
+      "how": "讀了前 100000 字：有機酸、過氧化氫、雙乙醯、reuterin、細菌素與競爭的段落。"
+    },
+    "T2": {
+      "label": "ISAPP 共識聲明：益生菌（2014）、益生質（2017）、合生元（2020）、後生元（2021）、發酵食品（2021），Nature Reviews Gastroenterology & Hepatology",
+      "url": "https://doi.org/10.1038/s41575-021-00440-6",
+      "how": "定義句引自課程「益生菌、益生質、合生元與後生元」已核對的五份聲明；此處連結為後生元聲明。"
+    },
+    "T3": {
+      "label": "FDA Inspection Guides：Sterilizing Symbols (D, Z, F)",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f",
+      "how": "課程「D 值：一級死亡、存活曲線與 D 值的求法」已核對的 D、z、F 定義。"
+    },
+    "T4": {
+      "label": "Miranda-Zamora W 等，Computational Applications for the Evaluation and Simulation of the Thermal Treatment of Canned Foods，IntechOpen 2022",
+      "url": "https://www.intechopen.com/online-first/78107",
+      "how": "讀了 12D、D＝0.21 分、F0＝2.52 分（實務取約 3 分）與 pH 4.6 界線的段落；z＝10 °C 一值該章未給，來自背景知識。"
+    },
+    "T5": {
+      "label": "JARQ 46(4):305–310 (2012)，Overview of studies on Bacillus subtilis (natto) bacteriophages",
+      "url": "https://www.jircas.go.jp/sites/default/files/publication/jarq/46-04-04_0.pdf",
+      "how": "讀了全文：納豆種菌以內生孢子懸浮液供應、接種蒸熟大豆。"
+    },
+    "T6": {
+      "label": "Sturme MHJ 等，Precision fermentation – with a focus on food safety，FAO 2025",
+      "url": "https://doi.org/10.4060/cd4448en",
+      "how": "課程「精準發酵與單細胞蛋白：生產宿主與指定成分」已核對。"
+    },
+    "T7": {
+      "label": "Detection of Thermal Sublethal Injury in E. coli via the Selective Medium Plating Technique，Frontiers in Microbiology 2016",
+      "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2016.01376/full",
+      "how": "課程「受傷細胞與 VBNC：亞致死損傷、修復與活但不可培養」已核對：選擇性培養基與非選擇性培養基的計數差。"
+    },
+    "T8": {
+      "label": "Lee 等，Bacterial composition of a competitive exclusion product…，2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9868637/",
+      "how": "課程「競爭排除」已核對。"
+    },
+    "T9": {
+      "label": "Leistner L，Basic aspects of food preservation by hurdle technology，Int J Food Microbiol 2000;55:181–186",
+      "url": "https://doi.org/10.1016/S0168-1605(00)00161-6",
+      "how": "原文未能開啟（公開副本被防護頁擋住）；定義依 Abdullahi 與 Dandago 2020 的摘要（https://doi.org/10.22146/ifnp.52552）與 OpenStax 第 9 章轉述，標為二手。"
+    },
+    "T10": {
+      "label": "OpenStax Microbiology 9.6 Media Used for Bacterial Growth；9.4 Temperature and Microbial Growth；9.1 How Microbes Grow；8.4 Fermentation",
+      "url": "https://openstax.org/books/microbiology/pages/9-6-media-used-for-bacterial-growth",
+      "how": "讀了 9.6 與 9.4 的定義句；9.1 與 8.4 為課程既有來源。"
+    },
+    "T11": {
+      "label": "FDA BAM Chapter 21A：Examination of Canned Foods（2001 年版）",
+      "url": "https://www.fda.gov/food/laboratory-methods-food/bam-chapter-21a-examination-canned-foods",
+      "how": "只讀到搜尋摘要中的腐敗類型表（硫化物腐敗：罐不膨、H₂S 被產品吸收）；全文 PDF 未讀。"
+    },
+    "T12": {
+      "label": "Gram L 等，Food spoilage—interactions between food spoilage bacteria，Int J Food Microbiol 2002;78:79–97",
+      "url": "https://orbit.dtu.dk/en/publications/food-spoilage-interactions-between-food-spoilage-bacteria/",
+      "how": "讀了摘要：metabiosis 的定義句、Pseudomonas 鐵載體、AHL 群體感應。"
+    },
+    "T13": {
+      "label": "Chacha JS 等，Revisiting Non-Thermal Food Processing and Preservation Methods，Foods 2021;10(6):1430",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234293/",
+      "how": "讀了游離輻射一節：射源、機制、劑量分類、10 kGy。"
+    },
+    "T14": {
+      "label": "Zhao X 等，Current Perspectives on Viable but Non-culturable State in Foodborne Pathogens，Frontiers in Microbiology 2017;8:580",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378802",
+      "how": "讀了前 100000 字：定義、誘導壓力、生理特徵、復甦、檢測、85 種菌。"
+    },
+    "T15": {
+      "label": "NACMCF，HACCP Principles & Application Guidelines（1997，FDA 網頁）",
+      "url": "https://www.fda.gov/food/hazard-analysis-critical-control-point-haccp/haccp-principles-application-guidelines",
+      "how": "補課第一輪讀了七原則與名詞定義。"
+    },
+    "T16": {
+      "label": "Gallagher DT 等，Structure and control of pyridoxal phosphate dependent allosteric threonine deaminase，1998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9562556/",
+      "how": "課程「產物回頭調節」已核對摘要。"
+    },
+    "T17": {
+      "label": "Japan Sake and Shochu Makers Association／NRIB，A Comprehensive Guide to Japanese Sake（2011）",
+      "url": "https://www.nrib.go.jp/English/sake/pdf/guidesse01.pdf",
+      "how": "讀了全文：酒母（shubo／seed mash）即先培養大量酵母的起始培養。"
+    },
+    "T18": {
+      "label": "El Moslamy SH，Application of Fed-Batch Fermentation Modes for Industrial Bioprocess Development，Ann Biotechnol Bioeng 2019;1(1):1001",
+      "url": "https://remedypublications.com/annals-of-biotechnology-bioengineering-abstract.php?aid=16",
+      "how": "只讀到摘要頁：饋料受最大比生長速率限制以避免基質累積；完整定義為背景知識。"
+    },
+    "W1-1": {
+      "label": "OpenStax Microbiology 3.3 Unique Characteristics of Prokaryotic Cells",
+      "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+      "how": "讀了原核細胞無核膜、肽聚醣（NAG–NAM 與胜肽橋）、陽性與陰性細胞壁、LPS（lipid A、核心多醣、O 側鏈，內毒素）、內生孢子（鈣與吡啶二羧酸，Bacillus、Clostridium）與質體的段落。"
+    },
+    "W1-2": {
+      "label": "OpenStax Microbiology 9.1 How Microbes Grow",
+      "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+      "how": "讀了遲滯期菌數不變、世代時間、CFU/mL 與 30–300 菌落、批次培養與恆化器、生物膜 EPS（占乾重 50–90%）、群體感應（陰性菌 AHL、陽性菌短胜肽）的段落。"
+    },
+    "W1-3": {
+      "label": "OpenStax Microbiology 6.2 The Viral Life Cycle",
+      "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+      "how": "讀了噬菌體裂解循環五階段、溶原循環、原噬菌體、誘導、溫和噬菌體與兩種轉導的段落。"
+    },
+    "W1-4": {
+      "label": "OpenStax Microbiology 11.7 Gene Regulation: Operon Theory",
+      "url": "https://openstax.org/books/microbiology/pages/11-7-gene-regulation-operon-theory",
+      "how": "讀了操縱組、lac 阻遏蛋白與異乳糖、cAMP–CAP、分解物抑制與二次生長的段落。"
+    },
+    "W1-5": {
+      "label": "OpenStax Microbiology 9.2 Oxygen Requirements for Microbial Growth",
+      "url": "https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth",
+      "how": "讀了兼性厭氧菌（葡萄球菌、腸桿菌科）、微需氧菌（約 1–10% O₂，Campylobacter）與耐氧厭氧菌的段落。"
+    },
+    "W1-6": {
+      "label": "OpenStax Microbiology 11.6 How Asexual Prokaryotes Achieve Genetic Diversity",
+      "url": "https://openstax.org/books/microbiology/pages/11-6-how-asexual-prokaryotes-achieve-genetic-diversity",
+      "how": "讀了轉形與勝任狀態、一般性與特殊性轉導、接合（F 質體、F 線毛，F⁻ 變 F⁺）的段落。"
+    },
+    "W1-7": {
+      "label": "OpenStax Microbiology 2.4 Staining Microscopic Specimens",
+      "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+      "how": "讀了革蘭氏染色四步（結晶紫、碘、酒精、番紅）與陽性菌保留染料原因的段落。"
+    },
+    "W1-8": {
+      "label": "OpenStax Microbiology 4.6 Archaea",
+      "url": "https://openstax.org/books/microbiology/pages/4-6-archaea",
+      "how": "讀了古菌細胞壁無肽聚醣（假肽聚醣）、醚鍵與分支異戊二烯膜脂、極端環境與產甲烷菌、未知致病古菌的段落。"
+    },
+    "W1-9": {
+      "label": "Wikipedia：Crabtree effect",
+      "url": "https://en.wikipedia.org/wiki/Crabtree_effect",
+      "how": "讀了 S. cerevisiae 在有氧、高葡萄糖下產乙醇與約 150 mg/L 臨界值的段落；與課程「呼吸與發酵：電子最後交給誰」數字一致。"
+    },
+    "W1-10": {
+      "label": "Wikipedia：Pasteur effect",
+      "url": "https://en.wikipedia.org/wiki/Pasteur_effect",
+      "how": "讀了氧抑制發酵、ATP 與檸檬酸異位抑制磷酸果糖激酶的段落。"
+    },
+    "W2-1": {
+      "label": "OpenStax Microbiology 9.5 Other Environmental Conditions that Affect Growth",
+      "url": "https://openstax.org/books/microbiology/pages/9-5-other-environmental-conditions-that-affect-growth",
+      "how": "讀了水活性、嗜鹽菌與耐鹽菌（需要 vs 耐受高鹽，海水約 3.5%）、Halobacterium 累積 K⁺ 的段落。"
+    },
+    "W2-2": {
+      "label": "OpenStax Microbiology 9.4 Temperature and Microbial Growth",
+      "url": "https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth",
+      "how": "讀了嗜溫菌最適約 20–45 °C、嗜熱菌最適 50–80 °C 且室溫不增殖、超嗜熱菌 80–110 °C 的段落。"
+    },
+    "W2-3": {
+      "label": "Capozzi V 等，Bacterial Stressors in Minimally Processed Food，Int J Mol Sci 2009;10(7):3076–3105",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2738913",
+      "how": "讀了前 100000 字：交叉保護的定義與酸適應後耐熱耐鹽的例子、熱休克蛋白（DnaK、GroEL 等伴護蛋白與 Clp、Lon 蛋白酶）、冷休克蛋白 CspA、RpoS 與 σB、相容溶質（甘胺酸甜菜鹼、海藻糖、脯胺酸）的段落。"
+    },
+    "W2-4": {
+      "label": "Stevenson A 等，Water-, pH- and temperature relations of germination for the extreme xerophiles Xeromyces bisporus, Aspergillus penicillioides and Eurotium halophilicum，Microbial Biotechnology 2017;10(2):330–340",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5328819",
+      "how": "讀了 X. bisporus 在 0.637 水活性仍可萌發、孢子含高量甘油作為壓力保護物的段落。"
+    },
+    "W2-5": {
+      "label": "Mireles DeWitt CA 等，Modified Atmosphere Systems and Shelf Life Extension of Fish and Fishery Products，Foods 2016;5(3):48",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5302388",
+      "how": "讀了前 100000 字：MAP 定義、CO₂／N₂／O₂ 的角色、CO₂ 溶解度（0 °C 3.38 g/kg 水，20 °C 1.73 g/kg）、魚類氣體配比表與 E 型肉毒桿菌的段落。"
+    },
+    "W2-6": {
+      "label": "FAO Fisheries Technical Paper 348（Huss HH 編，Quality and quality changes in fresh fish，1995）5.3 Bacteriological changes",
+      "url": "https://www.fao.org/4/v7180e/V7180E0b.htm",
+      "how": "讀了特定腐敗菌的定義與腐敗時菌量（有氧 10⁸–10⁹ cfu/g，包裝魚 P. phosphoreum 10⁷）、TMAO 作為無氧呼吸電子接受者、拒收時 TMA-N 約 10–15 與 30 mg/100 g、H₂S 產生菌的段落。"
+    },
+    "W2-7": {
+      "label": "FDA Inspection Guide：Guide to Inspections of Low Acid Canned Food（Part 2）",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/guide-inspections-low-acid-canned-food-47-0",
+      "how": "讀了膨罐的段落：flipper 來自真空不足、hard swell 兩端鼓起拇指壓不下、化學反應產生氫氣、所有膨罐都視為潛在健康危害。"
+    },
+    "W2-8": {
+      "label": "Ropiness in Bread—A Re-Emerging Spoilage Phenomenon，Foods 2022;11(19):3021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9564316/",
+      "how": "讀了前 100000 字：黏絲的症狀與氣味、致病 Bacillus 種類、麵包心溫度略低於 100 °C、生長條件（>25 °C、aw ≥ 0.95、pH > 5）、麵粉孢子量與酸化控制的段落。"
+    },
+    "W2-9": {
+      "label": "Davidsson PR 等，Pathogenicity of and plant immunity to soft rot pectobacteria，Frontiers in Plant Science 2013;4:191",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3678301",
+      "how": "讀了前 100000 字：細胞壁分解酵素（果膠酶、纖維素酶等）、第二型分泌系統、群體感應調控、組織軟爛與寄主範圍的段落。"
+    },
+    "W2-10": {
+      "label": "FDA Constituent Update：FDA Issues Draft Compliance Policy Guide on Decomposition and Histamine in Scombrotoxin-Forming Fish（2021）",
+      "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-issues-draft-compliance-policy-guide-decomposition-and-histamine-scombrotoxin-histamine-forming",
+      "how": "讀了草案擬把腐敗指標由 50 降為 35 ppm、危害由 500 降為 200 ppm，發病在食後數分鐘到數小時，組織胺一旦形成無法以清洗、冷凍或加熱去除。"
+    },
+    "W3-1": {
+      "label": "OpenStax Microbiology 15.3 Virulence Factors of Bacterial and Viral Pathogens",
+      "url": "https://openstax.org/books/microbiology/pages/15-3-virulence-factors-of-bacterial-and-viral-pathogens",
+      "how": "讀了外毒素與內毒素一節：脂質 A、熱穩定性（121 °C 45 分鐘）、LD50 0.24 mg/kg 對肉毒毒素 0.000001 mg/kg、A-B 毒素、打孔型毒素與超級抗原。"
+    },
+    "W3-2": {
+      "label": "WHO Fact sheet：E. coli",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/e-coli",
+      "how": "讀了全文：志賀毒素命名由來、最多 10% 病人發生 HUS（致死率 3–5%）、生長 7–50 °C、pH 可低到 4.4、aw 0.95、各部位達 70 °C 可殺滅。"
+    },
+    "W3-3": {
+      "label": "WHO Fact sheet：Mycotoxins",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/mycotoxins",
+      "how": "讀了全文：黃麴毒素由 Aspergillus flavus 與 A. parasiticus 產生、M1 出現在乳中、污染的穀類／油籽／堅果／香辛料、基因毒性與肝癌證據、多數黴菌毒素化學安定而耐加工。"
+    },
+    "W3-4": {
+      "label": "Yang Y 等，Cereulide and Emetic Bacillus cereus: Characterizations, Impacts and Public Precautions，Foods 2023;12(4):833",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9956921/",
+      "how": "讀了前 100000 字：環狀十二depsipeptide 結構、ces 基因在 270 kb 巨質體、鉀離子載體與粒線體、5-HT3 與迷走神經、121 °C 2 小時與 pH 2–10 安定、疫情食品 0.01–1.28 µg/g、潛伏 0.5–5 小時。"
+    },
+    "W3-5": {
+      "label": "21 CFR 113.3：Definitions（Thermally Processed Low-Acid Foods Packaged in Hermetically Sealed Containers）",
+      "url": "https://www.law.cornell.edu/cfr/text/21/113.3",
+      "how": "讀了條文：commercial sterility 的兩款定義（熱處理；水活性加熱處理）與 low-acid foods（平衡 pH > 4.6、aw > 0.85）。"
+    },
+    "W3-6": {
+      "label": "21 CFR 131.3：Definitions（Milk and Cream）",
+      "url": "https://www.law.cornell.edu/cfr/text/21/131.3",
+      "how": "讀了條文：pasteurized 的溫度—時間表（145 °F／30 min、161 °F／15 s、191 °F／1 s 等，高脂或加糖者加 5 °F）與 ultra-pasteurized（280 °F 以上 2 秒以上、冷藏下延長保存期）。"
+    },
+    "W3-7": {
+      "label": "FDA Inspection Guides：Sterilizing Symbols (D, Z, F)",
+      "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/sterilizing-symbols-d-z-f",
+      "how": "讀了全文：D 值、z 值、F 值（常取 12 D）的定義；未標溫度的 F 預設 250 °F、z = 18 °F。該頁未出現 TDT 一詞，TDT 的定義為背景知識。"
+    },
+    "W3-8": {
+      "label": "Chacha JS 等，Revisiting Non-Thermal Food Processing and Preservation Methods，Foods 2021;10(6):1430",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8234293/",
+      "how": "讀了非熱殺菌各節：radicidation 1–10 kGy、radappertization > 10 kGy、10 kGy 以下的安全共識；脈衝電場 10–80 kV/cm、微秒脈衝、電穿孔、限液體且孢子耐受；高壓 100–800 MPa、aw > 0.8、包材需可壓縮約 15%。"
+    },
+    "W3-9": {
+      "label": "Sehrawat R 等，Microbial inactivation by high pressure processing: principle, mechanism and factors responsible，Food Sci Biotechnol 2021;30(1):19–35",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7847475",
+      "how": "讀了前 100000 字：等靜壓與 Le Chatelier 原理、膜透性（200–300 MPa 起漏）、300 MPa 以上蛋白質不可逆變性、核糖體解離、陽性菌比陰性菌耐壓、孢子需壓力加熱併用、水每 100 MPa 升溫約 2–3 °C。"
+    },
+    "W3-10": {
+      "label": "OpenStax Microbiology 15.2 How Pathogens Cause Disease",
+      "url": "https://openstax.org/books/microbiology/pages/15-2-how-pathogens-cause-disease",
+      "how": "讀了致病機制一節：primary 與 opportunistic pathogen 的定義、ID50 與 LD50 的定義，以及食媒病原的 ID50 表（諾羅病毒 1–10、沙門氏菌 ≥1、A 型肝炎 10–100、志賀氏菌 10–200、霍亂弧菌約 10⁶）。"
+    },
+    "W3-11": {
+      "label": "OpenStax Microbiology 11.5 Mutations",
+      "url": "https://openstax.org/books/microbiology/pages/11-5-mutations",
+      "how": "讀了 DNA 修復一節：紫外光造成胸腺嘧啶二聚體、光解酶（photolyase）需可見光才能拆開二聚體、除胎盤哺乳類外幾乎所有生物都有；暗修復（核苷酸切除修復）不需光。"
+    },
+    "W3-12": {
+      "label": "CDC：About Norovirus",
+      "url": "https://www.cdc.gov/norovirus/about/index.html",
+      "how": "讀了全文：潛伏期 12–48 小時、症狀以嘔吐與水瀉為主、1–3 天痊癒但痊癒後仍可排出病毒達兩週以上、生食雙殼貝為風險食品。該頁未給感染劑量，劑量取自 W3-10。"
+    },
+    "W3-13": {
+      "label": "Barbosa MS、Todorov SD 等編，Editorial: Application of Protective Cultures and Bacteriocins for Food Biopreservation，Front Microbiol 2019;10:1363",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6622405/",
+      "how": "讀了社論全文：以微生物及其代謝物作為「antimicrobial bio-preservatives」、保護性菌種與細菌素被視為化學防腐劑的替代方案；列出的物質包含有機酸、雙乙醯、過氧化氫、reuterin 與 nisin、pediocin 等細菌素。該文未給正式定義句。"
+    },
+    "W4-1": {
+      "label": "Codex CXC 1-1969：General Principles of Food Hygiene（2022 修訂，FAO/WHO 2023 出版）",
+      "url": "https://www.fao.org/4/cc6125en/cc6125en.pdf",
+      "how": "讀了第 3 節定義：CCP、critical limit、GHPs、prerequisite programme、significant hazard、validation、verification 的原文。"
+    },
+    "W4-2": {
+      "label": "Codex CXG 69-2008：Guidelines for the Validation of Food Safety Control Measures（2013 編修）",
+      "url": "https://www.fao.org/input/download/standards/11022/CXG_069e.pdf",
+      "how": "讀了第 III、IV 節：monitoring、validation、verification 的定義，以及確效在控制措施設計時、全面實施前進行的說明。"
+    },
+    "W4-3": {
+      "label": "Codex CXG 63-2007：Principles and Guidelines for the Conduct of Microbiological Risk Management（Annex II 2008，2013 編修）",
+      "url": "https://www.fao.org/input/download/standards/10741/CXG_063e.pdf",
+      "how": "讀了 Annex II：FSO、PO、PC 的定義，ALOP 沿用 WTO SPS 協定，以及瓶裝水沙門氏菌 PO 的例子。"
+    },
+    "W4-4": {
+      "label": "Codex CXG 30-1999：Principles and Guidelines for the Conduct of Microbiological Risk Assessment（2014 增修）",
+      "url": "https://www.fao.org/input/download/standards/357/CXG_030e_2014.pdf",
+      "how": "讀了第 3 節定義與 5.3–5.6：風險評估四步驟、暴露評估要考慮菌的生長與死亡，並提到預測微生物學可用於暴露評估。"
+    },
+    "W4-5": {
+      "label": "FDA BAM Chapter 4：Enumeration of Escherichia coli and the Coliform Bacteria（October 2020 Edition）",
+      "url": "https://www.fda.gov/media/182572/download?attachment",
+      "how": "讀了 Introduction：大腸桿菌群的操作型定義、糞便大腸桿菌群 45.5／44.5 °C、Klebsiella 稀釋相關性、三種指標各自的用途與 MPN 三階段。"
+    },
+    "W4-6": {
+      "label": "AuWerter，The implications of switching from total coliform to Enterobacteriaceae as an indicator organism in a food manufacturing facility：a literature review（Virginia Tech）",
+      "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/4cdbb2cd-03cc-46f7-bc7b-a9f274b4f05d/content",
+      "how": "讀了 indicator 與 index organism 的區分，以及腸桿菌科為不耐熱、發酵葡萄糖、含沙門氏菌與志賀氏菌、以 VRBG 檢驗的段落。"
+    },
+    "W4-7": {
+      "label": "FDA BAM Chapter 3：Aerobic Plate Count（January 2026 Edition）",
+      "url": "https://www.fda.gov/media/191248/download?attachment=",
+      "how": "讀了 Introduction 與傾注法：APC 用來指出產品中的微生物量，PCA、35 °C、48 ± 2 h，各機構的可數範圍（25–250、30–300、15–300）。"
+    },
+    "W4-8": {
+      "label": "FDA BAM Appendix 2：Most Probable Number from Serial Dilutions（August 2023 Edition）",
+      "url": "https://www.fda.gov/media/183668/download?attachment",
+      "how": "數字引自課程「MPN 最確數：多管發酵法的機率估計」已核對的假設、最大概似方程式與 3 管法表（3-2-0 為 93 MPN/g，95% CI 18–420）。"
+    },
+    "W5-1": {
+      "label": "U.S. FDA，Generally Recognized as Safe (GRAS)",
+      "url": "https://www.fda.gov/food/food-ingredients-packaging/generally-recognized-safe-gras",
+      "how": "讀了 GRAS 的法定定義（合格專家公認安全）與兩種依據：科學程序、1958 年前的食用歷史。"
+    },
+    "W5-2": {
+      "label": "EFSA，Qualified Presumption of Safety (QPS)",
+      "url": "https://www.efsa.europa.eu/en/topics/topic/qualified-presumption-safety-qps",
+      "how": "讀了 QPS 是對申請案中微生物的安全預評估、附帶條件（如無後天抗藥基因）、每六個月更新清單、每三年發表完整意見。"
+    },
+    "W5-3": {
+      "label": "FDA BAM Chapter 5：Salmonella（October 2026 Edition）",
+      "url": "https://www.fda.gov/media/195848/download",
+      "how": "讀了 25 g＋225 mL 前增菌 35 °C 24 h、RV 42 °C／TT 43 或 35 °C 選擇性增菌、XLD／HE／BS 分離、O 與 H 抗血清，以及前增菌液可先做 qPCR／LAMP 篩檢的段落。"
+    },
+    "W5-4": {
+      "label": "Paramithiotis S 等，Malolactic Fermentation—Theoretical Advances and Practical Considerations，Fermentation 2022;8(10):521",
+      "url": "https://www.mdpi.com/2311-5637/8/10/521",
+      "how": "讀了前 100000 字：mleA／mleP、脫羧耗質子形成質子驅動力、O. oeni 多在 pH 3.5 以下進行、15–18 °C、與酒精發酵的先後、檸檬酸代謝產雙乙醯。"
+    },
+    "W5-5": {
+      "label": "PulseNet: Entering the Age of Next-Generation Sequencing，Foodborne Pathogens and Disease 2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6653803",
+      "how": "讀了 PulseNet 自 1996 年以 PFGE 為主要分型法約 20 年、對常見與同源菌株鑑別力不足、已由 WGS（cg/wgMLST）取代，並可由序列預測血清型與抗藥性。"
+    },
+    "W5-6": {
+      "label": "Manitoba Agriculture，Luminometers Improve Rapid Hygiene Monitoring",
+      "url": "https://manitoba.ca/agriculture/food-safety/education-resources/luminometers.html",
+      "how": "讀了全文：ATP 與冷光酶發光、光量與 ATP 成正比、RLU、數秒出結果、10×10 cm 擦拭、不能取代微生物檢驗。"
+    },
+    "W5-7": {
+      "label": "ATCC，Bacteriology Culture Guide",
+      "url": "https://www.atcc.org/resources/culture-guides/bacteriology-culture-guide",
+      "how": "讀了冷凍保存（甘油終濃度 10%、每分鐘降 1 °C、−130 °C 以下氣相液態氮）與冷凍乾燥（三階段、殘水 ≤1%、吸濕、4 °C）的段落。"
+    },
+    "W5-8": {
+      "label": "Zhao X 等，Current Perspectives on Viable but Non-culturable State in Foodborne Pathogens，Frontiers in Microbiology 2017;8:580",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5378802",
+      "how": "讀了 PMA／EMA 只進入膜受損細胞、光照後與 DNA 共價結合使 PCR 受抑制，以及 PMA-qPCR、PMA-LAMP 用於 VBNC 病原菌的段落。"
+    },
+    "W5-9": {
+      "label": "FAO，Biotechnologies for Agricultural Development（2011）第 5 章：食品加工與食品安全的生物技術",
+      "url": "https://www.fao.org/4/i2300e/i2300e05.pdf",
+      "how": "讀了 backslopping 的定義（以前一批發酵產品作接種物）與非洲、亞洲以回接生產發酵種的食品表。"
+    },
+    "W5-10": {
+      "label": "Bhargav S 等，Solid-state Fermentation: An Overview，Chemical and Biochemical Engineering Quarterly 2008;22(1):49–70",
+      "url": "https://hrcak.srce.hr/file/33691",
+      "how": "讀了定義（無自由流動水相）、水分吸附於固體基質、水活性與散熱問題、koji 式盤式反應器的段落。"
+    },
+    "W5-11": {
+      "label": "OpenStax Microbiology 9.6 Media Used for Bacterial Growth",
+      "url": "https://openstax.org/books/microbiology/pages/9-6-media-used-for-bacterial-growth",
+      "how": "課程「純培養與培養基」已核對的增菌、選擇性與鑑別性培養基定義。"
+    },
+    "W5-12": {
+      "label": "Japan Sake and Shochu Makers Association／NRIB，A Comprehensive Guide to Japanese Sake（2011）",
+      "url": "https://www.nrib.go.jp/English/sake/pdf/guidesse01.pdf",
+      "how": "課程「清酒：酒母、並行複發酵、火入與微生物角色」已核對的製麴、並行複發酵與 17–20% 酒精度。"
+    },
+    "W5-13": {
+      "label": "Kikkoman UK，How soy sauce is brewed",
+      "url": "https://www.kikkoman.co.uk/about-kikkoman/kikkoman-quality/brewing-process",
+      "how": "課程「醬油：製麴、鹽醪、風味來源與減鹽的安全疑慮」已核對的製麴流程。"
+    },
+    "SITE": {
+      "label": "本站課程（名詞連到的小節）",
+      "url": "",
+      "how": "數字與機制取自該小節；小節本身已依所列來源核對，名詞這裡沿用同一組數字。"
+    }
+  },
+  "terms": [
+    {
+      "id": "feedback-inhibition",
+      "en": "Feedback inhibition",
+      "zh": "回饋抑制",
+      "group": "basics",
+      "asked": [
+        {
+          "year": 114,
+          "q": "八-5",
+          "points": 4
+        }
+      ],
+      "definition": "代謝途徑的終產物回頭抑制途徑前段（通常是第一個或分支點）酵素的活性，使產物累積時途徑自動減速。",
+      "mechanism": "終產物結合在異位（allosteric）調節位，改變酵素構形而降低活性；是可逆、快速的活性調節，不需改變酵素量。例：異白胺酸抑制蘇胺酸去胺酶。",
+      "example": "胺基酸發酵（麩胺酸、離胺酸）的工業菌株常選育回饋抑制解除的突變株，才能過量生產；發酵香氣與有機酸的產量也受此調節。",
+      "confusion": "與酵素合成的阻遏（repression）不同：阻遏是減少酵素的合成量（基因層級），回饋抑制是現成酵素的活性被抑制（蛋白層級）。",
+      "basis": "secondary",
+      "src": [
+        "T16"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-feedback-inhibition/understand"
+    },
+    {
+      "id": "prokaryote-eukaryote",
+      "en": "Prokaryote vs eukaryote",
+      "zh": "原核生物與真核生物",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "原核生物（prokaryote）沒有核膜包住的細胞核，DNA 在擬核；真核生物（eukaryote）有細胞核與膜狀胞器（粒線體、內質網、高基氏體）。",
+      "mechanism": "原核：70S 核糖體、多為單一環狀染色體、常帶質體、二分裂、基因多組成操縱組（operon），轉錄與轉譯同時進行；真核：80S 核糖體（胞器內 70S）、線狀多條染色體、有絲分裂，mRNA 須加工後出核才轉譯。",
+      "example": "食品中的細菌（Lactobacillus、Salmonella）是原核；酵母（Saccharomyces cerevisiae）與黴菌（Aspergillus oryzae 麴菌）是真核。",
+      "confusion": "古菌也是原核但不是細菌；病毒不是細胞，不屬於任一類。酵母雖是單細胞，仍是真核。",
+      "basis": "read",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-cell-types/understand"
+    },
+    {
+      "id": "endospore",
+      "en": "Endospore",
+      "zh": "內生孢子（芽孢）",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "Bacillus、Clostridium 等革蘭氏陽性菌在養分耗竭時於細胞內形成的休眠構造，一個細胞形成一個孢子，耐熱、乾燥、輻射與化學藥劑。",
+      "mechanism": "母細胞吞入前孢子後，兩膜之間形成皮層，外覆孢子外殼；核心脫水（含水約占濕重 30–55%，營養細胞約 75–80%）並累積吡啶二羧酸鈣（Ca-DPA），SASP 保護 DNA，蛋白質不易變性。萌發後耐熱消失。",
+      "example": "低酸性罐頭以 C. botulinum 內生孢子設計 12D 殺菌（121 °C）；B. cereus 營養細胞 80 °C 20 分鐘即死，孢子能存活，煮飯放涼後萌發產毒。",
+      "confusion": "不是繁殖方式（一個細胞只變一個孢子，不增加菌數）；與黴菌孢子（分生孢子）不同：後者是繁殖用、耐熱性低。",
+      "basis": "read",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-spores/understand"
+    },
+    {
+      "id": "bacteriophage",
+      "en": "Bacteriophage",
+      "zh": "噬菌體",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "專門感染細菌的病毒，由蛋白質外殼包住核酸（多為雙股 DNA），只能在宿主細胞內利用宿主的核糖體與能量複製。",
+      "mechanism": "尾纖維辨認宿主表面特定受體（LPS、外膜蛋白、磷壁酸），所以宿主範圍窄、具菌株專一性；注入核酸後走裂解循環（毒性噬菌體）或溶原循環（溫和噬菌體）。",
+      "example": "乳酸乳球菌噬菌體使乾酪、優格的發酵種裂解，產酸停滯，是乳品發酵失敗的主因；納豆菌噬菌體造成納豆不牽絲。反過來，Listeria 噬菌體製劑可用於即食肉品表面。",
+      "confusion": "與細菌素：細菌素是細菌分泌的抗菌胜肽，不會複製；噬菌體是會在宿主內增殖的病毒。噬菌體不感染人類細胞。",
+      "basis": "read",
+      "src": [
+        "W1-3"
+      ],
+      "lesson": "#micro/micro-identity/micro-phage-evidence/understand"
+    },
+    {
+      "id": "quorum-sensing",
+      "en": "Quorum sensing",
+      "zh": "群體感應",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "細菌分泌並偵測訊號分子（自體誘導物，autoinducer），在族群密度達閾值時一起改變基因表現的調控方式。",
+      "mechanism": "訊號濃度隨菌數上升，超過閾值即與受體結合，啟動一群基因；革蘭氏陰性菌多用 N-醯基高絲胺酸內酯（AHL），陽性菌多用短胜肽（經雙成分系統傳訊），AI-2 跨物種通用。調控生物膜、毒力、蛋白酶與細菌素。",
+      "example": "冷藏魚肉、肉品中的 Pseudomonas、Aeromonas 以 AHL 調控蛋白酶、脂肪酶，菌數高時腐敗加速；L. lactis 的 nisin 合成由 nisin 本身作為訊號胜肽誘導。",
+      "confusion": "與生物膜：群體感應是調控機制，生物膜是群落構造（群體感應可調控其形成）；與回饋抑制：後者是代謝物抑制酵素活性，不涉族群密度。",
+      "basis": "read",
+      "src": [
+        "W1-2"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-regulation/understand"
+    },
+    {
+      "id": "biofilm",
+      "en": "Biofilm",
+      "zh": "生物膜",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "微生物附著於表面，包埋在自身分泌的胞外聚合物（EPS：多醣、蛋白質、eDNA）基質中形成的群落。",
+      "mechanism": "可逆附著→不可逆附著→微菌落→成熟→分散；EPS 是含水凝膠（占乾重 50–90%），阻擋消毒劑擴散、內部菌生長慢，對消毒劑的耐受可比浮游菌高數十到上千倍；群體感應參與調控。",
+      "example": "Listeria monocytogenes 在乳品、即食肉品加工的排水口、輸送帶與不鏽鋼表面形成生物膜，長期存在並反覆污染產品；CIP 清洗須先除去有機物再消毒。",
+      "confusion": "與浮游細胞（planktonic）：同一菌在生物膜中的耐受性高得多，懸浮液測得的消毒劑效力會高估實際效果；生物膜不等於一種菌，常是多菌種群落。",
+      "basis": "read",
+      "src": [
+        "W1-2"
+      ],
+      "lesson": "#micro/micro-hazards/micro-contamination-chain/understand"
+    },
+    {
+      "id": "catabolite-repression",
+      "en": "Catabolite repression",
+      "zh": "分解物抑制",
+      "group": "basics",
+      "star": true,
+      "asked": [],
+      "definition": "有容易利用的碳源（通常是葡萄糖）存在時，細菌抑制利用其他碳源的酵素基因表現，即使誘導物（如乳糖）也在。",
+      "mechanism": "E. coli：葡萄糖經 PTS 運輸使腺苷酸環化酶活性低、cAMP 低，cAMP–CRP（CAP）無法結合 lac 啟動子上游，RNA 聚合酶結合弱，lac 只低量轉錄；另有誘導物排斥（葡萄糖抑制乳糖通透酶）。葡萄糖耗盡後 cAMP 上升才高量轉錄。",
+      "example": "葡萄糖加乳糖的培養基中出現二次生長；工業生產澱粉酶、纖維素酶時以分解物抑制解除的突變株或緩慢饋料避免葡萄糖壓制。",
+      "confusion": "與阻遏（repression）：阻遏由阻遏蛋白結合操縱子（如 trp）；分解物抑制是缺少 cAMP–CRP 的活化，即使阻遏蛋白已離開也只低量轉錄。與回饋抑制（酵素活性層級）也不同。",
+      "basis": "read",
+      "src": [
+        "W1-4"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-regulation/understand"
+    },
+    {
+      "id": "archaea",
+      "en": "Archaea",
+      "zh": "古菌",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "三域之一的原核生物：沒有細胞核，但細胞壁不含肽聚醣、膜脂以醚鍵連接分支的異戊二烯鏈，與細菌分屬不同的域。",
+      "mechanism": "醚鍵與異戊二烯（部分為單層膜的四醚脂）在高溫、強酸下比細菌的酯鍵脂肪酸膜穩定，所以多能耐極端環境；部分細胞壁是假肽聚醣（pseudomurein），溶菌酶與 β-內醯胺類抗生素對它無效。",
+      "example": "嗜鹽古菌（Halobacteria）可造成高鹽醃漬魚、鹽漬品的紅色變色；產甲烷菌存在於厭氧消化槽與反芻動物瘤胃。目前未知有致病的古菌。",
+      "confusion": "與細菌：都是原核，但古菌無肽聚醣、膜脂為醚鍵，轉錄機制較接近真核；不能把「原核」等同「細菌」。",
+      "basis": "read",
+      "src": [
+        "W1-8"
+      ],
+      "lesson": "#micro/micro-identity/micro-cell-types/understand"
+    },
+    {
+      "id": "gram-stain",
+      "en": "Gram stain",
+      "zh": "革蘭氏染色",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "依細胞壁構造把細菌分成陽性（紫色）與陰性（紅色）的鑑別染色：結晶紫初染、碘媒染、酒精脫色、番紅複染。",
+      "mechanism": "結晶紫與碘形成大分子複合物；陽性菌肽聚醣厚而多層，酒精使其脫水收縮，複合物被困住保持紫色；陰性菌肽聚醣薄，酒精溶掉外膜脂質，複合物洗出，再被番紅染成紅色。",
+      "example": "Listeria monocytogenes、Staphylococcus aureus、乳酸菌為陽性；Salmonella、E. coli、Pseudomonas 為陰性。冷藏肉的腐敗菌多是陰性的 Pseudomonas。",
+      "confusion": "染色結果反映細胞壁構造，不代表耐熱：一般陽性營養細胞較耐熱，但各屬 D 值重疊。老化培養的陽性菌可能被染成陰性，應用對數期細胞。",
+      "basis": "read",
+      "src": [
+        "W1-7",
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-cell-state-evidence/understand"
+    },
+    {
+      "id": "peptidoglycan",
+      "en": "Peptidoglycan",
+      "zh": "肽聚醣",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "細菌細胞壁的主成分：N-乙醯葡萄糖胺（NAG）與 N-乙醯胞壁酸（NAM）交替以 β-1,4 鍵連成醣鏈，NAM 上的四胜肽再互相交聯成網。",
+      "mechanism": "交聯網提供抗滲透壓的強度與形狀；溶菌酶（lysozyme）水解 NAM–NAG 間的 β-1,4 鍵，青黴素抑制轉胜肽酶使交聯無法形成，細胞在低滲透壓下破裂。陽性菌壁厚、多層，陰性菌僅薄層。",
+      "example": "蛋白中的溶菌酶主要作用於陽性菌（陰性菌有外膜保護），食品工業用來抑制乾酪中 Clostridium tyrobutyricum 的晚期膨脹。",
+      "confusion": "與孢子皮層：皮層也是肽聚醣，但交聯較少；與古菌的假肽聚醣：後者是 NAG 與 N-乙醯塔洛糖胺醛酸以 β-1,3 鍵連接，溶菌酶無效。",
+      "basis": "read",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-cell-state-evidence/understand"
+    },
+    {
+      "id": "lps",
+      "en": "Lipopolysaccharide (LPS)",
+      "zh": "脂多醣",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "革蘭氏陰性菌外膜外層的成分，由脂質 A（lipid A）、核心多醣與 O 抗原側鏈三段組成。",
+      "mechanism": "脂質 A 嵌入外膜，是內毒素（endotoxin）的毒性部分，菌體死亡裂解後釋出，引起發燒與發炎；O 側鏈隨菌株而變，是血清型分型的依據；LPS 使外膜對疏水性物質與部分抗生素通透性低。",
+      "example": "Salmonella 依 O 抗原與 H 抗原分成兩千多種血清型；E. coli O157:H7 的「O157」即 LPS 的 O 抗原。",
+      "confusion": "與外毒素（exotoxin）：外毒素是活菌分泌的蛋白質、可被加熱破壞（如肉毒毒素）；內毒素是細胞壁的 LPS，耐熱，加熱殺菌後仍在。",
+      "basis": "read",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-cell-state-evidence/understand"
+    },
+    {
+      "id": "dipicolinic-acid",
+      "en": "Dipicolinic acid (Ca-DPA)",
+      "zh": "吡啶二羧酸鈣",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "吡啶二羧酸（DPA）與鈣形成的螯合物，只存在於細菌內生孢子的核心，約占孢子乾重 10%。",
+      "mechanism": "在孢子形成後期由母細胞合成、送入核心，與核心脫水同時進行；缺 Ca-DPA 的孢子核心含水較高、較不耐濕熱，也較易受 UV 傷害。萌發時最先釋出 Ca-DPA，核心吸水，耐熱即消失。",
+      "example": "量測釋出的 DPA（如鋱螢光法）可追蹤孢子萌發，常用於評估高壓或萌發後再加熱（先萌發再殺）的處理效果。",
+      "confusion": "不是孢子耐熱的唯一原因：主因是核心低含水，Ca-DPA 與之相關但如何造成脫水尚未確定；SASP 主要保護 DNA，不是 Ca-DPA 的功能。",
+      "basis": "secondary",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-spores/understand"
+    },
+    {
+      "id": "lytic-lysogenic",
+      "en": "Lytic vs lysogenic cycle",
+      "zh": "裂解循環與溶原循環",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "裂解循環：噬菌體吸附、注入、合成、組裝後裂解宿主釋出子代；溶原循環：噬菌體 DNA 整合進宿主染色體成為原噬菌體（prophage），隨宿主分裂複製而不殺死宿主。",
+      "mechanism": "溫和噬菌體（如 λ）可依宿主狀態選擇兩路；原噬菌體表現阻遏蛋白維持潛伏。DNA 損傷（UV、絲裂黴素 C）觸發 SOS 反應，阻遏蛋白被切除，原噬菌體切離進入裂解循環，稱誘導（induction）。",
+      "example": "許多乳酸乳球菌發酵種帶原噬菌體，加熱或壓力下被誘導，菌體裂解使乳酸發酵變慢；但裂解也釋出細胞內酵素，可加速乾酪熟成。",
+      "confusion": "溶原期的宿主沒有被裂解，看似正常卻帶噬菌體，且對同種噬菌體有免疫；不要與宿主帶質體混淆：原噬菌體整合在染色體上。",
+      "basis": "read",
+      "src": [
+        "W1-3"
+      ],
+      "lesson": "#micro/micro-identity/micro-phage-evidence/understand"
+    },
+    {
+      "id": "plasmid",
+      "en": "Plasmid",
+      "zh": "質體",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "染色體外能自行複製的小型雙股 DNA（多為環狀），帶的是非生存必需、但在特定環境有利的基因。",
+      "mechanism": "有自己的複製起點；可帶抗生素抗性（R 質體）、毒力因子、代謝能力或接合所需基因（F 質體）；可經接合或轉形在細胞間移動，長期繼代無選擇壓力時可能脫落。",
+      "example": "Lactococcus lactis 的乳糖利用（lac）與蛋白酶（prtP）基因多在質體上，質體脫落的發酵種在乳中產酸極慢；細菌素 lacticin 3147 的基因也在接合質體上。",
+      "confusion": "與原噬菌體：原噬菌體整合在染色體內；質體獨立於染色體。與轉位子：轉位子不能自行複製，須插在染色體或質體中跳動。",
+      "basis": "read",
+      "src": [
+        "W1-1"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-transfer/understand"
+    },
+    {
+      "id": "gene-transfer",
+      "en": "Transformation, transduction and conjugation",
+      "zh": "轉形、轉導與接合",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "細菌的三種水平基因轉移：轉形（transformation）吸收環境中的游離 DNA；轉導（transduction）由噬菌體攜帶宿主 DNA；接合（conjugation）經線毛直接接觸傳 DNA。",
+      "mechanism": "轉形需處於勝任狀態（competence），DNA 以同源重組併入；一般性轉導在裂解循環中誤包任一段宿主 DNA，特殊性轉導由原噬菌體不精確切離帶走相鄰基因；接合由 F 質體編碼線毛，F⁺ 以滾環複製把單股傳給 F⁻，使其變成 F⁺。",
+      "example": "R 質體經接合在腸道與食品環境的細菌間散布抗生素抗性；乳品發酵種的乳糖利用與噬菌體抗性質體可經接合轉入其他菌株（食品級菌種改良）。",
+      "confusion": "三者的分辨點是 DNA 的載體：游離 DNA（轉形，對 DNase 敏感）、噬菌體顆粒（轉導，不怕 DNase、不需接觸）、細胞接觸（接合，須接觸）。都不是突變。",
+      "basis": "read",
+      "src": [
+        "W1-6",
+        "W1-3"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-transfer/understand"
+    },
+    {
+      "id": "diauxic-growth",
+      "en": "Diauxic growth",
+      "zh": "二次生長",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "微生物在含兩種碳源的培養基中先用偏好的碳源，耗盡後經一段遲滯再利用第二種，生長曲線出現兩段對數期。",
+      "mechanism": "第一段：葡萄糖存在，分解物抑制使 lac 只低量轉錄；葡萄糖耗盡後 cAMP 上升，cAMP–CRP 結合、異乳糖使阻遏蛋白離開，細胞合成 lac 酵素，這段時間即中間的遲滯期；第二段以乳糖生長，斜率常較小。",
+      "example": "E. coli 在葡萄糖加乳糖培養基（Monod 1940 年代的實驗）；乳品中若同時含葡萄糖與乳糖，部分菌也先用葡萄糖。",
+      "confusion": "中間的遲滯是細胞在合成新酵素，不是死亡或穩定期；與培養一開始的遲滯期成因相同（適應），但觸發是碳源切換。",
+      "basis": "read",
+      "src": [
+        "W1-4"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-regulation/understand"
+    },
+    {
+      "id": "operon",
+      "en": "Operon (lac operon)",
+      "zh": "操縱組（lac 操縱組）",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "原核生物中由同一個啟動子與操縱子控制、轉錄成一條多順反子 mRNA 的一群功能相關結構基因。lac 操縱組含 lacZ（β-半乳糖苷酶）、lacY（通透酶）、lacA（轉乙醯酶）。",
+      "mechanism": "lac 是誘導型：無乳糖時阻遏蛋白（lacI 產物）結合操縱子阻擋轉錄；有乳糖時異乳糖結合阻遏蛋白使其離開，再加上低葡萄糖時 cAMP–CRP 活化才高量轉錄。trp 是阻遏型：色胺酸多時與阻遏蛋白結合才關閉。",
+      "example": "發酵乳菌種的乳糖酶多為誘導型且受分解物抑制；工業上以 IPTG（不被分解的誘導物）誘導 lac 啟動子表現重組蛋白。",
+      "confusion": "操縱組（operon）是整個基因單位；操縱子（operator）只是阻遏蛋白結合的那段 DNA。真核生物（酵母、黴菌）沒有操縱組，每個基因各有啟動子。",
+      "basis": "read",
+      "src": [
+        "W1-4"
+      ],
+      "lesson": "#micro/micro-identity/micro-gene-regulation/understand"
+    },
+    {
+      "id": "pasteur-effect",
+      "en": "Pasteur effect",
+      "zh": "巴斯德效應",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "兼性微生物（如酵母）在有氧時改走呼吸，使葡萄糖消耗速率與發酵產物（乙醇）減少的現象。",
+      "mechanism": "有氧呼吸每分子葡萄糖約得 30 ATP 以上，發酵只得 2 ATP，所以同樣的能量需求耗糖少；呼吸產生的 ATP 與檸檬酸異位抑制磷酸果糖激酶（PFK），糖解速率下降。",
+      "example": "麵包酵母的生產採通氣並緩慢饋糖，讓酵母呼吸以獲得最大菌體產量；釀酒則限制氧氣以得到乙醇。",
+      "confusion": "與克拉布特里效應方向相反：巴斯德效應是「氧抑制發酵」；克拉布特里效應是「高糖時即使有氧仍發酵」。S. cerevisiae 在高糖下巴斯德效應被蓋過。",
+      "basis": "read",
+      "src": [
+        "W1-10"
+      ],
+      "lesson": "#micro/micro-identity/micro-energy-metabolism/understand"
+    },
+    {
+      "id": "crabtree-effect",
+      "en": "Crabtree effect",
+      "zh": "克拉布特里效應",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "Saccharomyces cerevisiae 等克拉布特里陽性酵母在葡萄糖濃度高（約 150 mg/L 以上）時，即使充分有氧仍產生乙醇的現象。",
+      "mechanism": "葡萄糖使糖解速率超過粒線體呼吸能處理的量，多出的丙酮酸溢流（overflow）經丙酮酸去羧酶走乙醇；高葡萄糖同時壓制呼吸相關基因（葡萄糖抑制）。每個葡萄糖只得 2 ATP，菌體產率下降。",
+      "example": "葡萄汁含糖約 200 g/L，遠高於臨界值，所以釀酒即使初期有氧也產乙醇；麵包酵母生產以饋料批次維持低葡萄糖，避免乙醇生成、提高菌體產量。",
+      "confusion": "與巴斯德效應相反（後者是氧抑制發酵）；與缺氧發酵不同：克拉布特里效應的條件是「有氧＋高糖」。Kluyveromyces 等克拉布特里陰性酵母有氧時不產乙醇。",
+      "basis": "read",
+      "src": [
+        "W1-9"
+      ],
+      "lesson": "#micro/micro-identity/micro-energy-metabolism/understand"
+    },
+    {
+      "id": "facultative-anaerobe",
+      "en": "Facultative anaerobe",
+      "zh": "兼性厭氧菌",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "有氧時進行有氧呼吸、無氧時改行發酵或無氧呼吸，兩種條件都能生長，但有氧時長得較快的微生物。",
+      "mechanism": "具完整呼吸鏈與 SOD、過氧化氫酶，可處理氧的活性產物；有氧時以 O₂ 為最終電子接受者、ATP 多，缺氧時以發酵再生 NAD⁺ 或改用硝酸鹽等接受者。硫乙醇酸鹽試管中整管都長、上層最多。",
+      "example": "腸桿菌科（E. coli、Salmonella）、Staphylococcus aureus、Listeria monocytogenes 與酵母；所以真空包裝或氣調包裝不能單獨抑制它們。",
+      "confusion": "與耐氧厭氧菌（aerotolerant anaerobe，如多數乳酸菌）：後者不論有無氧都只發酵，氧不幫它也不殺它；兼性厭氧菌有氧時改走呼吸、生長較快。",
+      "basis": "read",
+      "src": [
+        "W1-5"
+      ],
+      "lesson": "#micro/micro-identity/micro-energy-metabolism/understand"
+    },
+    {
+      "id": "microaerophile",
+      "en": "Microaerophile",
+      "zh": "微需氧菌",
+      "group": "basics",
+      "star": false,
+      "asked": [],
+      "definition": "需要氧氣，但只能在低於大氣的氧濃度（約 1–10% O₂，常用 5% O₂、10% CO₂）下生長的微生物。",
+      "mechanism": "以氧為呼吸的電子接受者，但對常氧下產生的活性氧與某些酵素的氧敏感性耐受低；在硫乙醇酸鹽試管中長在表面下方一段距離的帶狀區。",
+      "example": "Campylobacter jejuni 是禽肉最常見的細菌性腸胃炎病原，培養須用微需氧環境；它在空氣中的食品上不增殖但能存活，污染靠交叉污染與未煮熟。",
+      "confusion": "與兼性厭氧菌：兼性菌在常氧下長得最好；微需氧菌常氧反而受抑制。與耐氧厭氧菌：後者根本不用氧。",
+      "basis": "read",
+      "src": [
+        "W1-5"
+      ],
+      "lesson": "#micro/micro-hazards/micro-poultry-contamination/understand"
+    },
+    {
+      "id": "doubling-time",
+      "en": "Doubling time (generation time)",
+      "zh": "倍增時間（世代時間）",
+      "group": "growth",
+      "asked": [
+        {
+          "year": 113,
+          "q": "八-3",
+          "points": 2
+        }
+      ],
+      "definition": "在對數生長期，族群數目增加一倍所需的時間；等於一個細胞分裂成兩個的世代時間。",
+      "mechanism": "二分裂使 N = N₀ × 2ⁿ，n 為世代數；倍增時間 g = t / n = t·log2 /(logN − logN₀)。受菌種、溫度、養分與 pH 影響；只在對數期成立。",
+      "example": "E. coli 在最適條件約 20 分鐘；Listeria 在 4 °C 可能長達一天以上，這決定冷藏食品的安全保存期估算。",
+      "confusion": "不是整個生長曲線的平均；遲滯期與穩定期不適用。與 D 值（死亡的十分之一時間）方向相反、不要混用。",
+      "basis": "read",
+      "src": [
+        "T10"
+      ],
+      "lesson": "#micro/micro-growth/micro-generation-time/understand"
+    },
+    {
+      "id": "secondary-metabolites",
+      "en": "Secondary metabolites",
+      "zh": "次級代謝物",
+      "group": "growth",
+      "asked": [
+        {
+          "year": 113,
+          "q": "八-5",
+          "points": 2
+        }
+      ],
+      "definition": "微生物在生長減緩或停止後（idiophase，相對於生長期 trophophase）產生、對自身生長與繁殖非必需、但常有生態功能的化合物。",
+      "mechanism": "由初級代謝的中間物（乙醯輔酶 A、胺基酸、異戊二烯單位）經專屬途徑合成；通常只有特定分類群會產生、常成一族結構相近的化合物，受碳源、氮源與磷酸鹽的阻遏調節。",
+      "example": "抗生素（青黴素）、色素（紅麴色素）、真菌毒素（黃麴毒素）、植物生長激素（赤黴素）；食品上既有可利用的色素與抗生素，也有需防範的毒素。",
+      "confusion": "初級代謝物（胺基酸、有機酸、乙醇、酵素）在生長期產生且為生長所需；次級代謝物不是。生產次級代謝物的發酵常刻意限制生長（如饋料分批）以進入生產期。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-growth/micro-growth-cycle/understand"
+    },
+    {
+      "id": "lag-phase",
+      "en": "Lag phase",
+      "zh": "遲滯期",
+      "group": "growth",
+      "star": true,
+      "asked": [],
+      "definition": "批次培養接種後、細胞開始分裂前的階段：菌數幾乎不增加，但細胞在合成酵素、核糖體並修復損傷，適應新環境。",
+      "mechanism": "長短取決於接種細胞的生理狀態與環境差異：來自穩定期、受傷（加熱、冷凍、酸）或新培養基養分不同時，須合成新酵素與修復，遲滯期較長；來自同一培養基的對數期細胞幾乎沒有遲滯期。",
+      "example": "冷藏延長的是遲滯期與世代時間，所以低溫保存的食品可保存較久；發酵時接入對數期的種菌（接種量約 5–10%）能縮短遲滯期，讓發酵種搶先於雜菌。",
+      "confusion": "遲滯期不是死亡或停止代謝，代謝很活躍；與穩定期不同：穩定期是養分耗竭、生長與死亡平衡。用 2ⁿ 算菌數時須先扣掉遲滯期。",
+      "basis": "read",
+      "src": [
+        "W1-2"
+      ],
+      "lesson": "#micro/micro-growth/micro-growth-cycle/understand"
+    },
+    {
+      "id": "cfu",
+      "en": "Colony-forming unit (CFU)",
+      "zh": "菌落形成單位",
+      "group": "growth",
+      "star": true,
+      "asked": [],
+      "definition": "在指定培養基、溫度與時間下能長成一個可見菌落的單位；平板計數結果以 CFU/mL 或 CFU/g 表示。",
+      "mechanism": "一個菌落可能來自單一細胞，也可能來自一串或一團細胞（如鏈球菌、葡萄球菌），所以稱「單位」而不稱細胞數；只計在該條件下能增殖的活菌。計算：CFU/g ＝ 菌落數÷（稀釋倍數×接種體積），取 30–300 個菌落的平板。",
+      "example": "某稀釋 10⁻² 管取 0.1 mL 塗盤得 50 個菌落：50÷（10⁻²×0.1）＝ 5.0×10⁴ CFU/g；生乳總生菌數、即食食品的衛生標準都以 CFU 規定。",
+      "confusion": "CFU 不等於活細胞總數：成團、受傷細胞在選擇性培養基不長、VBNC 都使 CFU 偏低；也不同於 MPN（液體培養的機率估計）與 qPCR（含死菌 DNA）。",
+      "basis": "read",
+      "src": [
+        "W1-2"
+      ],
+      "lesson": "#micro/micro-measurement/micro-plate-count/understand"
+    },
+    {
+      "id": "specific-growth-rate",
+      "en": "Specific growth rate",
+      "zh": "比生長速率",
+      "group": "growth",
+      "star": false,
+      "asked": [],
+      "definition": "單位菌量在單位時間內增加的量，μ ＝（1/X）（dX/dt），單位為 h⁻¹；對數期為常數 μmax。",
+      "mechanism": "對數期 ln X ＝ ln X₀ ＋ μt，以 ln（菌數）對時間作圖的斜率即 μ；與世代時間的關係為 g ＝ ln2／μ ≈ 0.693／μ。Monod 式 μ ＝ μmax·S／（Ks＋S）描述 μ 隨限制養分濃度上升而趨近 μmax。",
+      "example": "預測微生物學以 μmax 與遲滯期描述 Listeria 在冷藏即食食品中的生長，μ 隨溫度、pH、aw 下降而變小；μ ＝ 0.693 h⁻¹ 即每小時倍增一次。",
+      "confusion": "與世代時間成反比，不是同一量；比生長速率用自然對數，若用 log₁₀ 作圖斜率須乘 2.303 才是 μ。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-growth/micro-generation-time/understand"
+    },
+    {
+      "id": "batch-continuous-culture",
+      "en": "Batch vs continuous culture (chemostat)",
+      "zh": "批次培養與連續培養（恆化器）",
+      "group": "growth",
+      "star": false,
+      "asked": [],
+      "definition": "批次培養是封閉系統，不補養分、不移除產物，經歷遲滯、對數、穩定、死亡期；連續培養以恆定速率加入新鮮培養基並等量流出，使菌維持在穩定狀態。",
+      "mechanism": "恆化器（chemostat）以一種限制養分控制菌量；稀釋率 D ＝ F／V，穩態時 μ ＝ D，所以調整流速即可設定比生長速率；D 超過 μmax 時菌被沖出（washout）。",
+      "example": "單細胞蛋白（如 Quorn 真菌蛋白以連續發酵生產）與廢水處理用連續培養；優格、酒、多數胺基酸與酵素生產則用批次或饋料批次，較易控制污染與菌株穩定。",
+      "confusion": "與饋料批次（fed-batch）：饋料批次只加料不流出，體積會增加，屬半連續；恆化器有流出、體積固定。連續培養長期運轉易有污染與菌株突變。",
+      "basis": "read",
+      "src": [
+        "W1-2"
+      ],
+      "lesson": "#micro/micro-growth/micro-growth-cycle/understand"
+    },
+    {
+      "id": "hurdle-technology",
+      "en": "Hurdle technology",
+      "zh": "柵欄技術",
+      "group": "factors",
+      "asked": [
+        {
+          "year": 115,
+          "q": "七-5",
+          "points": 3
+        },
+        {
+          "year": 106,
+          "q": "6",
+          "points": 8
+        },
+        {
+          "year": 105,
+          "q": "七",
+          "points": 10
+        }
+      ],
+      "definition": "有計畫地組合多個較溫和的保存因子（柵欄），使微生物無法同時越過全部柵欄，在維持感官與營養品質下達到安全與安定。",
+      "mechanism": "主要柵欄：溫度（高或低）、水活性、pH、氧化還原電位、防腐劑、競爭性微生物。多個柵欄同時干擾微生物的恆定（homeostasis），使其耗盡能量修復（代謝耗竭）而無法生長；多靶點保存讓每個柵欄都不必太強。",
+      "example": "發酵香腸：乾燥降低 aw、乳酸菌降 pH、亞硝酸鹽、低溫熟成共同作用；球場販售的酸性飲料靠低 pH 加糖濃度即不需冷藏。",
+      "confusion": "不是「多做幾道處理」就叫柵欄技術，重點是「組合後的強度」與「每個柵欄可以較溫和」；單一柵欄不足時菌仍可能適應（壓力反應、交叉保護）。",
+      "basis": "secondary",
+      "src": [
+        "T9",
+        "T10"
+      ],
+      "lesson": "#micro/micro-environment/micro-hurdles/understand"
+    },
+    {
+      "id": "psychrotroph",
+      "en": "Psychrotroph vs psychrophile",
+      "zh": "耐冷菌與嗜冷菌",
+      "group": "factors",
+      "asked": [],
+      "definition": "嗜冷菌：可在 0 °C 以下生長、最適約 15 °C、通常 20 °C 以上即不能存活。耐冷菌（psychrotolerant）：偏好較涼環境，從約 25 °C 到冷藏溫度 4 °C 都能生長，最適溫仍在中溫範圍。",
+      "mechanism": "低溫生長靠膜脂不飽和化維持流動性、冷休克蛋白解開核酸二級結構、柔性較高的冷活性酵素；嗜冷菌的酵素與膜在中溫就失去穩定。",
+      "example": "冷藏食品的腐敗菌（Pseudomonas）與病原菌（Listeria monocytogenes 可在 4–10 °C 增殖、Yersinia enterocolitica）多屬耐冷菌；真正的嗜冷菌多在極地與深海。",
+      "confusion": "冷藏能擋住嗜溫菌，擋不住耐冷菌；耐冷不是革蘭氏陰性菌專有，Listeria（陽性）就是例子。",
+      "basis": "read",
+      "src": [
+        "T10"
+      ],
+      "lesson": "#micro/micro-environment/micro-cold-adaptation/understand",
+      "star": true
+    },
+    {
+      "id": "water-activity",
+      "en": "Water activity (aw)",
+      "zh": "水活性",
+      "group": "factors",
+      "star": true,
+      "asked": [],
+      "definition": "同溫度下食品的水蒸氣壓與純水蒸氣壓之比（aw = p/p₀，等於平衡相對濕度 ERH ÷ 100），表示微生物可利用的水，範圍 0–1。",
+      "mechanism": "aw 下降時水往胞外流失，細胞必須累積相容溶質維持膨壓，耗掉本可用於生長的能量；低於下限即停止生長。大致下限：多數細菌約 0.91、多數酵母約 0.88、多數黴菌約 0.80，S. aureus 約 0.86。",
+      "example": "生鮮肉 aw 約 0.99，由細菌腐敗；麵包心約 0.94–0.97；穀物 0.70 以下可安全儲存，受潮到 0.75–0.85 時耐乾黴菌生長並可能產生黃麴毒素。",
+      "confusion": "與含水量（moisture content）不同：含水量相同的兩種食品，溶質與結合水不同，aw 可以不同；判斷能否生長看 aw，不看含水量。",
+      "basis": "secondary",
+      "src": [
+        "W2-1"
+      ],
+      "lesson": "#micro/micro-environment/micro-hurdles/understand"
+    },
+    {
+      "id": "cross-protection",
+      "en": "Cross-protection",
+      "zh": "交叉保護",
+      "group": "factors",
+      "star": true,
+      "asked": [],
+      "definition": "微生物先受一種亞致死壓力後，對另一種不同壓力的耐受性也跟著提高的現象。",
+      "mechanism": "不同壓力共用調控系統：革蘭氏陰性菌的 RpoS、陽性菌的 σB 一次啟動多種保護基因；約一半的酸休克蛋白也會被熱誘導，加上膜脂組成改變，所以適應一種壓力就提高對其他壓力的耐受。",
+      "example": "經酸適應的 Salmonella Typhimurium 對熱與鹽的耐受提高；酸性或發酵食品中的病原菌，之後遇到加熱可能比未適應的菌更難殺。",
+      "confusion": "與同源適應（habituation）不同：同源適應是受某壓力後對同一壓力更耐受，交叉保護是對不同壓力；它讓依序施用的溫和障礙可能反而使菌變強。",
+      "basis": "read",
+      "src": [
+        "W2-3"
+      ],
+      "lesson": "#micro/micro-environment/micro-stress-response/understand"
+    },
+    {
+      "id": "modified-atmosphere-packaging",
+      "en": "Modified atmosphere packaging (MAP)",
+      "zh": "氣調包裝",
+      "group": "factors",
+      "star": true,
+      "asked": [],
+      "definition": "把包裝內空氣換成選定比例的 CO₂、N₂、O₂ 混合氣後密封，封口後不再調控氣體組成的包裝方式。",
+      "mechanism": "CO₂ 溶入食品生成碳酸，降低胞內 pH、干擾膜與酵素，主要抑制好氧的革蘭氏陰性菌；低溫溶解度高（0 °C 3.38、20 °C 1.73 g/kg 水），必須配合冷藏。N₂ 是填充氣防塌包，O₂ 保持肉色。",
+      "example": "魚類常用 40% CO₂／60% N₂（鱸魚）或 60／40（鮭魚）；菌相由 Pseudomonas 轉為 Photobacterium phosphoreum 與乳酸菌；E 型肉毒桿菌可在約 3.3 °C 低氧下產毒，須嚴守低溫。",
+      "confusion": "與真空包裝（只抽掉空氣）與控制氣體包裝（CAP，儲存中持續監測調整氣體）不同；MAP 只延緩生長，不能取代衛生與冷鏈。",
+      "basis": "read",
+      "src": [
+        "W2-5"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "intrinsic-extrinsic-factors",
+      "en": "Intrinsic and extrinsic factors",
+      "zh": "內在因子與外在因子",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "影響食品中微生物生長的兩類因子：內在因子是食品本身的性質，外在因子是食品所處的儲存環境。",
+      "mechanism": "內在：aw、pH、營養、氧化還原電位（Eh）、天然抗菌物、生物構造；外在：溫度、氣體組成、相對濕度。兩者共同篩選，只讓少數長得最快的菌成為優勢，因此決定腐敗的菌相。",
+      "example": "同一塊冷藏生鮮肉（aw 約 0.99、pH 5.5–5.8），有氧時 Pseudomonas 主導，真空包裝缺氧時改由乳酸菌主導：內在因子不變，外在因子換了菌相。",
+      "confusion": "與隱含因子（implicit factors）不同：隱含因子是微生物之間的交互作用（拮抗、代謝接力）；加工因子（processing factors）是加熱、切割等改變食品的處理。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-selection/understand"
+    },
+    {
+      "id": "redox-potential",
+      "en": "Redox potential (Eh)",
+      "zh": "氧化還原電位",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "系統得失電子傾向的量度，以 mV 表示；正值偏氧化、負值偏還原，決定好氧菌或厭氧菌能在食品中生長。",
+      "mechanism": "Eh 取決於氧分壓與食品中的還原性物質（肉的 –SH 基、植物的抗壞血酸與還原糖）及 pH；抵抗 Eh 改變的能力稱緩衝能力（poising capacity）。厭氧菌缺乏過氧化氫酶等防禦，需要負 Eh 環境。",
+      "example": "植物汁液約 +300 至 +400 mV，多由好氧菌與黴菌腐敗；完整肉塊內部約 −200 mV，絞肉混入空氣後 Eh 上升，表面好氧菌生長；真空包裝降低 Eh。",
+      "confusion": "Eh 不等於溶氧量：同樣含氧，還原性物質多的食品 Eh 仍可偏低；而且 Eh 隨 pH 改變，比較時要在同一 pH。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-cases/micro-spoilage-selection/understand"
+    },
+    {
+      "id": "mesophile-thermophile",
+      "en": "Mesophile vs thermophile",
+      "zh": "嗜溫菌與嗜熱菌",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "依生長溫度分類：嗜溫菌（mesophile）最適約 20–45 °C；嗜熱菌（thermophile）最適約 50–80 °C，室溫下不增殖。",
+      "mechanism": "嗜熱菌的蛋白質有較多離子對與疏水核心而不易變性，膜脂富含長鏈飽和或支鏈脂肪酸以免高溫下過度流動；嗜溫菌的酵素與膜在其最高溫以上即失去穩定。",
+      "example": "多數食品病原菌（Salmonella、S. aureus）是嗜溫菌，最適約 37 °C；Geobacillus stearothermophilus 等嗜熱產孢菌在罐頭存放 50–55 °C 時才發作。",
+      "confusion": "與耐熱菌（thermoduric）不同：耐熱菌只是能撐過加熱（如巴氏殺菌），不一定能在高溫生長；嗜熱菌是在高溫下生長。",
+      "basis": "read",
+      "src": [
+        "W2-2"
+      ],
+      "lesson": "#micro/micro-environment/micro-cold-adaptation/understand"
+    },
+    {
+      "id": "halophile-halotolerant",
+      "en": "Halophile vs halotolerant",
+      "zh": "嗜鹽菌與耐鹽菌",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "嗜鹽菌（halophile）需要 NaCl 才能生長；耐鹽菌（halotolerant）不需要鹽，但能在高鹽下生長。",
+      "mechanism": "極端嗜鹽古菌（Halobacterium）在胞內累積 K⁺ 與外界平衡，蛋白質帶大量酸性胺基酸、需要鹽才維持構形；耐鹽菌則累積相容溶質（甘胺酸甜菜鹼、脯胺酸），鹽撤除後照常生長。",
+      "example": "腸炎弧菌（Vibrio parahaemolyticus）是需 NaCl 的輕度嗜鹽菌，海鮮以淡水沖洗可降低菌量；S. aureus 是耐鹽菌，可在約 10% NaCl 的火腿、鹹食中生長並產毒。",
+      "confusion": "差別在「需要」還是「耐受」：去掉鹽後嗜鹽菌不長，耐鹽菌反而長得更好。",
+      "basis": "read",
+      "src": [
+        "W2-1"
+      ],
+      "lesson": "#micro/micro-environment/micro-hurdles/understand"
+    },
+    {
+      "id": "osmophile-xerophile",
+      "en": "Osmophile and xerophile",
+      "zh": "嗜高滲菌與嗜乾菌",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "嗜高滲菌（osmophile）指能在高糖等高滲透壓下生長的微生物，多為酵母；嗜乾菌（xerophile）指能在低 aw 乾燥食品中生長的微生物，多為黴菌。",
+      "mechanism": "兩者都在胞內累積甘油、阿拉伯醣醇等多元醇作為相容溶質，與外界水勢平衡而不抑制酵素；所以能在一般細菌與酵母停止生長的 aw（0.85 以下）下繼續生長。",
+      "example": "Zygosaccharomyces rouxii 使蜂蜜、糖漿、果醬發酵；Xeromyces bisporus 在約 0.64 水活性仍能萌發，Eurotium、Aspergillus 使穀物、乾果發黴。",
+      "confusion": "與嗜鹽菌不同：嗜鹽菌是需要 NaCl，嗜高滲菌是耐受高糖的滲透壓，嗜乾菌強調低 aw 的乾燥環境；三者都屬低 aw 下能生長的類群。",
+      "basis": "read",
+      "src": [
+        "W2-4"
+      ],
+      "lesson": "#micro/micro-environment/micro-hurdles/understand"
+    },
+    {
+      "id": "heat-cold-shock-proteins",
+      "en": "Heat shock and cold shock proteins",
+      "zh": "熱休克蛋白與冷休克蛋白",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "溫度驟升或驟降時細胞大量、短暫合成的一組保護蛋白：熱休克蛋白（HSP）保護蛋白質，冷休克蛋白（CSP）保護核酸的轉錄與轉譯。",
+      "mechanism": "HSP 多為分子伴護蛋白（DnaK、DnaJ、GrpE、GroEL），協助錯誤摺疊的蛋白重新摺疊，Clp、Lon 蛋白酶分解無法修復者；CSP（CspA 家族）結合 mRNA，解開低溫下穩定的二級結構，讓轉錄轉譯繼續。",
+      "example": "先經亞致死溫和加熱的 Listeria 再受高溫，D 值變大、較難殺；Listeria 靠冷休克蛋白等機制能在 4 °C 冷藏下增殖。",
+      "confusion": "休克蛋白是溫度驟變時的暫時反應；嗜冷菌持續表現的冷馴化蛋白（Caps）與嗜熱菌本身耐熱的蛋白構造，則是長期特性。",
+      "basis": "read",
+      "src": [
+        "W2-3"
+      ],
+      "lesson": "#micro/micro-environment/micro-cold-adaptation/understand"
+    },
+    {
+      "id": "compatible-solute",
+      "en": "Compatible solute",
+      "zh": "相容溶質",
+      "group": "factors",
+      "star": false,
+      "asked": [],
+      "definition": "細胞在高滲透壓或低 aw 下累積到高濃度、用來維持膨壓，卻不干擾酵素與代謝的小分子有機物。",
+      "mechanism": "輕度壓力時先吸收 K⁺ 與麩胺酸，壓力強時改以甘胺酸甜菜鹼、脯胺酸、肉鹼、海藻糖（真菌用甘油）取代；它們被排擠在蛋白質表面之外，反而穩定蛋白的天然構形，也能減輕冷與熱的傷害。",
+      "example": "Listeria monocytogenes 從肉品、蔬菜吸收甘胺酸甜菜鹼與肉鹼，因而能在高鹽且冷藏的即食食品中生長；海水魚肌肉的 TMAO 也是一種滲透調節物。",
+      "confusion": "與保濕劑（humectant）不同：保濕劑是加進食品降低 aw 的成分（如甘油、山梨醇），相容溶質是菌在細胞內累積的；同一分子可兼兩種角色，差別在位置。",
+      "basis": "read",
+      "src": [
+        "W2-3"
+      ],
+      "lesson": "#micro/micro-environment/micro-hurdles/understand"
+    },
+    {
+      "id": "sulfur-stinker",
+      "en": "Sulfur stinker (sulfide spoilage)",
+      "zh": "硫臭腐敗（硫化物腐敗）",
+      "group": "spoilage",
+      "asked": [
+        {
+          "year": 110,
+          "q": "10-b",
+          "points": 4
+        }
+      ],
+      "definition": "低酸性罐頭食品由嗜熱、厭氧、產內生孢子且能還原硫酸鹽的細菌 Desulfotomaculum nigrificans（舊名 Clostridium nigrificans）引起的腐敗，產生硫化氫而有臭蛋味。",
+      "mechanism": "耐熱內生孢子在殺菌不足後殘存，於高溫貯存時萌發；代謝產生 H₂S，與鐵反應使產品變黑；因 H₂S 溶於產品，罐頭通常不膨罐，外觀看不出來。",
+      "example": "罐頭玉米、豌豆等 pH 5.3 以上的低酸性蔬菜；罐頭在熱帶或未充分冷卻的倉庫中更易發生。",
+      "confusion": "平酸腐敗（flat sour，Geobacillus stearothermophilus）同樣不膨罐但是變酸、無臭；TA 腐敗（Clostridium thermosaccharolyticum）會產氣膨罐；三者都是嗜熱內生孢子菌、都代表殺菌或冷卻不足。",
+      "basis": "secondary",
+      "src": [
+        "T11"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-indicators/understand"
+    },
+    {
+      "id": "metabiosis",
+      "en": "Metabiosis",
+      "zh": "代謝接力（一種微生物為另一種創造條件）",
+      "group": "spoilage",
+      "asked": [
+        {
+          "year": 110,
+          "q": "10-c",
+          "points": 4
+        }
+      ],
+      "definition": "一種微生物的生長或代謝改變環境或提供基質，使原本不能或不易生長的另一種微生物得以生長；兩者不需同時共存，常呈先後接替。",
+      "mechanism": "先來者消耗氧氣、改變 pH、分解大分子成小分子（胜肽、胺基酸、糖）或移除抑制物，後來者利用這些條件；Gram 等把「一種菌為另一種菌的腐敗反應產生基質」稱為 metabiosis。",
+      "example": "腐敗：好氣菌耗氧後厭氧菌接手；蛋白分解菌釋出胺基酸供產胺菌生成生物胺。發酵：優格中 Streptococcus thermophilus 與 Lactobacillus bulgaricus 互供甲酸與胜肽；醬油醪中乳酸菌酸化後酵母才生長。",
+      "confusion": "與共生（symbiosis，雙方同時互利）不同，metabiosis 強調先後與單向的條件創造；與拮抗相反（拮抗是抑制，metabiosis 是促進）。",
+      "basis": "secondary",
+      "src": [
+        "T12"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-community-metabolism/understand"
+    },
+    {
+      "id": "specific-spoilage-organism",
+      "en": "Specific spoilage organism (SSO)",
+      "zh": "特定腐敗菌",
+      "group": "spoilage",
+      "star": true,
+      "asked": [],
+      "definition": "食品起始菌相中，實際產生腐敗異味與異臭、決定該食品貨架期的少數菌種。",
+      "mechanism": "內在與外在因子篩選出長得最快、又能產生特定代謝物（TMA、H₂S、胺）的菌；腐敗程度取決於 SSO 的數量與代謝活性，所以用 SSO 菌數或其代謝物預測剩餘貨架期，比總菌數準。",
+      "example": "冰藏有氧海水魚的 SSO 是 Shewanella putrefaciens，約 10⁸–10⁹ CFU/g 才腐敗；CO₂ 包裝魚的 Photobacterium phosphoreum 在約 10⁷ CFU/g 就出現異味。",
+      "confusion": "與總生菌數不同：總菌數包含不產腐敗物的菌，同樣菌數不代表同樣腐敗；SSO 也隨儲存條件改變，同一種魚換包裝就換 SSO。",
+      "basis": "read",
+      "src": [
+        "W2-6"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-selection/understand"
+    },
+    {
+      "id": "flat-sour-spoilage",
+      "en": "Flat sour spoilage",
+      "zh": "平酸腐敗",
+      "group": "spoilage",
+      "star": true,
+      "asked": [],
+      "definition": "罐頭內容物被嗜熱、兼性厭氧的產孢菌發酵變酸，但不產氣、罐蓋仍平的腐敗。",
+      "mechanism": "Geobacillus stearothermophilus 的內生孢子比肉毒桿菌更耐熱，能撐過以 12D 設計的商業殺菌；罐頭冷卻太慢或存放在 50–55 °C 時萌發，把醣發酵成乳酸等有機酸，不產氣所以不膨罐，開罐才發現 pH 下降。",
+      "example": "罐頭玉米、豌豆等低酸性蔬菜；酸性的番茄製品由 Bacillus coagulans 造成平酸。只檢出孢子菌表示殺菌或冷卻不足，不是漏罐。",
+      "confusion": "與 TA 腐敗（產 H₂ 與 CO₂ 而膨罐）和硫臭腐敗（產 H₂S 變黑、也不膨罐）不同；平酸是變酸、無臭、不膨罐，屬品質問題而非肉毒風險。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "scombroid-poisoning",
+      "en": "Scombroid (histamine) poisoning",
+      "zh": "組織胺中毒（鯖科魚中毒）",
+      "group": "spoilage",
+      "star": true,
+      "asked": [],
+      "definition": "吃下溫度濫用後含高量組織胺的魚（鮪、鯖、鰹、鬼頭刀、沙丁魚等）所引起的類過敏中毒，是微生物生成的化學危害，不是感染。",
+      "mechanism": "這些魚肌肉含大量游離組胺酸；Morganella morganii 等具組胺酸脫羧酶的細菌在溫度濫用時把它脫羧成組織胺；組織胺耐熱，一旦形成無法以清洗、冷凍或加熱去除。",
+      "example": "食後數分鐘到數小時出現臉紅、紅疹、頭痛、口中刺痛與腹瀉；FDA 以 50 ppm 為腐敗指標、500 ppm 為危害（2021 草案擬降為 35 與 200 ppm）；預防靠捕撈後立即冰藏。",
+      "confusion": "與魚類過敏（個人的 IgE 免疫反應，與魚是否新鮮無關）不同；也不同於細菌感染型中毒：煮熟殺死細菌，但去不掉已形成的組織胺。",
+      "basis": "read",
+      "src": [
+        "W2-10"
+      ],
+      "lesson": "#micro/micro-hazards/micro-seafood-hazard-evidence/understand"
+    },
+    {
+      "id": "putrefaction",
+      "en": "Putrefaction",
+      "zh": "蛋白質腐敗（腐敗臭）",
+      "group": "spoilage",
+      "star": false,
+      "asked": [],
+      "definition": "微生物（多在缺氧下）分解蛋白質與胺基酸，產生惡臭含氮、含硫化合物的腐敗。",
+      "mechanism": "蛋白酶水解成胜肽與胺基酸；脫羧生成胺（離胺酸→屍胺、組胺酸→組織胺），脫胺放出 NH₃，含硫胺基酸放出 H₂S 與硫醇，色胺酸生成吲哚與糞臭素；NH₃ 與胺為鹼，所以 pH 上升。",
+      "example": "冷藏肉菌數約 10⁷ CFU/cm²、葡萄糖用盡後才出現腐敗臭；低酸性罐頭肉品殺菌不足時，Clostridium sporogenes 等產孢厭氧菌造成腐臭並膨罐。",
+      "confusion": "與醣類發酵的變酸（酸、氣、酒味，pH 下降）和脂質的酸敗（rancidity，水解或氧化成哈喇與肥皂味）不同：腐敗臭專指蛋白質的分解。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-selection/understand"
+    },
+    {
+      "id": "ta-spoilage-swell",
+      "en": "Thermophilic anaerobe (TA) spoilage and swells",
+      "zh": "嗜熱厭氧菌腐敗與膨罐",
+      "group": "spoilage",
+      "star": false,
+      "asked": [],
+      "definition": "嗜熱厭氧產孢菌 Thermoanaerobacterium thermosaccharolyticum（舊名 Clostridium thermosaccharolyticum）在罐頭中分解醣，產生 H₂ 與 CO₂ 使罐膨脹的腐敗。",
+      "mechanism": "耐熱孢子撐過殺菌，在高溫貯存時萌發，醣解產酸並放出大量 H₂、CO₂，罐內壓力抵消真空；膨罐依序為 flipper（真空不足、敲擊才彈起）→ springer → soft swell（可壓下）→ hard swell（兩端鼓起壓不下）。",
+      "example": "pH 4.6 以上的低酸、中酸性罐頭蔬菜在熱帶或未充分冷卻的倉庫中發生，開罐有酸味、乳酪味。FDA 將所有膨罐視為潛在健康危害，必須取樣檢查。",
+      "confusion": "與氫膨罐（hydrogen swell）不同：氫膨罐是酸性食品腐蝕罐材的化學反應，無微生物；也不同於平酸腐敗（不產氣），以及嗜溫厭氧菌膨罐（可能是肉毒桿菌）。",
+      "basis": "read",
+      "src": [
+        "W2-7"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "rope-bread",
+      "en": "Rope (ropy bread)",
+      "zh": "黏絲病（麵包黏絲）",
+      "group": "spoilage",
+      "star": false,
+      "asked": [],
+      "definition": "撐過烘焙的 Bacillus 內生孢子在麵包心萌發，使麵包心變軟發黏、剝開時拉出絲狀物並有甜腐臭的腐敗。",
+      "mechanism": "烘焙時麵包心溫度只略低於 100 °C，殺不死 B. subtilis、B. licheniformis、B. amyloliquefaciens 的孢子；在 25 °C 以上、aw ≥ 0.95、pH > 5 時萌發，分泌胞外多醣與蛋白，並以澱粉酶、蛋白酶分解麵包心。",
+      "example": "麵粉可含 10³ 孢子/g 以上；夏季濕熱時的高水分麵包最常見，帶爛甜瓜或鳳梨般氣味。以酸麵種、丙酸鹽或醋酸鹽降低 pH，並快速冷卻防治。",
+      "confusion": "與麵包發黴不同：發黴是烤後冷卻、切片時落下的黴菌孢子長在表面；黏絲是內部撐過烘焙的細菌孢子。",
+      "basis": "read",
+      "src": [
+        "W2-8"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "soft-rot",
+      "en": "Soft rot",
+      "zh": "軟腐",
+      "group": "spoilage",
+      "star": false,
+      "asked": [],
+      "definition": "微生物分泌果膠分解酵素，分解植物細胞間的中膠層，使蔬果組織軟爛、水浸狀的腐敗，主要由 Pectobacterium（舊屬 Erwinia）引起。",
+      "mechanism": "Pectobacterium carotovorum 經第二型分泌系統分泌果膠酸裂解酶、多聚半乳糖醛酸酶與纖維素酶，菌量夠高時才由群體感應啟動；果膠被切斷後細胞彼此分離、死亡，汁液流出供菌利用。",
+      "example": "馬鈴薯、胡蘿蔔、甘藍、萵苣，菌多由碰傷傷口進入，高濕與溫暖加快；蔬菜 pH 5–7，適合細菌。",
+      "confusion": "與水果的黴菌腐敗（灰黴 Botrytis cinerea、青黴）不同：水果 pH 低於 4.5，多由黴菌腐敗；蔬菜近中性，軟腐細菌為主。黴菌 Rhizopus 也可造成軟腐，看病原屬細菌或黴菌。",
+      "basis": "read",
+      "src": [
+        "W2-9"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "tma-tmao",
+      "en": "Trimethylamine (TMA / TMAO)",
+      "zh": "三甲胺與氧化三甲胺",
+      "group": "spoilage",
+      "star": false,
+      "asked": [],
+      "definition": "氧化三甲胺（TMAO）是海水魚肌肉中無臭的滲透調節物；腐敗菌把它還原成有魚腥味的三甲胺（TMA），TMA 是魚類腐敗的指標。",
+      "mechanism": "魚死後缺氧，Shewanella putrefaciens、Photobacterium phosphoreum、Vibrio 等以 TMAO 作為無氧呼吸的最終電子接受者（TMAO 還原酶），還原成 TMA；淡水魚幾乎不含 TMAO，所以少有這種魚腥。",
+      "example": "冰藏有氧魚在 TMA-N 約 10–15 mg/100 g 時被拒收，CO₂ 包裝的鱈魚約 30 mg/100 g；海水魚死後 pH 6.1–6.8，比肉更易腐敗。",
+      "confusion": "與總揮發性鹽基態氮（TVB-N，含 NH₃、DMA、TMA 的總和）不同；冷凍鱈類的二甲胺（DMA）與甲醛是魚自身酵素分解 TMAO 而來，不是細菌。",
+      "basis": "read",
+      "src": [
+        "W2-6"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "infection-intoxication",
+      "en": "Foodborne infection vs intoxication",
+      "zh": "感染型與毒素型食物中毒",
+      "group": "pathogens",
+      "asked": [
+        {
+          "year": 107,
+          "q": "5-CD",
+          "points": 6
+        }
+      ],
+      "definition": "感染型：吃進活的病原菌，在腸道增殖或侵入後致病（Salmonella、Listeria、病原性 E. coli）；毒素型：吃進微生物事先在食品中產生的毒素，不需活菌（S. aureus 腸毒素、肉毒桿菌毒素、B. cereus 嘔吐毒素）。",
+      "mechanism": "感染型潛伏期較長（通常 12 小時以上到數天）、常伴發燒；毒素型潛伏期短（數小時）、以嘔吐或神經症狀為主；另有「毒素媒介感染」（毒素在腸道內產生，如 C. perfringens、產志賀毒素 E. coli）。",
+      "example": "S. aureus 腸毒素耐 100 °C 30 分鐘以上，加熱過的食品仍可中毒；Salmonella 則加熱即可殺滅。",
+      "confusion": "預防重點不同：毒素型要防止產毒（溫度管理、避免菌先大量生長），感染型要殺滅或避免活菌殘存與交叉污染。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-hazards/micro-infection-intoxication/understand"
+    },
+    {
+      "id": "toxico-infection",
+      "en": "Toxico-infection",
+      "zh": "毒素媒介感染（中間型）",
+      "group": "pathogens",
+      "star": true,
+      "asked": [],
+      "definition": "吃下大量活菌（常 >10⁶），菌在腸道內增殖或形成孢子時才產生毒素而致病的食品中毒型別，介於感染型與毒素型之間。",
+      "mechanism": "食品中沒有預先形成的毒素，所以毒素耐不耐熱與再加熱無關；要等活菌通過胃到小腸、在腸腔內表現毒素基因，潛伏期因此落在兩型之間（約 6–16 小時）。產氣莢膜梭菌的腸毒素（CPE）與形成孢子同步釋出，仙人掌桿菌腹瀉型則在小腸分泌不耐熱的大分子腸毒素。",
+      "example": "大鍋燉肉、肉汁冷卻太慢：產氣莢膜梭菌在 43–45 °C 倍增不到 10 分鐘，熟食未在 2 小時內冷藏即達致病菌量。",
+      "confusion": "與毒素型的差別在毒素在哪裡形成：毒素型吃下食品中已做好的毒素，菌死活不影響；毒素媒介感染一定要吃到大量活菌，所以充分再加熱有效。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-hazards/micro-infection-intoxication/understand"
+    },
+    {
+      "id": "enterotoxin",
+      "en": "Enterotoxin",
+      "zh": "腸毒素",
+      "group": "pathogens",
+      "star": true,
+      "asked": [],
+      "definition": "作用在腸道、引起嘔吐或水瀉的外毒素（exotoxin）；可由菌在食品中預先形成，也可由活菌在腸道內產生。",
+      "mechanism": "依標的分兩類：使腸黏膜分泌離子與水而水瀉者（如霍亂毒素型 A-B 毒素活化 cAMP、產氣莢膜梭菌 CPE 破壞緊密連接），以及作用在腸道神經、經迷走神經引起嘔吐者（金黃色葡萄球菌腸毒素 SE、cereulide）。SE 同時是超級抗原（superantigen），非專一地刺激 T 細胞大量釋出細胞激素。",
+      "example": "手工處理的火腿、鮪魚沙拉中金黃色葡萄球菌長到 10⁵ CFU/g 以上，腸毒素累積到致病量（少於 1 µg）；SE 耐熱又耐胃蛋白酶與胰蛋白酶，再加熱不能補救。",
+      "confusion": "與內毒素（endotoxin）不同：內毒素是革蘭氏陰性菌外膜的脂質 A，不是蛋白質、也不以腸道為標的；腸毒素是蛋白質外毒素，有的耐熱、有的不耐熱，要個別說明。",
+      "basis": "read",
+      "src": [
+        "W3-1"
+      ],
+      "lesson": "#micro/micro-hazards/micro-infection-intoxication/understand"
+    },
+    {
+      "id": "mycotoxin-aflatoxin",
+      "en": "Mycotoxin (aflatoxin)",
+      "zh": "黴菌毒素（黃麴毒素）",
+      "group": "pathogens",
+      "star": true,
+      "asked": [],
+      "definition": "黴菌毒素是黴菌產生的次級代謝物，攝食後對人或動物有毒；黃麴毒素是其中毒性最強的一群，由 Aspergillus flavus 與 A. parasiticus 產生，常見 B1、B2、G1、G2 四型。",
+      "mechanism": "黃麴毒素 B1 在肝臟被細胞色素 P450 氧化成 8,9-環氧化物，與 DNA 鳥嘌呤形成加成物，造成 TP53 第 249 密碼子（R249S）突變而致肝細胞癌；B 型肝炎帶原者的風險再加成。泌乳動物吃下 B1 後在乳中出現代謝物 M1。多數黴菌毒素化學安定，一般加工與烹調無法去除。",
+      "example": "玉米、稻米、花生、樹堅果（開心果、杏仁）、香辛料與乳品；黃麴毒素耐熱，一般烹調去除不了，所以控制靠收穫後快速乾燥、儲存在水活性 0.70 以下並檢驗原料。",
+      "confusion": "與細菌毒素不同：黴菌毒素不靠活菌致病，挑掉長黴的部分或加熱都不能保證安全，控制在田間與乾燥貯藏（降低水活性、防蟲傷）。黃麴毒素是慢性致癌物，不是急性食品中毒的常見原因。",
+      "basis": "read",
+      "src": [
+        "W3-3"
+      ],
+      "lesson": "#micro/micro-cases/micro-spoilage-foods/understand"
+    },
+    {
+      "id": "exotoxin-endotoxin",
+      "en": "Exotoxin vs endotoxin",
+      "zh": "外毒素與內毒素",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "外毒素是活菌分泌到環境中的蛋白質毒素，多由革蘭氏陽性菌產生；內毒素是革蘭氏陰性菌外膜脂多醣（LPS）的脂質 A，在菌死亡或分裂時釋出。",
+      "mechanism": "外毒素是蛋白質，所以作用專一（結合特定受體：A-B 毒素、打孔型毒素、超級抗原）、多數不耐熱（約 41 °C 以上即變性，少數例外），可用甲醛處理成類毒素（toxoid）做疫苗。脂質 A 則引發全身性發炎與發燒，毒性低得多（LD50 0.24 mg/kg，肉毒毒素 0.000001 mg/kg，差約 24 萬倍），但耐熱，121 °C 要 45 分鐘才失活。",
+      "example": "肉毒桿菌神經毒素、葡萄球菌腸毒素屬外毒素；沙門氏菌、大腸桿菌死亡後釋出的內毒素可使注射用水或輸液致熱，所以製藥用水要做細菌內毒素試驗。",
+      "confusion": "不要用「菌內／菌外」記：內毒素是細胞壁本來的構造成分，不是菌「分泌在細胞內」的毒素；殺菌不等於去毒，內毒素在一般殺菌後仍留在產品中。",
+      "basis": "read",
+      "src": [
+        "W3-1"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "infective-dose",
+      "en": "Infective dose",
+      "zh": "致病劑量（感染劑量）",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "引起感染或發病所需吃進的病原菌數或病毒顆粒數；實驗上以 ID₅₀（使 50% 受試對象發生感染的劑量）表示。",
+      "mechanism": "數值由病原的胃酸耐受性、附著與侵入能力，以及宿主的胃酸、腸道菌群與免疫狀態共同決定，所以同一病原在高風險族群的劑量低得多。致病劑量決定控制策略：低劑量病原不必在食品中增殖，少量交叉污染就足以致病，靠冷藏擋不住；高劑量病原要先在食品中長到一定菌數，控制溫度與時間就有效。",
+      "example": "諾羅病毒 1–10 個顆粒、志賀氏菌 10–200 個、大腸桿菌 O157:H7 10–100 個、沙門氏菌低可到 1 個；霍亂弧菌 ID₅₀ 約 10⁶，腸炎弧菌也屬高劑量型。",
+      "confusion": "與 LD₅₀ 不同：ID₅₀ 問「多少個菌會感染一半的人」，LD₅₀ 問「多少量會殺死一半的動物」，後者常用於毒素的毒性比較。疫情推估的劑量常低於動物試驗值，不能當食品規格。",
+      "basis": "read",
+      "src": [
+        "W3-10"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "cereulide",
+      "en": "Cereulide (emetic toxin)",
+      "zh": "嘔吐毒素（cereulide）",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "仙人掌桿菌（Bacillus cereus）嘔吐型在食品中預先形成的環狀十二depsipeptide 毒素，結構類似抗生素 valinomycin，造成以嘔吐為主的毒素型食品中毒。",
+      "mechanism": "由 ces 基因簇（位於 270 kb 巨質體）上的非核糖體胜肽合成酶製造。cereulide 是親脂性的鉀離子載體（K⁺ ionophore），把 K⁺ 帶進粒線體而破壞膜電位，使粒線體腫脹、ATP 生成與呼吸下降；在胃與小腸結合 5-HT₃ 受體，活化迷走神經傳入纖維而引發嘔吐。",
+      "example": "煮好的白飯或炒飯放室溫：孢子耐過煮飯，發芽增殖後產毒；疫情食品中測到 0.01–1.28 µg/g，攝食後 0.5–5 小時嘔吐。澱粉類食品累積最多。",
+      "confusion": "與同一菌的腹瀉型腸毒素相反：腹瀉型是大分子蛋白、在小腸才形成、不耐熱酸與蛋白酶，屬毒素媒介感染；cereulide 在 121 °C 2 小時與 pH 2–10 都安定，再加熱完全無法補救。",
+      "basis": "read",
+      "src": [
+        "W3-4"
+      ],
+      "lesson": "#micro/micro-hazards/micro-infection-intoxication/understand"
+    },
+    {
+      "id": "botulinum-neurotoxin",
+      "en": "Botulinum neurotoxin",
+      "zh": "肉毒桿菌神經毒素",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "肉毒桿菌（Clostridium botulinum）在缺氧、pH 4.6 以上的食品中產生的 A-B 型外毒素，造成以對稱性下行肌肉無力為特徵的鬆弛性麻痺。",
+      "mechanism": "B 次單元結合運動神經末梢的受體，毒素經胞吞進入；酸性囊泡中 A 次單元釋出並進入細胞質，以鋅依賴的蛋白酶活性切斷 SNARE 蛋白，阻斷乙醯膽鹼釋放，所以是鬆弛性而非痙攣性麻痺。數 ng 即致病，是已知毒性最強的蛋白質之一（LD50 約 0.000001 mg/kg）。",
+      "example": "家庭自製低酸罐頭、真空包裝煙燻魚、香腸；潛伏期 18–36 小時（因為毒素要被吸收並到達神經末梢）。嬰兒肉毒症則與蜂蜜中的孢子有關。",
+      "confusion": "毒素本身不耐熱，80 °C 10 分鐘或煮沸 10 分鐘即被破壞，所以食用前煮沸可補救；孢子卻耐熱，低酸罐頭仍須達 12D（F₀ 約 2.5–3 分）。葡萄球菌腸毒素耐熱，兩者不可類推。",
+      "basis": "read",
+      "src": [
+        "W3-1"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "stec-hus",
+      "en": "Shiga toxin-producing E. coli (STEC) and HUS",
+      "zh": "產志賀毒素大腸桿菌與溶血性尿毒症候群",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "STEC 是能產生志賀毒素（Shiga toxin，因與 Shigella dysenteriae 的毒素相似而得名）的大腸桿菌，代表血清型為 O157:H7；HUS 是其併發的溶血性尿毒症候群，表現為溶血性貧血、血小板低下與急性腎衰竭。",
+      "mechanism": "毒素基因由噬菌體帶入。菌在大腸定殖後釋出志賀毒素，B 次單元結合血管內皮細胞的 Gb3 受體，A 次單元切除 28S rRNA 的一個腺嘌呤而停止蛋白質合成，內皮受損後形成微血栓，腎小球與腦的小血管受害。",
+      "example": "絞牛肉、生乳、未殺菌蘋果汁、芽菜；菌耐酸（pH 可低到 4.4）、7–50 °C 生長、致病量僅 10–100 個，食品各部位達 70 °C 以上才可殺滅。",
+      "confusion": "HUS 不是感染的必然結果：最多約 10% 病人發生，致死率 3–5%，以幼童與老人為主。此時不應使用止瀉藥或抗生素（可能增加毒素釋出），所以控制重點在加熱與生熟分開，而非治療。",
+      "basis": "read",
+      "src": [
+        "W3-2"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "norovirus",
+      "en": "Norovirus",
+      "zh": "諾羅病毒",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "無套膜的單股 RNA 病毒（27–32 nm），是急性腸胃炎與食媒疫情最常見的病原，潛伏期 12–48 小時，以嘔吐與水瀉為主。",
+      "mechanism": "不在食品中增殖，只被食品攜帶，所以菌數管理無用；致病量僅 1–10 個顆粒，而病人糞便與嘔吐物含量極高。衣殼無脂質外膜，所以酒精乾洗手效果差，要用肥皂洗手與含氯消毒劑；也耐冷凍與一般酸度。一般培養細胞不易培養，檢驗靠 RT-qPCR。",
+      "example": "生蠔等濾食性雙殼貝（在消化腺濃縮病毒）、經手處理的沙拉與即食食品；症狀多在 1–3 天緩解，但痊癒後仍可排出病毒兩週以上，所以患病員工須停止作業。",
+      "confusion": "與細菌性食品中毒不同：沒有「在食品中增殖到致病量」這一步，控制點是手部衛生、病人停工與貝類充分加熱（中心 90 °C 90 秒等建議），而不是冷藏或低水活性。",
+      "basis": "read",
+      "src": [
+        "W3-12",
+        "W3-10"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "emerging-pathogen",
+      "en": "Emerging pathogen",
+      "zh": "新興病原",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "新被辨認出來、或新被確認可經食品傳播，或發生率與地理範圍正快速上升的病原；已知而一度下降又再增加者稱再現病原（re-emerging）。",
+      "mechanism": "出現的原因在食品系統而非菌變強：大規模集中生產使單一污染擴散到廣大地區、冷藏即食食品與長保存期給耐冷菌時間、全球貿易把生鮮農產與新食材帶進新市場、檢驗技術（WGS、cgMLST）提升辨認能力，以及抗生素使用造成的抗藥性。",
+      "example": "大腸桿菌 O157:H7（1982 年才被辨認）、彎曲桿菌（1970 年代末才確認為人類致病菌）、李斯特菌（1980 年代確認經食品傳播）、Cronobacter sakazakii 與嬰兒配方奶粉。",
+      "confusion": "不是「新發現的細菌」：多數新興病原本來就存在，改變的是我們的食品系統與檢出能力。所以疫情增加也可能只反映監測變好，判讀時要先看檢驗方法有沒有換。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-measurement/micro-outbreak-evidence/understand"
+    },
+    {
+      "id": "opportunistic-pathogen",
+      "en": "Opportunistic pathogen",
+      "zh": "伺機性病原",
+      "group": "pathogens",
+      "star": false,
+      "asked": [],
+      "definition": "只在宿主防禦被破壞時才致病的微生物；相對的主要病原（primary pathogen）不論宿主菌群或免疫狀態如何都能致病。",
+      "mechanism": "致病靠機會而非專一的毒力因子：抗生素清掉常駐菌群（競爭排除消失）、黏膜或皮膚屏障被導管或手術破壞、免疫抑制或糖尿病、或菌進入原本不存在的部位。所以同一株菌在腸道無害、在膀胱或血流就致病。",
+      "example": "白色念珠菌在抗生素療程後過度生長；Staphylococcus epidermidis 在導管與植入物上形成生物膜；食品相關者如 Cronobacter sakazakii 對早產兒、李斯特菌對孕婦與免疫低下者（高風險族群食品標示的理由）。",
+      "confusion": "與「低致病力」不是同義：伺機性病原在高風險族群的致死率可能很高（李斯特菌侵襲型約 20–30%），所以即食食品的規格要以高風險族群訂，不能用健康成人的致病劑量。",
+      "basis": "read",
+      "src": [
+        "W3-10"
+      ],
+      "lesson": "#micro/micro-hazards/micro-pathogen-profiles/understand"
+    },
+    {
+      "id": "12d-concept",
+      "en": "12D concept",
+      "zh": "12D 概念（肉毒桿菌殺菌值）",
+      "group": "control",
+      "asked": [
+        {
+          "year": 114,
+          "q": "八-3",
+          "points": 4
+        }
+      ],
+      "definition": "低酸性罐頭（pH > 4.6）的商業殺菌設計目標：熱處理要足以使 Clostridium botulinum 內生孢子減少 12 個對數（10¹² 倍）。",
+      "mechanism": "D 值是指定溫度下菌數降低 90% 所需時間；C. botulinum 內生孢子在 121.1 °C 的 D 值約 0.21 分鐘，12 × 0.21 ≈ 2.52 分鐘，即 F₀ 最低約 2.5–3 分鐘（實務常取 3 分以上）。z 值約 10 °C 用來換算其他溫度的等效時間。",
+      "example": "罐頭玉米、豌豆等低酸性食品的殺菌排程；酸性食品（pH < 4.6）因 C. botulinum 不能生長產毒，不需達 12D。",
+      "confusion": "12D 是對 C. botulinum 內生孢子的安全目標，不是「殺滅所有微生物」；耐熱腐敗菌（如嗜熱平酸菌）可能需要更高的 F₀，那是品質目標。",
+      "basis": "read",
+      "src": [
+        "T3",
+        "T4"
+      ],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "sublethal-injury",
+      "en": "Sublethally injured microorganisms (SIMs)",
+      "zh": "亞致死受傷微生物",
+      "group": "control",
+      "asked": [
+        {
+          "year": 115,
+          "q": "七-3",
+          "points": 3
+        }
+      ],
+      "definition": "經加熱、冷凍、乾燥、酸或消毒劑等處理後，沒有死亡但細胞結構或功能受損的微生物；在適當條件下可修復並恢復生長。",
+      "mechanism": "膜、核糖體或酵素受損，使細胞對選擇性培養基中的鹽、膽鹽或染劑變得敏感；在非選擇性培養基或修復培養後可恢復。量化方式是非選擇性與選擇性培養基計數之差。",
+      "example": "巴氏殺菌後的乳品或熱燙後的蔬菜中受傷的 E. coli、Listeria：若直接用選擇性培養基檢測會低估，貯藏中修復後菌數又回升。",
+      "confusion": "與 VBNC 不同：受傷細胞在非選擇性培養基上仍可形成菌落，VBNC 在任何常規培養基都不長。計數差不等於額外死亡量。",
+      "basis": "read",
+      "src": [
+        "T7",
+        "T14"
+      ],
+      "lesson": "#micro/micro-measurement/micro-injured-cells/understand"
+    },
+    {
+      "id": "radiation-sterilization",
+      "en": "Food irradiation (radiation sterilization)",
+      "zh": "放射線（照射）殺菌",
+      "group": "control",
+      "asked": [
+        {
+          "year": 112,
+          "q": "十一",
+          "points": 10
+        }
+      ],
+      "definition": "以游離輻射（鈷-60 或銫-137 的 γ 射線、10 MeV 以下的電子束、5 MeV 以下的 X 射線）照射食品，在不明顯升溫下殺滅微生物或抑制生理活動的非熱處理。",
+      "mechanism": "直接作用：輻射破壞 DNA 使細胞無法複製；間接作用：水分子被游離產生 H•、•OH 等自由基攻擊 DNA 與膜。劑量單位 kGy。依劑量分：radurization（低劑量延長保存期、抑制發芽殺蟲）、radicidation（1–10 kGy 殺滅病原菌與腐敗菌，相當於巴氏殺菌）、radappertization（> 10 kGy，達商業滅菌，如太空食品、香辛料除菌）。",
+      "example": "香辛料與乾燥蔬菜除菌、馬鈴薯抑芽、冷凍禽肉與絞肉殺滅 Salmonella、E. coli O157。FAO／IAEA／WHO 認為 10 kGy 以下安全且營養適當。",
+      "confusion": "照射不會使食品帶放射性；對酵素與病毒的效果比對細菌差，內生孢子與病毒需較高劑量；高劑量會促進脂質氧化產生異味，所以多搭配低溫、缺氧。",
+      "basis": "read",
+      "src": [
+        "T13"
+      ],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "d-z-f-values",
+      "en": "D value, z value, F value",
+      "zh": "D 值、z 值、F 值",
+      "group": "control",
+      "asked": [],
+      "definition": "D 值：指定溫度下使菌數減少 90%（一個對數）所需時間。z 值：使 D 值改變十倍所需的溫度變化（°C）。F 值：在參考溫度下達到指定殺菌效果所需的等效時間；F₀ 指 121.1 °C、z = 10 °C。",
+      "mechanism": "對數線性死滅模型下 log(N/N₀) = −t/D；不同溫度的 D 值以 z 值換算：log(D₁/D₂) = (T₂ − T₁)/z。F = D × （所需對數減少數）。",
+      "example": "C. botulinum 內生孢子 D₁₂₁ ≈ 0.21 分、z ≈ 10 °C → 12D 的 F₀ ≈ 2.5 分；嗜熱平酸菌 D₁₂₁ 可達 4–5 分，所以品質上常用更高 F₀。",
+      "confusion": "D 值是「時間」、z 值是「溫度差」、F 值是「等效時間」；D 值只在對數線性段成立，有肩部與尾部時需另用模型。",
+      "basis": "read",
+      "src": [
+        "T3",
+        "T4"
+      ],
+      "lesson": "#micro/micro-control/micro-z-temperature/understand",
+      "star": true
+    },
+    {
+      "id": "f0-value",
+      "en": "F₀ value",
+      "zh": "F₀ 值",
+      "group": "control",
+      "star": true,
+      "asked": [],
+      "definition": "以 121.1 °C（250 °F）為參考溫度、z = 10 °C 時，熱處理所累積的等效殺菌時間（分鐘）；是罐頭殺菌排程的通用度量。",
+      "mechanism": "任一瞬間的致死率為 10^[(T − 121.1)/z]，把它沿時間積分即 F₀ = ∫10^[(T−121.1)/z] dt，所以升溫與冷卻階段也有貢獻。設計目標則由 F = D × 對數減少數 得出：肉毒桿菌孢子 D₁₂₁ ≈ 0.21 分，12D 的 F₀ = 12 × 0.21 ≈ 2.52 分（實務取 3 分以上）。",
+      "example": "低酸罐頭的 F₀ 以冷點（罐內升溫最慢處）累積值為準，須經熱穿透試驗確認；耐熱嗜熱平酸菌的品質目標常要求更高的 F₀。",
+      "confusion": "F₀ 不是加熱時間：殺菌釜的加熱時間一定比 F₀ 長，因為熱要傳到冷點。沒有下標的 F 要說清楚參考溫度與 z 值（美規罐頭業慣用 250 °F、z = 18 °F），不同 z 值算出的 F 不能互比。",
+      "basis": "read",
+      "src": [
+        "W3-7"
+      ],
+      "lesson": "#micro/micro-control/micro-z-temperature/understand"
+    },
+    {
+      "id": "commercial-sterility",
+      "en": "Commercial sterility",
+      "zh": "商業滅菌",
+      "group": "control",
+      "star": true,
+      "asked": [],
+      "definition": "21 CFR 113.3 的定義：熱處理後食品中不存在「在正常非冷藏貯運條件下能在該食品中繁殖的微生物」，也不存在「具公共衛生意義的活microorganism（含孢子）」。",
+      "mechanism": "端點是「在該食品、該貯存條件下不會繁殖」，不是絕對無菌，所以同一處理在不同 pH、aw 的食品上成立與否不同；低酸罐頭以肉毒桿菌孢子為對象達 12D。法規也允許第二種路徑：以水活性控制加上熱處理，使食品不含能繁殖的微生物（如高糖、高鹽的熱充填食品）。",
+      "example": "罐頭玉米、豌豆、肉罐；商業滅菌後室溫可長期貯存，但耐熱的嗜熱平酸菌孢子可能殘存，在高溫倉儲下仍造成平酸腐敗。",
+      "confusion": "與滅菌（sterilization，殺滅所有微生物含孢子）不同，也與巴氏殺菌不同：巴氏殺菌只降低營養細胞，產品仍須冷藏或靠低 pH；商業滅菌的目標是常溫保存期內的安定與安全。",
+      "basis": "read",
+      "src": [
+        "W3-5"
+      ],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "pasteurization",
+      "en": "Pasteurization (HTST / UHT)",
+      "zh": "巴氏殺菌（HTST／UHT）",
+      "group": "control",
+      "star": true,
+      "asked": [],
+      "definition": "以足夠的溫度—時間組合殺滅食品中的病原菌與多數營養細胞，但不殺滅孢子的熱處理；產品仍須冷藏或靠低 pH、低 aw 維持安定。",
+      "mechanism": "同樣以 D 值與 z 值設計，乳品以耐熱的 Coxiella burnetii 為對象。法規（21 CFR 131.3）列出等效組合：63 °C 30 分鐘的保持式、72 °C 15 秒的 HTST、89 °C 1 秒；乳脂 10% 以上或加糖者各提高 5 °F。UHT 則為 135–150 °C 數秒加無菌充填。",
+      "example": "鮮乳的 HTST 72 °C 15 秒，需冷藏且保存期數天到兩週；ultra-pasteurized 依法規為 138 °C（280 °F）以上 2 秒以上，冷藏下保存期延長；果汁巴氏殺菌以 5 log 減少大腸桿菌 O157:H7 為目標。",
+      "confusion": "UHT 與 ultra-pasteurized 不同：ultra-pasteurized 仍是冷藏品（只是保存期長），UHT 加無菌充填才是常溫品。巴氏殺菌也不等於「殺光」：鹼性磷酸酶檢驗只證明熱處理足夠，不證明無菌。",
+      "basis": "read",
+      "src": [
+        "W3-6"
+      ],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "high-pressure-processing",
+      "en": "High pressure processing (HPP)",
+      "zh": "高壓處理",
+      "group": "control",
+      "star": true,
+      "asked": [],
+      "definition": "把已包裝食品浸在水中施以 400–600 MPa 的靜水壓數分鐘，在常溫下殺滅營養細胞的非熱殺菌；商業設備範圍約 100–600 MPa。",
+      "mechanism": "依 Le Chatelier 原理，壓力推動使體積變小的變化，所以蛋白質變性、膜脂由流動態變膠態、核糖體解離；200–300 MPa 以上細胞膜開始漏出離子，300 MPa 以上蛋白質變性不可逆，細胞內 pH 下降。壓力等靜地傳遍整個包裝，與食品形狀無關，且不斷共價鍵，所以維生素、色素與風味小分子保留。水每加壓 100 MPa 升溫約 2–3 °C。",
+      "example": "果汁、酪梨醬（guacamole）、即食熟肉片、生蠔脫殼；600 MPa 3 分鐘可使果汁中 E. coli、Salmonella 與 Listeria 達商業要求的對數減少。",
+      "confusion": "只達巴氏殺菌等級：孢子殺不死，產品仍需冷藏或酸性；要殺孢子得用壓力輔助熱殺菌（600 MPa 以上、起始 60–90 °C）。另外要求 aw > 0.8、包材可壓縮約 15%，所以乾燥品、含氣與多孔食品、玻璃罐都不適用。",
+      "basis": "read",
+      "src": [
+        "W3-9",
+        "W3-8"
+      ],
+      "lesson": "#micro/micro-control/micro-nonthermal/understand"
+    },
+    {
+      "id": "biopreservation",
+      "en": "Biopreservation",
+      "zh": "生物保存",
+      "group": "control",
+      "star": true,
+      "asked": [],
+      "definition": "以微生物（保護性菌種）或其天然抗菌代謝物延長保存期、抑制腐敗菌與病原菌的保存方法，用來替代或減少化學防腐劑。",
+      "mechanism": "三條路徑：加入活的保護性菌種（protective culture），靠產酸降 pH、搶奪養分與附著位置（競爭排除）而抑制後來者；加入純化的代謝物，主要是細菌素（nisin、pediocin）與有機酸、雙乙醯、過氧化氫、reuterin；或使用噬菌體專一地減少特定病原。多與低 pH、低 aw、冷藏組成障礙技術，各項強度都可較溫和。",
+      "example": "真空包裝冷藏熟肉片與煙燻魚加入 Lactobacillus 或 Lactococcus piscium 保護性菌種抑制李斯特菌；加工乳酪添加 nisin 抑制 Clostridium 與 Listeria。",
+      "confusion": "與發酵不同：發酵要改變食品的風味與質地，生物保存加入的菌種不應明顯改變感官（低產氣、低產酸或在冷藏下才作用）。保護性菌種不是益生菌，訴求是食品安定而非宿主健康效益。",
+      "basis": "read",
+      "src": [
+        "W3-13"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-competitive-exclusion/understand"
+    },
+    {
+      "id": "thermal-death-time",
+      "en": "Thermal death time (TDT)",
+      "zh": "熱致死時間",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "在固定溫度下，使指定菌量（常為一定數量的孢子懸浮液）達到指定致死效果所需的加熱時間；以 TDT 管或罐在數個溫度測得。",
+      "mechanism": "把各溫度的 TDT 取 log₁₀ 對溫度作圖得熱致死時間曲線（TDT curve），在量測範圍內近似直線，其斜率倒數的絕對值即 z 值；由曲線可把一個溫度的時間換算到另一溫度，F 值就是這條曲線在參考溫度上的讀值。TDT = D × 所需對數減少數，所以同一組數據既給 D 也給 TDT。",
+      "example": "某孢子在 104 °C D 為 27.5 分、116 °C 為 2.2 分，z ≈ 10.9 °C；要 12 個對數減少，116 °C 的 TDT ≈ 12 × 2.2 = 26.4 分。",
+      "confusion": "與 D 值的差別是「端點」：D 值固定為降一個對數，TDT 是降到指定端點（常為 12D 或「無存活」）所需時間，所以引用 TDT 必須同時說起始菌量與判定端點。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "low-acid-canned-food",
+      "en": "Low-acid canned food",
+      "zh": "低酸性罐頭食品",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "21 CFR 113.3：除酒精飲料外，完成品平衡 pH 大於 4.6 且水活性大於 0.85，裝於密封容器（hermetically sealed container）的食品；須以已登錄的殺菌排程（scheduled process）處理。",
+      "mechanism": "pH 4.6 這條線來自肉毒桿菌：4.6 以下其孢子一般不萌發產毒，所以酸性食品只需達到殺滅營養細胞與酵母黴菌的程度（常為沸水殺菌）；4.6 以上、aw 0.85 以上則必須加壓加熱達 12D（F₀ 約 2.5–3 分）。番茄及番茄製品 pH 低於 4.7 者另有排除規定。",
+      "example": "玉米、豌豆、肉類、蘑菇罐頭屬低酸性；泡菜、番茄醬、果醬靠酸化或低 aw 不列入。酸化食品（acidified food）是把低酸原料酸化到 pH 4.6 以下，另依 21 CFR 114 管理。",
+      "confusion": "不是「不酸的食品」憑感官判定：要看完成品的平衡 pH（各成分擴散平衡後）與 aw 兩個條件；加酸不均勻或粒徑過大，局部 pH 仍可能高於 4.6。",
+      "basis": "read",
+      "src": [
+        "W3-5"
+      ],
+      "lesson": "#micro/micro-control/micro-decimal-reduction/understand"
+    },
+    {
+      "id": "radappertization",
+      "en": "Radappertization, radicidation and radurization",
+      "zh": "照射殺菌的三個等級",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "依劑量分級的食品照射：radurization 低劑量（約 1 kGy 以下）延長保存期、抑芽殺蟲；radicidation 1–10 kGy 殺病原與腐敗菌，相當於巴氏殺菌；radappertization 10 kGy 以上達商業滅菌。",
+      "mechanism": "三級的差別只是累積劑量，機制相同：游離輻射直接打斷 DNA 雙股，並使水游離產生 •OH 等自由基間接攻擊 DNA 與膜。效果以 D₁₀ 量化，即使存活數降一個對數所需的劑量（kGy），所以所需劑量 = D₁₀ × 對數減少數。內生孢子與病毒的 D₁₀ 遠高於營養細胞，所以 radappertization 要數十 kGy。",
+      "example": "D₁₀ 參考值：E. coli、Campylobacter 約 0.2–0.4 kGy、Listeria 約 0.4–0.5 kGy、肉毒桿菌孢子 2–4 kGy；火雞胸肉中沙門氏菌 D₁₀ 0.71 kGy，5D 需 3.55 kGy。",
+      "confusion": "照射不會使食品帶放射性；FAO／IAEA／WHO 認為 10 kGy 以下安全且營養適當，所以 radappertization 多限於太空食品與醫療膳等特殊用途，高劑量也會促進脂質氧化產生異味。",
+      "basis": "read",
+      "src": [
+        "W3-8"
+      ],
+      "lesson": "#micro/micro-control/micro-nonthermal/understand"
+    },
+    {
+      "id": "pulsed-electric-field",
+      "en": "Pulsed electric field (PEF)",
+      "zh": "脈衝電場",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "在兩電極之間對可泵送的液體食品施加 10–50 kV/cm（文獻到 80 kV/cm）、寬度微秒級的高壓脈衝，使微生物細胞膜電穿孔而死亡的非熱殺菌。",
+      "mechanism": "外加電場在細胞膜上累積跨膜電位，超過約 1 V 時膜出現孔洞（electroporation）；電場更強或脈衝更多時孔不可逆擴大，細胞質內容物外漏而死亡。跨膜電位與細胞半徑成正比，所以大細胞（酵母）比小細胞（細菌）容易殺死；總處理強度以 kJ/kg 的比能量描述。",
+      "example": "果汁與液蛋的殺菌：在低 pH 下效果較好，與苯甲酸、己二烯酸併用有加成作用；也用於馬鈴薯、甜菜的細胞膜破壞以助切割與萃取。",
+      "confusion": "只適用可泵送、導電度適中且無氣泡的液體，固體與高黏度食品不適用；孢子殺不死，所以與 HPP 一樣只到巴氏殺菌等級，產品仍需冷藏。",
+      "basis": "read",
+      "src": [
+        "W3-8"
+      ],
+      "lesson": "#micro/micro-control/micro-nonthermal/understand"
+    },
+    {
+      "id": "photoreactivation",
+      "en": "Photoreactivation",
+      "zh": "光復活（光修復）",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "經紫外光處理的微生物在可見光下由光解酶（photolyase）修復 DNA 嘧啶二聚體而恢復存活與生長的現象，是紫外光殺菌後菌數回升的原因之一。",
+      "mechanism": "UV-C（254 nm）被 DNA 吸收後使相鄰的胸腺嘧啶形成二聚體，阻斷複製。光解酶辨認二聚體造成的螺旋扭曲並結合，吸收可見光（約 300–500 nm）後改變構形、把二聚體拆回兩個胸腺嘧啶。此修復除胎盤哺乳類外幾乎所有生物都有；另有不需光的暗修復（核苷酸切除修復），由酵素切除含二聚體的片段後以 DNA 聚合酶 I 補回。",
+      "example": "紫外光消毒的水或食品表面若隨即曝於日光或室內照明，部分細菌可修復而復活，所以設計時要給足劑量（以 mJ/cm² 計）並避免處理後見光。",
+      "confusion": "不是「細菌產生抗性」：基因體沒有改變，只是損傷被修復；也與亞致死受傷（SIM）不同，光復活修的是 DNA 二聚體，SIM 指的是膜與酵素受損後在非選擇性培養基上的恢復。",
+      "basis": "read",
+      "src": [
+        "W3-11"
+      ],
+      "lesson": "#micro/micro-control/micro-nonthermal/understand"
+    },
+    {
+      "id": "natamycin",
+      "en": "Natamycin",
+      "zh": "鏈黴菌素（natamycin，又稱納他黴素）",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "由 Streptomyces natalensis 產生的多烯大環內酯類抗真菌劑，用於乾酪與乾燥醃漬肉製品的表面防黴；只抑制酵母與黴菌，對細菌無效。",
+      "mechanism": "結合真菌細胞膜上的麥角固醇（ergosterol），阻斷依賴麥角固醇的膜運輸與膜融合而抑制生長；細菌膜不含麥角固醇，所以完全不受影響。水溶性極低，所以噴塗或浸漬後留在表面，不會滲入食品內部。",
+      "example": "半硬質與半軟質乾酪的外皮、乾式熟成香腸腸衣表面；台灣規定乾酪等用量上限 20 mg/kg，歐盟以表面 1 mg/dm² 且限外層 5 mm 計。",
+      "confusion": "與 nisin 的抑菌範圍正好相反：nisin 只打革蘭氏陽性菌、不抑真菌，natamycin 只打真菌、不抑細菌，所以兩者可一起用在乾酪。中文「鏈黴菌素」易與抗生素 streptomycin（鏈黴素）混淆，作答時寫英文。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-control/micro-preservatives/understand"
+    },
+    {
+      "id": "undissociated-acid",
+      "en": "Weak-acid preservatives (undissociated acid)",
+      "zh": "弱酸防腐劑與未解離酸",
+      "group": "control",
+      "star": false,
+      "asked": [],
+      "definition": "己二烯酸、苯甲酸、丙酸等弱酸的抑菌作用來自不帶電的未解離態（HA）；未解離分率由食品 pH 與酸的 pKa 決定，所以同一添加量在不同 pH 下效力差很多。",
+      "mechanism": "只有未解離的 HA 不帶電、親脂，能擴散穿過細胞膜；進入近中性的細胞質後解離成 H⁺ 與 A⁻，使胞內酸化、陰離子累積，菌必須耗 ATP 以質子泵排酸而停止生長。未解離分率 = 1/(1 + 10^(pH − pKa))，所以 pH = pKa 時為 50%，pH 比 pKa 高一個單位時只剩約 9%。",
+      "example": "苯甲酸 pKa 4.19，用於 pH 4.5 以下的碳酸飲料與醬菜；己二烯酸 4.76、丙酸 4.87，可用到 pH 6 左右的乾酪與麵包。亞硫酸鹽同理，只有分子態 SO₂ 有效，葡萄酒 pH 3–4 時僅約 1–6%。",
+      "confusion": "不是「酸度本身」殺菌：弱酸在同一 pH 下比強酸有效，因為強酸幾乎完全解離、穿不過膜。弱酸多為抑菌（bacteriostatic）而非殺菌，菌數要靠其他障礙才下降。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-control/micro-preservatives/understand"
+    },
+    {
+      "id": "haccp",
+      "en": "HACCP",
+      "zh": "危害分析重要管制點",
+      "group": "safety",
+      "asked": [
+        {
+          "year": 106,
+          "q": "1",
+          "points": 10
+        }
+      ],
+      "definition": "Hazard Analysis and Critical Control Point：以科學方法辨認食品製程中的生物、化學、物理危害，找出可控制這些危害的重要管制點並加以監控的預防性食品安全管理系統。",
+      "mechanism": "七大原則：危害分析、決定重要管制點（CCP）、建立管制界限、監控、矯正措施、驗證、文件紀錄；前有五項前置步驟（組成小組、產品描述、用途、流程圖、現場確認），並以 GMP／衛生標準作業程序為前提計畫。",
+      "example": "豆乾製程：蒸煮或殺菌的溫度時間為 CCP（控制內生孢子與營養細胞），冷卻與冷藏溫度為另一 CCP（防止 B. cereus、C. perfringens 增殖），防腐劑添加量為化學危害的 CCP。",
+      "confusion": "HACCP 是預防系統，不是終產品檢驗；CCP 是「不控制就無法接受」的點，不是每個步驟都是 CCP。",
+      "basis": "read",
+      "src": [
+        "T15"
+      ],
+      "lesson": "#micro/micro-cases/micro-process-validation/understand"
+    },
+    {
+      "id": "critical-control-point",
+      "en": "Critical control point (CCP)",
+      "zh": "重要管制點",
+      "group": "safety",
+      "star": true,
+      "asked": [],
+      "definition": "HACCP 系統中施加控制措施的一個步驟，該控制措施對控制顯著危害（significant hazard）是必要的；失控時沒有後續步驟能補救。",
+      "mechanism": "危害分析先逐步驟列出合理可能發生、不控制就會達到不可接受程度的危害；只在能把該危害預防、消除或降到可接受程度、且是最後關卡的步驟設 CCP，並為它訂管制界限、監測、矯正、查核與紀錄。",
+      "example": "巴氏殺菌乳的加熱步驟（如 72 °C、15 秒）是殺滅非孢子病原的 CCP；豆乾的滷煮殺菌與冷卻（防 B. cereus、C. perfringens 萌發增殖）各是一個 CCP。",
+      "confusion": "與管制點（control point）不同：管制點能控制某些因素但不是必要的，可交給 GHP；不是每個有危害的步驟都是 CCP，設太多會稀釋監測資源。",
+      "basis": "read",
+      "src": [
+        "W4-1"
+      ],
+      "lesson": "#micro/micro-control/micro-haccp/understand"
+    },
+    {
+      "id": "validation-verification",
+      "en": "Validation vs verification",
+      "zh": "確效與查核",
+      "group": "safety",
+      "star": true,
+      "asked": [],
+      "definition": "確效（validation）：取得證據，證明控制措施在正確實施時能把危害控制到指定結果。查核（verification，也譯驗證）：監測以外的方法、測試與評估，判斷控制措施是否正在或曾經按預期運作。",
+      "mechanism": "兩者問的問題不同：確效在設計時、全面實施前（或製程變更後重新確效）回答「這個措施做得到嗎」，依據文獻、挑戰試驗、模型與工廠資料；查核在實施後回答「我們有沒有照做、做得有沒有效」，如紀錄審閱、溫度計校正、成品抽驗。監測則是即時量測參數看是否受控。",
+      "example": "確效：以接種試驗證明 72 °C、15 秒能讓目標病原減少 5 個對數以上；查核：每週審閱溫度紀錄、定期校正溫度計、抽驗成品的腸桿菌科。",
+      "confusion": "確效是事前證明措施「能」有效，查核是事後確認系統「有」照計畫運作；一次成品檢驗未檢出不能取代確效，監測紀錄本身也不是查核，審閱它才是。",
+      "basis": "read",
+      "src": [
+        "W4-1",
+        "W4-2"
+      ],
+      "lesson": "#micro/micro-cases/micro-process-validation/understand"
+    },
+    {
+      "id": "risk-assessment",
+      "en": "Risk assessment",
+      "zh": "風險評估",
+      "group": "safety",
+      "star": true,
+      "asked": [],
+      "definition": "以科學為基礎的程序，依序包含危害辨識、危害特性描述、暴露評估與風險特性描述四步驟，估計特定族群發生不良健康效應的機率與嚴重度及其不確定性。",
+      "mechanism": "危害辨識確認相關的微生物或毒素；危害特性描述交代健康效應的性質與嚴重度，資料足夠時建立劑量反應關係；暴露評估估計食用時的污染頻率與菌量並乘上份量；風險特性描述把三者整合成風險估計，並附變異與不確定性。",
+      "example": "即食食品中 Listeria monocytogenes 的風險評估：以冷藏期間的生長模型估計食用時菌量，接上劑量反應，比較孕婦、老人與一般族群的發病風險。",
+      "confusion": "與風險管理不同：風險評估只做科學估計，選擇管制措施（如訂 FSO、限量）是風險管理；兩者加上風險溝通合稱風險分析。也不同於 HACCP 的危害分析，後者是單一工廠製程層級的工具。",
+      "basis": "read",
+      "src": [
+        "W4-4"
+      ],
+      "lesson": "#micro/micro-growth/micro-risk-integration/understand"
+    },
+    {
+      "id": "critical-limit",
+      "en": "Critical limit",
+      "zh": "管制界限",
+      "group": "safety",
+      "star": false,
+      "asked": [],
+      "definition": "在 CCP 上，與控制措施相關、可觀察或可量測的判準，用來把可接受與不可接受的食品分開。",
+      "mechanism": "界限必須由確效的科學依據導出（如達到指定對數減量所需的溫度與時間），而且能即時監測，所以多用溫度、時間、pH、水活性、厚度、流速等參數，而不用耗時的微生物檢驗；一旦偏離，該批產品立即啟動矯正措施。",
+      "example": "巴氏殺菌：中心溫度 ≥ 72 °C 維持 ≥ 15 秒；酸化食品：成品 pH ≤ 4.6；冷卻：在規定時間內降到規定溫度以下。",
+      "confusion": "與操作界限（operating limit）不同：操作界限是比管制界限更嚴的內部目標值，超出時先調整製程，還沒產生不合格品；超出管制界限才是偏差（deviation）。",
+      "basis": "read",
+      "src": [
+        "W4-1"
+      ],
+      "lesson": "#micro/micro-control/micro-haccp/understand"
+    },
+    {
+      "id": "gmp-ghp",
+      "en": "GMP / GHP",
+      "zh": "良好作業規範／良好衛生規範",
+      "group": "safety",
+      "star": false,
+      "asked": [],
+      "definition": "GHP（good hygiene practices）是食品鏈任一步驟為提供安全、合宜食品而施行的基本措施與條件；GMP（good manufacturing practices）著重製造場所的廠房、設備、製程與品管的規範。",
+      "mechanism": "兩者管的是普遍存在、與特定產品無關的污染來源：人員衛生、原料與供應商、清洗消毒、病媒防治、水質、廠區動線與貯存，用一般性控制把環境條件維持在可接受水準，讓 HACCP 只需處理少數顯著危害。",
+      "example": "生熟食分區與動線、接觸即食食品的器具提高清洗消毒頻率、員工洗手與健康管理；台灣以「食品良好衛生規範準則」規範食品業者。",
+      "confusion": "與 HACCP 不同：GHP／GMP 是全面、一般性的基本條件，不設管制界限；HACCP 針對顯著危害在 CCP 上設界限與監測。部分特別重要的 GHP 可要求更高頻率的監測與查核，但仍不是 CCP。",
+      "basis": "read",
+      "src": [
+        "W4-1"
+      ],
+      "lesson": "#micro/micro-control/micro-haccp/understand"
+    },
+    {
+      "id": "prerequisite-program",
+      "en": "Prerequisite program (PRP)",
+      "zh": "前提方案",
+      "group": "safety",
+      "star": false,
+      "asked": [],
+      "definition": "包含良好衛生規範、良好農業規範與良好作業規範，以及訓練、追溯等程序，建立基本環境與操作條件、作為實施 HACCP 基礎的各項方案。",
+      "mechanism": "HACCP 只能管少數 CCP；若前提方案沒做好，大量本應由清潔、病媒防治、供應商管理解決的污染會被誤當成 CCP 處理，計畫失焦。Codex 要求前提方案在建立 HACCP 前已完整運作並經查核。",
+      "example": "清潔消毒計畫、病媒防治、供應商核可、員工訓練、設備維護與校正、產品追溯與回收程序，都是前提方案。",
+      "confusion": "前提方案與 GHP 不是同義詞：GHP 是前提方案的核心部分，前提方案還包括訓練、追溯等程序；兩者都管一般條件，不同於 HACCP 針對顯著危害的 CCP。",
+      "basis": "read",
+      "src": [
+        "W4-1"
+      ],
+      "lesson": "#micro/micro-control/micro-haccp/understand"
+    },
+    {
+      "id": "fso-po-alop",
+      "en": "Food safety objective (FSO), performance objective and ALOP",
+      "zh": "食品安全目標、執行目標與適當保護水準",
+      "group": "safety",
+      "star": false,
+      "asked": [],
+      "definition": "ALOP（appropriate level of protection）是國家認定適當的公共衛生保護水準；FSO 是食用時危害的最高頻率或濃度，用來達到 ALOP；PO 是食品鏈中某一點不得超過的危害頻率或濃度。",
+      "mechanism": "ALOP 以病例數表達，業者無法直接操作；FSO 把它轉成食用時的菌量上限，PO 再往前推到加工點，PC（performance criterion）則規定單一控制措施要達到的效果（如 5 個對數減量）。三者層層把公共衛生目標換成可執行、可查核的製程要求，並保留業者選擇手段的彈性。",
+      "example": "Codex 舉例：瓶裝水殺菌處理後沙門氏菌的 PO 訂在 −2.0 log CFU/mL 以下，設定時要考慮原水菌量、處理減量，以及處理後的增殖與再污染。",
+      "confusion": "FSO 管的是「食用時」，PO 管的是食品鏈中「較早的某一點」；兩者都不是微生物規格（microbiological criterion），規格是對批次抽樣檢驗的允收判準。",
+      "basis": "read",
+      "src": [
+        "W4-3"
+      ],
+      "lesson": "#micro/micro-growth/micro-risk-integration/understand"
+    },
+    {
+      "id": "predictive-microbiology",
+      "en": "Predictive microbiology",
+      "zh": "預測微生物學",
+      "group": "safety",
+      "star": false,
+      "asked": [],
+      "definition": "用數學模型描述食品中微生物在指定環境條件下的生長、存活或死亡，用來估計沒有直接量測過的情境。",
+      "mechanism": "一級模型描述菌數隨時間變化（如 Baranyi、修正 Gompertz 生長曲線，或對數線性死滅的 D 值）；二級模型描述溫度、pH、水活性怎樣改變一級模型的參數（如平方根模型）；三級模型把兩者整合成軟體或資料庫。模型只在建立它的條件範圍內可靠。",
+      "example": "估計冷藏即食肉品中 L. monocytogenes 在 4 °C 與 8 °C 貯存 14 天的增殖量，用來訂保存期限，或作為風險評估中暴露評估的輸入。",
+      "confusion": "預測微生物學給的是菌量，不是健康風險；它是風險評估中暴露評估的工具，要接上劑量反應才得到風險。外推到別的食品、菌株或條件要另做驗證。",
+      "basis": "read",
+      "src": [
+        "W4-4"
+      ],
+      "lesson": "#micro/micro-growth/micro-risk-integration/understand"
+    },
+    {
+      "id": "indicator-index-organism",
+      "en": "Indicator vs index organism",
+      "zh": "指標菌與指示菌",
+      "group": "indicators",
+      "star": true,
+      "asked": [],
+      "definition": "指標菌（indicator organism）用來指出衛生不良、加工不足或加工後污染；指示菌（index organism）的存在則意味同來源的特定病原可能也存在。",
+      "mechanism": "病原在食品中數量少、分布不均又難驗，所以改驗同來源、數量多出數個數量級、容易培養的菌。指標菌回答「製程或衛生有沒有失效」，指示菌回答「病原在不在」；理想糞便指示菌要只來自腸道、在食品中不增殖、抵抗力不低於病原。",
+      "example": "巴氏殺菌乳的大腸桿菌群或腸桿菌科是指標菌（殺菌後污染）；E. coli 是腸道病原的指示菌；Listeria 屬是 L. monocytogenes 的指示菌。",
+      "confusion": "兩詞常混用，但指標菌數字低不代表沒有病原，指示菌未檢出也不代表病原不存在；生菌數只是一般品質指標，兩者都不是。",
+      "basis": "read",
+      "src": [
+        "W4-6"
+      ],
+      "lesson": "#micro/micro-measurement/micro-indicator-organisms/understand"
+    },
+    {
+      "id": "coliforms",
+      "en": "Coliforms",
+      "zh": "大腸桿菌群",
+      "group": "indicators",
+      "star": true,
+      "asked": [],
+      "definition": "不是分類學名詞，而是操作型定義：革蘭氏陰性、不產內生孢子的兼性厭氧桿菌，在 35 °C、48 小時內發酵乳糖產酸產氣。",
+      "mechanism": "乳糖發酵需 β-半乳糖苷酶，產氣來自甲酸裂解成 CO₂ 與 H₂；這個表現型除了 E. coli，土壤、水與植物中的 Citrobacter、Enterobacter、Klebsiella 等屬也有，且能在食品中增殖，所以只能當衛生指標，不專指糞便。",
+      "example": "MPN 法以 LST 推定、BGLB 確定（35 °C）；固體法用 VRBA 數紫紅色帶膽酸沉澱環的菌落。巴氏殺菌乳驗出大腸桿菌群，代表殺菌後污染。",
+      "confusion": "與糞便大腸桿菌群不同：後者是能在 44.5–45.5 °C 發酵乳糖的子群；生菜驗出大腸桿菌群常來自環境，不能直接推論糞便污染。",
+      "basis": "read",
+      "src": [
+        "W4-5"
+      ],
+      "lesson": "#micro/micro-measurement/micro-indicator-organisms/understand"
+    },
+    {
+      "id": "most-probable-number",
+      "en": "Most probable number (MPN)",
+      "zh": "最確數",
+      "group": "indicators",
+      "star": true,
+      "asked": [],
+      "definition": "把樣品十倍連續稀釋、每稀釋度接種多管（3 或 5 管）液體培養基，由陽性管組合以統計方法估計的菌數，即使觀測結果發生機率最大的菌濃度，單位 MPN/g 或 MPN/100 mL。",
+      "mechanism": "假設菌隨機分布（卜瓦松分布），接種量 m 的一管沒有菌的機率為 e^(−λm)，陽性機率 1 − e^(−λm)；由各稀釋度的陽性比例求最大概似估計 λ。資訊只有幾個陰陽性，所以必附 95% 信賴區間，加管數可收窄。",
+      "example": "大腸桿菌群 3 管法：LST 推定、BGLB 確定，接種 0.1、0.01、0.001 g 得 3-2-0，查表為 93 MPN/g（95% CI 18–420）。",
+      "confusion": "與平板計數（CFU）：MPN 適合菌數低、液態或含顆粒、受傷細胞需液態恢復的樣品，但精密度低；平板計數適合菌數高、要精密且要挑菌落時。",
+      "basis": "secondary",
+      "src": [
+        "W4-5",
+        "W4-8"
+      ],
+      "lesson": "#micro/micro-measurement/micro-mpn/understand"
+    },
+    {
+      "id": "fecal-coliforms",
+      "en": "Fecal coliforms",
+      "zh": "糞便大腸桿菌群",
+      "group": "indicators",
+      "star": false,
+      "asked": [],
+      "definition": "大腸桿菌群中能在較高溫度仍生長並發酵乳糖產氣的子群，又稱耐熱性大腸桿菌群（thermotolerant coliforms）；食品檢驗用 45.5 °C，水與貝類用 44.5 °C。",
+      "mechanism": "提高培養溫度（EC 培養液）篩掉多數只在環境中生長、不耐高溫的大腸桿菌群，使結果較接近腸道來源；但 Klebsiella 也能在此溫度發酵乳糖，相關性被稀釋，所以近期糞便污染改以 E. coli 為指標。",
+      "example": "貝類與其養殖水域的標準指標；MPN 法把 LST 推定陽性管移到 EC 培養液，於 44.5 或 45.5 °C 產氣即計入。",
+      "confusion": "名稱有「糞便」，但不等於全來自糞便（含 Klebsiella）；與 E. coli 的差別是 E. coli 要再以 L-EMB 與 IMViC（++−− 或 −+−−）確認到種。",
+      "basis": "read",
+      "src": [
+        "W4-5"
+      ],
+      "lesson": "#micro/micro-measurement/micro-indicator-organisms/understand"
+    },
+    {
+      "id": "enterobacteriaceae",
+      "en": "Enterobacteriaceae",
+      "zh": "腸桿菌科",
+      "group": "indicators",
+      "star": false,
+      "asked": [],
+      "definition": "革蘭氏陰性、氧化酶陰性、發酵葡萄糖的兼性厭氧桿菌所成的一科；作為指標時以 VRBG（結晶紫中性紅膽鹽葡萄糖洋菜）37 °C 計數。",
+      "mechanism": "以葡萄糖而非乳糖為判準，所以涵蓋不發酵乳糖的沙門氏菌、志賀氏菌與耶爾辛氏菌，範圍比大腸桿菌群廣；這群菌都不耐熱，巴氏殺菌即被殺滅，因此殺菌後檢出可靈敏地反映後污染與清洗消毒成效。",
+      "example": "乳品廠以腸桿菌科取代大腸桿菌群監測殺菌後的填充線；歐盟 EC 2073/2005 以腸桿菌科作為乳粉、嬰兒配方食品的製程衛生標準。",
+      "confusion": "與大腸桿菌群：腸桿菌科看葡萄糖、範圍較大且含病原屬；大腸桿菌群看乳糖產氣。兩者都含環境菌，都不專指糞便。",
+      "basis": "read",
+      "src": [
+        "W4-6"
+      ],
+      "lesson": "#micro/micro-measurement/micro-indicator-organisms/understand"
+    },
+    {
+      "id": "enterococci",
+      "en": "Enterococci",
+      "zh": "腸球菌",
+      "group": "indicators",
+      "star": false,
+      "asked": [],
+      "definition": "人與溫血動物腸道中的革蘭氏陽性、觸酶陰性球菌（主要為 Enterococcus faecalis、E. faecium），能在 6.5% NaCl、pH 9.6、10–45 °C 生長並水解膽汁七葉苷。",
+      "mechanism": "革蘭氏陽性細胞壁使它比大腸桿菌群更耐乾燥、冷凍、高鹽與部分熱處理，在環境中存活較久；所以在大腸桿菌群容易死亡的冷凍、乾燥或高鹽食品與海水中，較能反映過去的糞便污染。",
+      "example": "冷凍調理食品大腸桿菌群陰性、腸球菌卻偏高，提示原料或作業衛生不良；美國 EPA 以腸球菌作為海域遊憩水質的指標。",
+      "confusion": "與大腸桿菌群：腸球菌耐受性高、指向較久以前的污染，大腸桿菌群不耐冷凍、指向近期或殺菌後污染；腸球菌也是部分乳酪與發酵香腸的正常菌，不能一檢出就判污染。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-measurement/micro-indicator-organisms/understand"
+    },
+    {
+      "id": "aerobic-plate-count",
+      "en": "Aerobic plate count (APC)",
+      "zh": "生菌數",
+      "group": "indicators",
+      "star": false,
+      "asked": [],
+      "definition": "在指定培養基與條件下長出的好氧與兼性嗜中溫菌菌落總數（CFU/g），用來指出產品中的微生物量；FDA BAM 用 PCA、35 °C、48 ± 2 小時。",
+      "mechanism": "十倍連續稀釋後傾注或塗抹，只數落在可數範圍的平板（APHA 25–250，ISO 15–300），菌落數÷每盤相當的原樣品量得 CFU/g；只計在此條件下長得出的單位，厭氧菌、嗜冷菌、受傷細胞與成團細胞會被低估。",
+      "example": "原料乳或冷藏魚肉的生菌數高，代表原料品質差、衛生不良或溫度失控，剩餘保存期短；可用來比較殺菌前後或不同班次的衛生狀況。",
+      "confusion": "生菌數是一般品質與衛生指標，與病原沒有固定關係：生菌數低不代表安全，發酵食品生菌數高也不代表腐敗；不同於針對特定群的大腸桿菌群或腸桿菌科。",
+      "basis": "read",
+      "src": [
+        "W4-7"
+      ],
+      "lesson": "#micro/micro-measurement/micro-plate-count/understand"
+    },
+    {
+      "id": "lactic-antagonism",
+      "en": "Lactic antagonism",
+      "zh": "乳酸（菌）拮抗作用",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 114,
+          "q": "八-1",
+          "points": 4
+        }
+      ],
+      "definition": "乳酸菌在生長過程中抑制同一環境中其他微生物（腐敗菌、病原菌）的現象。",
+      "mechanism": "主要靠有機酸（乳酸、醋酸）：未解離的酸穿過細胞膜後在細胞內解離，使細胞質酸化並降低環境 pH；再加上過氧化氫、雙乙醯、reuterin 與細菌素（如 nisin，在細胞膜形成暫時性孔洞）以及對養分與附著位置的競爭。",
+      "example": "優格、泡菜、發酵香腸中乳酸菌快速酸化抑制 Listeria、Salmonella 與腐敗菌；生物保存（biopreservation）即利用此作用。",
+      "confusion": "與競爭排除（competitive exclusion）重疊但不相同：乳酸拮抗強調乳酸菌產生的抑制物質；競爭排除強調已建立的群落讓新來者無法定殖。",
+      "basis": "read",
+      "src": [
+        "T1"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-competitive-exclusion/understand"
+    },
+    {
+      "id": "postbiotics",
+      "en": "Postbiotics",
+      "zh": "後生元",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 114,
+          "q": "八-2",
+          "points": 4
+        }
+      ],
+      "definition": "ISAPP 2021：由失活（無生命）微生物及／或其成分所組成、對宿主帶來健康效益的製備物。",
+      "mechanism": "效益來自失活菌體的細胞壁成分、代謝物等，與活菌數無關；製備物必須經過刻意失活並有宿主效益的證據。",
+      "example": "加熱失活的乳酸菌製劑加入飲料或配方食品；與產品是否含活菌無關。",
+      "confusion": "不是「代謝物萃取液」（純化的代謝物不算），也不是益生菌死掉就自動變後生元：必須是刻意失活且有效益證據。",
+      "basis": "read",
+      "src": [
+        "T2"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-biotics-evidence/understand"
+    },
+    {
+      "id": "seed-culture",
+      "en": "Seed culture",
+      "zh": "種菌培養（種子培養）",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 114,
+          "q": "八-4",
+          "points": 4
+        }
+      ],
+      "definition": "在正式（生產）發酵之前，把純種菌株逐級放大培養到足夠數量與活性狀態的中間培養，用來接種生產槽。",
+      "mechanism": "從保存菌株→斜面或平板→搖瓶→種子槽，每一級體積放大約十倍，使接種量足夠（常為生產體積的 5–10%）、縮短遲滯期、確保純度與活性；逐級放大也讓菌適應培養基。",
+      "example": "清酒的酒母（shubo）就是先培養大量純淨清酒酵母的種菌階段；納豆廠向種菌公司取得內生孢子懸浮液作為種菌接種蒸熟大豆。",
+      "confusion": "與 inoculum（接種物）：接種物是實際投入下一級的那批菌；種菌培養是產生它的過程。與 starter culture（發酵種）：發酵種是商業化、可直接使用的菌種製劑。",
+      "basis": "secondary",
+      "src": [
+        "T5",
+        "T17"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-starter-cultures/understand"
+    },
+    {
+      "id": "precision-fermentation",
+      "en": "Precision fermentation",
+      "zh": "精準發酵",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 115,
+          "q": "七-1",
+          "points": 3
+        }
+      ],
+      "definition": "利用經基因工程改造的微生物宿主（酵母、細菌、絲狀真菌）在發酵槽中生產特定目標成分（蛋白質、酵素、脂質、維生素等），再把成分純化出來用於食品。",
+      "mechanism": "把目標基因（如牛乳乳清蛋白、凝乳酶原）導入宿主，宿主作為「細胞工廠」表現並分泌產物；產物是成分，不是微生物本身，宿主通常在下游去除。",
+      "example": "重組凝乳酶（1980 年代即以 E. coli 表現小牛凝乳酶原）、不含動物的乳清蛋白、血紅蛋白。",
+      "confusion": "與傳統發酵（微生物本身或其代謝改變食品，如優格）和生物質發酵（把菌體當食物，如真菌蛋白）不同：精準發酵交付的是特定純化成分。",
+      "basis": "read",
+      "src": [
+        "T6"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-precision-fermentation/understand"
+    },
+    {
+      "id": "synbiotics",
+      "en": "Synbiotics",
+      "zh": "合生元",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 115,
+          "q": "七-2",
+          "points": 3
+        }
+      ],
+      "definition": "ISAPP 2020：由活微生物與宿主微生物能選擇性利用的基質組成、對宿主帶來健康效益的混合物。",
+      "mechanism": "互補型：益生菌與益生質各自獨立有效益；協同型：基質是為了被同一產品中的活菌選擇性利用而設計，兩者合在一起才需證明效益。",
+      "example": "含雙歧桿菌與果寡醣的發酵乳；若基質能被產品中的菌利用並有宿主效益，即屬協同型。",
+      "confusion": "不是「益生菌＋益生質」就自動成立：互補型要各自符合定義，協同型要證明組合的效益。",
+      "basis": "read",
+      "src": [
+        "T2"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-biotics-evidence/understand"
+    },
+    {
+      "id": "competitive-exclusion",
+      "en": "Competitive exclusion",
+      "zh": "競爭排除",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 115,
+          "q": "七-4",
+          "points": 3
+        }
+      ],
+      "definition": "已建立的微生物群落（常駐菌）占據養分、附著位置並改變環境，使新來的微生物（如病原菌）無法定殖或建立族群。",
+      "mechanism": "候選作用包括搶奪限制性養分與受體位置、產生有機酸與細菌素、改變氧化還原與 pH；證明競爭排除需要「新來者建立失敗」的端點，不能只看群落組成。",
+      "example": "雛雞口服成年雞腸道菌群製劑以降低 Salmonella 定殖（Nurmi 概念）；發酵食品中乳酸菌群抑制病原菌。",
+      "confusion": "相對占比高、菌相名稱或多樣性高，都不能代替效力驗證；與乳酸拮抗的差別在於強調群落與定殖，而非單一抑制物質。",
+      "basis": "read",
+      "src": [
+        "T8"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-competitive-exclusion/understand"
+    },
+    {
+      "id": "fed-batch",
+      "en": "Fed-batch fermentation",
+      "zh": "饋料分批（流加）發酵",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 113,
+          "q": "八-1",
+          "points": 2
+        }
+      ],
+      "definition": "介於分批與連續之間的操作方式：接種後在發酵期間持續或分次補入基質（與養分），但不取出培養液，體積逐漸增加，到最後才收穫。",
+      "mechanism": "控制補料速率可把基質濃度維持在低而穩定的範圍，避免基質抑制、分解代謝物阻遏（如葡萄糖效應）與溶氧不足，因此能達到高菌體密度與高產量；補料速率受菌的最大比生長速率限制，否則基質累積。",
+      "example": "麵包酵母（Saccharomyces cerevisiae）生產：限制葡萄糖補料以避免酵母轉向產酒精（Crabtree 效應）；青黴素與重組蛋白的高密度培養。",
+      "confusion": "分批：一次投料、不補不取；連續：邊補邊取、體積恆定；饋料分批：只補不取。",
+      "basis": "background",
+      "src": [
+        "T18"
+      ],
+      "lesson": "#micro/micro-growth/micro-growth-cycle/understand"
+    },
+    {
+      "id": "prebiotics",
+      "en": "Prebiotics",
+      "zh": "益生質（益生質）",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 113,
+          "q": "八-2",
+          "points": 2
+        },
+        {
+          "year": 110,
+          "q": "10-d",
+          "points": 4
+        }
+      ],
+      "definition": "ISAPP 2017：能被宿主微生物選擇性利用、並帶來健康效益的基質。",
+      "mechanism": "多為人體酵素不能消化的寡醣或多醣（果寡醣、半乳寡醣、菊糖），到達大腸後被特定菌（雙歧桿菌、乳酸桿菌等）發酵產生短鏈脂肪酸等，改變菌相與代謝。",
+      "example": "添加菊糖或果寡醣的乳製品、嬰兒配方中的半乳寡醣。",
+      "confusion": "不是所有膳食纖維都是益生質（要「選擇性利用」且有效益證據）；與益生菌（活菌）相對，益生質是餵菌的基質。",
+      "basis": "read",
+      "src": [
+        "T2"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-biotics-evidence/understand"
+    },
+    {
+      "id": "inoculum",
+      "en": "Inoculum",
+      "zh": "接種物（接種量）",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 113,
+          "q": "八-4",
+          "points": 2
+        }
+      ],
+      "definition": "引入培養基、發酵槽或食品中以啟動生長或發酵的那批微生物（細胞、內生孢子或孢子懸浮液），常以體積比或菌數表示。",
+      "mechanism": "接種量與生理狀態決定遲滯期長短、能否壓過雜菌與發酵能否如期完成；工業上由種菌培養逐級放大提供，接種量常為生產體積的 5–10%。",
+      "example": "納豆以納豆菌內生孢子懸浮液噴灑蒸熟大豆；清酒以酒母接種主醪；優格以 1–3% 的發酵種接種。",
+      "confusion": "接種物是「投入的那批菌」，種菌培養是「產生它的過程」；在檢測中 inoculum 也指人為加入樣品的已知菌量（challenge test）。",
+      "basis": "secondary",
+      "src": [
+        "T5",
+        "T17"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-starter-cultures/understand"
+    },
+    {
+      "id": "homo-heterolactic",
+      "en": "Homolactic / heterolactic fermentation",
+      "zh": "同型與異型乳酸發酵",
+      "group": "fermentation",
+      "asked": [
+        {
+          "year": 107,
+          "q": "5-AB",
+          "points": 6
+        }
+      ],
+      "definition": "同型乳酸發酵：葡萄糖幾乎全部轉成乳酸（1 葡萄糖→2 乳酸）；異型乳酸發酵：葡萄糖轉成乳酸加乙醇（或醋酸）加二氧化碳（1 葡萄糖→1 乳酸＋1 乙醇＋1 CO₂）。",
+      "mechanism": "同型走 EMP 途徑，丙酮酸接受 NADH 還原成乳酸，淨得 2 ATP；異型走磷酸酮醣（6-磷酸葡萄糖酸／phosphoketolase）途徑，淨得 1 ATP，放出 CO₂。",
+      "example": "同型：Lactococcus lactis、Streptococcus thermophilus（優格、乳酪的快速酸化）；異型：Leuconostoc mesenteroides（泡菜初期產氣與風味）、Lactobacillus brevis。",
+      "confusion": "異型菌產的 CO₂ 會使包裝膨脹、產品有氣泡；判斷依產物組成與 ATP 收支，不是看菌是球是桿。",
+      "basis": "read",
+      "src": [
+        "T10"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-fermentation-redox/understand"
+    },
+    {
+      "id": "probiotics",
+      "en": "Probiotics",
+      "zh": "益生菌",
+      "group": "fermentation",
+      "asked": [],
+      "definition": "ISAPP 2014（沿用 FAO/WHO 2001）：以足夠量給予時，能對宿主帶來健康效益的活微生物。",
+      "mechanism": "需菌株層級的鑑定、安全性評估與人體效益證據；效益來自調節腸道菌相、強化屏障、免疫調節或產生代謝物，因菌株而異。",
+      "example": "含特定 Lactobacillus、Bifidobacterium 菌株且有效益證據的發酵乳或膠囊；一般發酵食品中的活菌若無菌株層級證據，不算益生菌。",
+      "confusion": "「活菌數高」不等於益生菌；發酵食品 ≠ 益生菌食品（ISAPP 2021 發酵食品聲明特別區分）。",
+      "basis": "read",
+      "src": [
+        "T2"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-biotics-evidence/understand",
+      "star": true
+    },
+    {
+      "id": "bacteriocin",
+      "en": "Bacteriocin",
+      "zh": "細菌素",
+      "group": "fermentation",
+      "asked": [],
+      "definition": "細菌以核糖體合成的抗菌胜肽或蛋白質，通常抑制親緣相近的細菌；乳酸菌的細菌素可作為食品生物保存劑。",
+      "mechanism": "多數結合在目標菌細胞膜上形成暫時性孔洞，使離子與小分子外漏、質子動力消散而死亡（如 nisin 結合 lipid II）。對革蘭氏陰性菌效果差，因外膜阻擋。",
+      "example": "Nisin（Lactococcus lactis 產生）用於加工乳酪、罐頭以抑制 Clostridium 與 Listeria；pediocin 抑制 Listeria。",
+      "confusion": "細菌素不是抗生素：核糖體合成、作用譜窄、可被消化道蛋白酶分解；乳酸拮抗除了細菌素還包括有機酸等多種因子。",
+      "basis": "read",
+      "src": [
+        "T1"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-competitive-exclusion/understand",
+      "star": true
+    },
+    {
+      "id": "starter-culture",
+      "en": "Starter culture",
+      "zh": "發酵種",
+      "group": "fermentation",
+      "star": true,
+      "asked": [],
+      "definition": "事先接進原料、用來啟動並主導發酵的已知微生物製劑（單一菌株或數株組合），使酸化、產氣與風味依預期進行。",
+      "mechanism": "大量、活性高的已知菌先占優勢：乳酸菌快速產酸降 pH、搶養分，縮短遲滯期並壓過雜菌；菌株依產酸速率、風味代謝、抗噬菌體與耐保存篩選，使每批品質一致。",
+      "example": "優格以 Streptococcus thermophilus＋Lactobacillus delbrueckii subsp. bulgaricus 接種 1–3%；乾酪用 Lactococcus lactis；發酵香腸用 Pediococcus。",
+      "confusion": "與種菌培養（seed culture）：發酵種是可直接使用的菌種製劑；種菌培養是工廠把菌逐級放大的過程。與回接（back-slopping）：發酵種是組成已知的菌，回接是沿用上一批的未定義菌群。",
+      "basis": "secondary",
+      "src": [
+        "W5-9"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-starter-cultures/understand"
+    },
+    {
+      "id": "malolactic-fermentation",
+      "en": "Malolactic fermentation (MLF)",
+      "zh": "蘋果酸乳酸發酵",
+      "group": "fermentation",
+      "star": true,
+      "asked": [],
+      "definition": "乳酸菌把葡萄酒中的 L-蘋果酸脫羧成 L-乳酸與 CO₂ 的二次發酵，使酒降酸並增加生物穩定性。",
+      "mechanism": "蘋果酸乳酸酶（malolactic enzyme，mleA）把二元酸蘋果酸直接脫羧成一元酸乳酸，滴定酸度下降、pH 上升；脫羧消耗胞內質子、維持質子驅動力，供 ATP 合成酶產生 ATP。Oenococcus oeni 耐低 pH（多在 pH 3.5 以下）、高乙醇與 SO₂。",
+      "example": "多數紅酒與部分白酒（如 Chardonnay）在酒精發酵後進行，約 15–18 °C；檸檬酸同時被代謝成雙乙醯，帶來奶油香。",
+      "confusion": "名稱有「發酵」但不是產能的糖發酵：沒有糖被分解，只是一個脫羧反應；與乳酸發酵（糖→乳酸）不同，也不是酵母做的酒精發酵。",
+      "basis": "read",
+      "src": [
+        "W5-4"
+      ],
+      "lesson": "#micro/micro-identity/micro-energy-metabolism/understand"
+    },
+    {
+      "id": "koji",
+      "en": "Koji",
+      "zh": "麴",
+      "group": "fermentation",
+      "star": true,
+      "asked": [],
+      "definition": "把麴菌（Aspergillus oryzae、A. sojae）培養在蒸熟的米、麥或大豆上製成的發酵基材，作為分泌水解酵素的來源。",
+      "mechanism": "麴菌在約 30 °C、高濕下於固體穀粒上生長 2–3 天，分泌澱粉酶、蛋白酶、胜肽酶、麩醯胺酸酶；投入鹽醪或酒醪後麴菌不再增殖，靠留下的酵素把澱粉變糖、蛋白質變胺基酸（含麩胺酸）。",
+      "example": "清酒、味噌用米麴（A. oryzae）；醬油用大豆與焙炒小麥製麴（多用 A. sojae），鹽醪 17–18% 鹽中麴菌死亡、酵素繼續作用。",
+      "confusion": "麴菌（活菌，只在製麴時增殖）與麴酵素（在醪中持續作用）要分開寫；A. oryzae／A. sojae 不產黃麴毒素，與 A. flavus 是不同菌種。",
+      "basis": "secondary",
+      "src": [
+        "W5-12",
+        "W5-13"
+      ],
+      "lesson": "#micro/micro-fermented-foods/micro-soy-sauce-template/understand"
+    },
+    {
+      "id": "back-slopping",
+      "en": "Back-slopping",
+      "zh": "回接（以舊批接種）",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "取前一批發酵成功的產品（或沿用同一容器）作為下一批接種物的傳統接種法；接進的是未定義的混合菌群。",
+      "mechanism": "上一批已被耐酸、適應該原料的菌占優勢，接入後這群菌起始量高、遲滯期短，比自然發酵更快酸化；但菌相未定義，反覆繼代會漂移，也可能一起帶入雜菌或噬菌體。",
+      "example": "酸麵糰（sourdough）每次留一塊老麵接新麵糰；FAO 列出非洲的 ogi、injera 與亞洲魚露、醃菜多以回接生產「適用的」發酵種。",
+      "confusion": "與自然發酵（spontaneous fermentation）：自然發酵只靠原料與環境帶菌，不刻意接種；回接有接種，但接的是未定義菌群，不同於組成已知的商業發酵種。",
+      "basis": "read",
+      "src": [
+        "W5-9"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-starter-cultures/understand"
+    },
+    {
+      "id": "dvs-bulk-culture",
+      "en": "Direct-to-vat set (DVS) culture and bulk culture",
+      "zh": "直投式菌種與大量（bulk）發酵種",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "直投式菌種是冷凍或冷凍乾燥的高濃度發酵種，直接加進原料槽；bulk 發酵種是廠內先在大槽把發酵種放大培養，再接種生產槽。",
+      "mechanism": "直投式由菌種公司在發酵槽高密度培養（以氨中和乳酸避免抑制）、濃縮後冷凍或凍乾，省去廠內繼代，噬菌體與污染風險低；bulk 培養要在廠內 2000–4000 L 槽放大數個數量級，培養基常加磷酸鹽緩衝劑防酸傷與噬菌體。",
+      "example": "優格與乾酪廠以一包冷凍濃縮菌直接投入數千公升乳槽；傳統大廠則先以殺菌脫脂乳培養 bulk starter，約以 1–2% 接種乾酪槽。",
+      "confusion": "與種菌培養：bulk 培養是種菌培養在乳品廠的形式；直投式則把放大這一步交給菌種公司，廠內不再繼代。",
+      "basis": "secondary",
+      "src": [
+        "SITE"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-starter-cultures/understand"
+    },
+    {
+      "id": "parallel-multiple-fermentation",
+      "en": "Parallel multiple fermentation",
+      "zh": "並行複發酵",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "澱粉糖化與酒精發酵在同一槽同時進行的釀造方式：麴酵素邊把澱粉水解成葡萄糖，酵母邊把葡萄糖轉成乙醇。",
+      "mechanism": "糖邊產生邊被消耗，醪中游離糖一直不高，酵母不受高滲透壓抑制，能持續發酵到高酒精度；三段仕込分次投料使酵母族群逐步放大不被稀釋。",
+      "example": "清酒醪在 8–18 °C 發酵 3–4 週，酒精度可達 17–20%，高於葡萄酒；紹興酒、米酒也屬此類。",
+      "confusion": "與單行複發酵（啤酒：先在糖化槽把澱粉變麥芽糖，煮沸麥汁後才接酵母，兩步分開）和單發酵（葡萄酒：原料本身含糖，不需糖化）區分。",
+      "basis": "secondary",
+      "src": [
+        "W5-12"
+      ],
+      "lesson": "#micro/micro-fermented-foods/micro-sake-template/understand"
+    },
+    {
+      "id": "solid-state-fermentation",
+      "en": "Solid-state fermentation (SSF)",
+      "zh": "固態發酵",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "微生物在潮濕的固體基質上生長、幾乎沒有自由流動水相的發酵；生長所需的水吸附在固體基質內。",
+      "mechanism": "低水活性與氣相連續的環境適合絲狀真菌以菌絲穿入基質、直接分泌酵素，細菌與酵母較難競爭；限制是代謝熱不易散出、氧與基質傳遞不均，溫度與水分難控制，需翻麴或通風。",
+      "example": "製麴（盤式麴室，30 °C、2–3 天）、天貝（Rhizopus 長在大豆上）、紅麴；工業上以麥麩等農業殘渣生產酵素。",
+      "confusion": "與液態（深層）發酵（submerged fermentation）：後者菌懸浮在液體中，易攪拌、控溫與無菌放大；醬油製麴是固態，之後的鹽醪是液態。",
+      "basis": "read",
+      "src": [
+        "W5-10"
+      ],
+      "lesson": "#micro/micro-fermented-foods/micro-soy-sauce-template/understand"
+    },
+    {
+      "id": "gras-qps",
+      "en": "GRAS and QPS",
+      "zh": "公認安全（GRAS）與合格安全推定（QPS）",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "GRAS 是美國對「合格專家公認安全」物質（含微生物）的法定地位，免除食品添加物上市前審查；QPS 是歐盟 EFSA 對某分類單位微生物的安全預評估。",
+      "mechanism": "GRAS 依科學程序（公開、被接受的資料）或 1958 年前大量人群的食用歷史成立，對象是特定物質與用途；QPS 以分類單位（多為菌種）判定，附條件，如不帶後天抗藥基因、不具產毒活性，清單每六個月更新。",
+      "example": "乳酸菌與 Saccharomyces cerevisiae 多數種在 QPS 清單上，新菌株只需核對身分與條件；美國以 GRAS 通知讓益生菌株或精準發酵蛋白用於食品。",
+      "confusion": "GRAS 針對特定物質與用途、是可上市的法律地位；QPS 只是預評估，不等於核准上市，不符條件的菌株仍要完整安全評估。",
+      "basis": "read",
+      "src": [
+        "W5-1",
+        "W5-2"
+      ],
+      "lesson": "#micro/micro-fermentation/micro-biotics-evidence/understand"
+    },
+    {
+      "id": "mixed-culture",
+      "en": "Mixed culture (co-culture)",
+      "zh": "混合培養（共培養）",
+      "group": "fermentation",
+      "star": false,
+      "asked": [],
+      "definition": "刻意讓兩種以上已知微生物在同一培養或食品中共同生長，利用彼此的代謝互動完成單一菌做不到的發酵。",
+      "mechanism": "互動可為互利（protocooperation）、偏利或拮抗：一菌的產物或養分消耗改變另一菌的生長與代謝；結果依菌株、比例與環境而定，不是任意混合都互利。",
+      "example": "優格：L. bulgaricus 分解酪蛋白供胜肽與胺基酸，S. thermophilus 供甲酸與 CO₂，共培養比單獨培養產酸更快、乙醛較多。醬油醪中 T. halophilus 先酸化，再換 Z. rouxii 產香。",
+      "confusion": "與純培養相對；也不同於污染：混合培養的組成是已知、刻意的，回接或自然發酵的菌群則未定義。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-fermentation/micro-community-metabolism/understand"
+    },
+    {
+      "id": "selective-differential-media",
+      "en": "Selective / differential media",
+      "zh": "選擇性與鑑別性培養基",
+      "group": "detection",
+      "asked": [
+        {
+          "year": 110,
+          "q": "10-a",
+          "points": 4
+        }
+      ],
+      "definition": "選擇性培養基抑制不想要的微生物、讓目標菌生長；鑑別性培養基藉顏色或外觀變化區分不同菌的菌落；同一培養基可同時具備兩種性質。",
+      "mechanism": "選擇成分如膽鹽、結晶紫（抑制革蘭氏陽性菌）、高鹽（只有耐鹽菌生長）；鑑別成分如糖加 pH 指示劑（發酵產酸變色）、血液（溶血）。",
+      "example": "MacConkey 瓊脂：膽鹽與結晶紫選擇革蘭氏陰性菌，乳糖與中性紅鑑別乳糖發酵菌（粉紅色菌落）；Mannitol salt agar：高鹽選擇葡萄球菌，甘露醇與酚紅鑑別 S. aureus（黃色）。",
+      "confusion": "增菌（enrichment）培養基是讓少數目標菌在液體中優先增殖，與選擇性不同；加營養因子的營養強化（enriched）培養基是為挑剔菌，不抑制任何菌。",
+      "basis": "read",
+      "src": [
+        "T10"
+      ],
+      "lesson": "#micro/micro-measurement/micro-plate-count/understand"
+    },
+    {
+      "id": "vbnc",
+      "en": "Viable but non-culturable (VBNC) state",
+      "zh": "活但不可培養狀態",
+      "group": "detection",
+      "asked": [],
+      "definition": "細菌在逆境下進入的一種狀態：仍有代謝活性與完整細胞膜，但在常規培養基上不能生長形成菌落；1982 年首次描述。",
+      "mechanism": "低溫貯藏、極端溫度、乾燥、高壓、照射、脈衝電場、防腐劑與消毒劑、鹽與飢餓都可誘導；細胞縮小變圓、保留遺傳物質，部分病原菌保留或在復甦後恢復毒力；在溫度回升、富養分、丙酮酸鹽等條件下可能復甦，但不是所有菌株都能恢復。",
+      "example": "文獻記錄 85 種細菌可進入 VBNC，其中 67 種為病原菌（E. coli O157、Salmonella、Listeria、Vibrio）；山梨酸鉀 pH 4.0 可在 24 小時內使 Listeria 進入 VBNC。",
+      "confusion": "VBNC 不等於死亡，也不等於亞致死受傷（受傷細胞在非選擇性培養基仍可長）；因此平板計數陰性不代表食品沒有病原菌，需用 PMA-qPCR、流式細胞儀等檢測活性。",
+      "basis": "read",
+      "src": [
+        "T14"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pcr-viability/understand",
+      "star": true
+    },
+    {
+      "id": "enrichment",
+      "en": "Enrichment and pre-enrichment",
+      "zh": "增菌與前增菌",
+      "group": "detection",
+      "star": true,
+      "asked": [],
+      "definition": "增菌是把樣品放進液體培養基培養，讓少量目標菌增殖到可檢出；前增菌是其中第一步，用不含選擇劑的營養液。",
+      "mechanism": "加熱、冷凍、乾燥過的食品含亞致死受傷細胞，直接遇選擇劑會長不出來；前增菌讓細胞修復並增殖，之後的選擇性增菌再用選擇劑與溫度壓低背景菌，使目標菌占優勢。",
+      "example": "FDA BAM 沙門氏菌：25 g 樣品＋225 mL 乳糖肉汁或 UPB，35 °C 24 h 前增菌；再移 0.1 mL 至 RV 培養基 42 °C、1 mL 至 TT 肉汁，24 h 後劃 XLD、HE、BS 平板。",
+      "confusion": "增菌（enrichment，液體中讓目標菌變多）不同於營養強化培養基（enriched medium，補血液或生長因子給挑剔菌）；增菌後菌數已改變，不能回推原食品的 CFU/g。",
+      "basis": "read",
+      "src": [
+        "W5-3",
+        "W5-11"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pure-culture/understand"
+    },
+    {
+      "id": "pcr-qpcr",
+      "en": "PCR and qPCR (Cq)",
+      "zh": "聚合酶連鎖反應與即時定量 PCR（定量循環數 Cq）",
+      "group": "detection",
+      "star": true,
+      "asked": [],
+      "definition": "PCR 以一對引子與 DNA 聚合酶反覆變性、黏合、延伸，把目標 DNA 序列放大；qPCR 每循環量螢光，Cq 是螢光超過閾值時的循環數。",
+      "mechanism": "理想效率下每循環拷貝數加倍，n 循環約 2ⁿ 倍；起始模板越多 Cq 越小，效率 100% 時起始量差十倍、Cq 差約 3.32；以標準曲線（Cq 對 log 起始量）換算模板量。",
+      "example": "BAM 沙門氏菌法可在 24 h 前增菌液做 qPCR 篩檢，陰性當天排除、陽性再培養確認；2022 年巧克力沙門氏菌事件即以分子檢測快速篩檢。",
+      "confusion": "PCR 測的是 DNA，不分死活；Cq 反映增菌後的模板量，不等於原食品的 CFU/g。檢出目標基因也不能判定兩樣品是同一菌株（那要靠 WGS）。",
+      "basis": "secondary",
+      "src": [
+        "W5-3"
+      ],
+      "lesson": "#micro/micro-measurement/micro-qpcr-evidence/understand"
+    },
+    {
+      "id": "wgs",
+      "en": "Whole genome sequencing (WGS)",
+      "zh": "全基因體定序",
+      "group": "detection",
+      "star": true,
+      "asked": [],
+      "definition": "讀出一個分離株整個基因體 DNA 序列的方法；在食品安全中用於菌株分型、比對與溯源。",
+      "mechanism": "同源菌株分裂時累積的突變少、不同來源各自累積差異；以 cgMLST 逐一比對核心基因的等位基因，數出等位基因差異（AD），差異小者聚成一群；同一份序列還可預測血清型、毒力與抗藥基因。",
+      "example": "2022 年巧克力沙門氏菌事件：24 株病人分離株與 4 株工廠非人分離株同群；美國 PulseNet 已以 WGS 取代 PFGE 為所有菌的主要分型法。",
+      "confusion": "與 PFGE：PFGE 只看酶切片段大小的圖譜，常見同源菌株難區分；WGS 鑑別力高。基因相似只支持「可能同源」，仍要配合暴露調查與追溯。",
+      "basis": "read",
+      "src": [
+        "W5-5"
+      ],
+      "lesson": "#micro/micro-measurement/micro-outbreak-evidence/understand"
+    },
+    {
+      "id": "pure-culture-streak",
+      "en": "Pure culture and streak plate",
+      "zh": "純培養與劃線平板",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "純培養是只含一種菌、由單一細胞增殖而來的族群；劃線平板法是在平板上逐區稀釋菌體以分出單一菌落來取得純培養的方法。",
+      "mechanism": "每換一區先燒灼接種環、只從上一區末端帶菌，菌量逐區下降；最後一區細胞彼此分開，各自分裂成一個菌落（一個純系）；挑單一菌落再劃一次、外觀一致才算純化。",
+      "example": "從選擇性平板挑沙門氏菌典型菌落再劃線純化，才進行生化、血清分型或定序；分離株是 WGS 溯源的材料。",
+      "confusion": "與塗抹平板、傾注平板（用於計數 CFU）不同：劃線平板目的在分離，不做定量；一個菌落不保證純，兩細胞黏在一起也只長一個菌落，所以要再劃線。",
+      "basis": "secondary",
+      "src": [
+        "W5-11"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pure-culture/understand"
+    },
+    {
+      "id": "aseptic-technique",
+      "en": "Aseptic technique",
+      "zh": "無菌操作",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "在處理培養基、樣品與菌種時，防止外界微生物進入、也防止目標菌逸出的一套操作程序，使結果只反映樣品本身。",
+      "mechanism": "先把培養基與器具以 121 °C 高壓滅菌，接種環火焰燒灼後冷卻再用，試管口過火、開蓋時間短、在生物安全櫃或火焰旁操作；空氣、手與器具帶的菌就無法混入。",
+      "example": "BAM 規定無菌稱取 25 g 樣品放入滅菌均質袋；無菌包裝食品（UHT 乳）的充填也是工業上的無菌操作。",
+      "confusion": "與滅菌（sterilization）不同：滅菌是殺死物品上所有微生物的處理；無菌操作是維持已滅菌狀態不被污染的手法，本身不殺菌。",
+      "basis": "secondary",
+      "src": [
+        "W5-3"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pure-culture/understand"
+    },
+    {
+      "id": "pma-qpcr",
+      "en": "PMA-qPCR",
+      "zh": "PMA 處理結合 qPCR（區分活菌與死菌）",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "樣品先以疊氮溴化丙錠（propidium monoazide，PMA）處理並照光，再萃取 DNA 做 qPCR，只讓膜完整細胞的 DNA 被放大。",
+      "mechanism": "PMA 帶電、無法穿過完整細胞膜，只進入膜受損（視為死亡）細胞並嵌入 DNA；照可見光後疊氮基轉成活性氮烯，與 DNA 共價結合，使該 DNA 無法被聚合酶擴增，訊號只剩膜完整細胞。",
+      "example": "檢測生菜、菠菜上的 VBNC E. coli O157:H7；經加熱或消毒處理的食品，一般 qPCR 仍有訊號（死菌 DNA），PMA-qPCR 訊號下降。",
+      "confusion": "膜完整不等於可培養或有感染性；PMA 對死菌訊號的抑制常不完全、受基質濁度與擴增片段長短影響。與 EMA 相比，PMA 較不會進入活細胞。",
+      "basis": "read",
+      "src": [
+        "W5-8"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pcr-viability/understand"
+    },
+    {
+      "id": "pfge",
+      "en": "Pulsed-field gel electrophoresis (PFGE)",
+      "zh": "脈衝電場凝膠電泳",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "以稀切限制酶切開整個細菌染色體，再用方向交替的電場在洋菜膠中分離大片段 DNA，得到菌株專屬的條帶圖譜（DNA 指紋）。",
+      "mechanism": "細菌包埋在洋菜膠塊中裂解以免 DNA 斷裂，用稀切酶（沙門氏菌、E. coli 常用 XbaI）切成約十幾到二十多個 20–700 kb 片段；電場方向週期改變，大片段依大小重新定向而分開；圖譜相同或相近即視為相關。",
+      "example": "美國 PulseNet 自 1996 年起以 PFGE 比對各州病例株、找出跨州食因性群聚約 20 年，約 2019 年前後改用 WGS。",
+      "confusion": "與 WGS：PFGE 只看片段大小，看不到序列；常見、同源性高的血清型（如 Enteritidis）圖譜相同卻可能來源不同，鑑別力不足，條帶判讀也較主觀。",
+      "basis": "secondary",
+      "src": [
+        "W5-5"
+      ],
+      "lesson": "#micro/micro-measurement/micro-outbreak-evidence/understand"
+    },
+    {
+      "id": "serotyping",
+      "en": "Serotyping",
+      "zh": "血清分型",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "以已知抗血清與菌體表面抗原的凝集反應，把同一菌種再分成血清型（serotype／serovar）的方法。",
+      "mechanism": "抗體專一辨認表面結構：沙門氏菌依菌體 O 抗原（脂多醣的 O 側鏈）與鞭毛 H 抗原（可有兩相）組成抗原式，依 Kauffmann–White 分類命名，超過 2500 個血清型；E. coli 再加莢膜 K 抗原。",
+      "example": "BAM 以多價 O、H 抗血清初步確認沙門氏菌分離株，再送參考實驗室定型；E. coli O157:H7 的名字就是 O157 菌體抗原與 H7 鞭毛抗原。",
+      "confusion": "血清型只看少數表面抗原，同一血清型內可含不同來源的菌株，溯源要再用 PFGE 或 WGS；現在血清型也可由 WGS 序列預測。",
+      "basis": "secondary",
+      "src": [
+        "W5-3",
+        "W5-5"
+      ],
+      "lesson": "#micro/micro-measurement/micro-outbreak-evidence/understand"
+    },
+    {
+      "id": "elisa",
+      "en": "ELISA (enzyme-linked immunosorbent assay)",
+      "zh": "酵素連結免疫吸附分析",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "把抗原或抗體固定在固相（微量盤孔）上，以接了酵素的抗體結合目標，再加受質使其呈色，依顏色深淺檢出並定量抗原或抗體的方法。",
+      "mechanism": "三明治法：孔底的捕捉抗體抓住樣品中的抗原，洗去未結合物，再加接有辣根過氧化酶（HRP）或鹼性磷酸酶的偵測抗體；酵素把無色受質轉成有色產物，一個酵素可轉換大量受質，放大訊號，吸光度與抗原量成正比。",
+      "example": "檢測食品中已形成的金黃色葡萄球菌腸毒素（耐熱，加熱後菌死了毒素仍在）；也用於過敏原（花生、麩質）與沙門氏菌增菌液的抗原篩檢。",
+      "confusion": "與 PCR：ELISA 測的是蛋白質（抗原、毒素），PCR 測的是基因；毒素型食物中毒要證明毒素存在，只測到產毒基因不夠。",
+      "basis": "background",
+      "src": [],
+      "lesson": "#micro/micro-hazards/micro-infection-intoxication/understand"
+    },
+    {
+      "id": "atp-bioluminescence",
+      "en": "ATP bioluminescence",
+      "zh": "ATP 冷光檢測",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "擦拭表面後，以螢火蟲冷光酶（luciferase）與冷光素（luciferin）把樣品中的 ATP 轉成光，用冷光儀測光量（RLU）判斷清潔程度的快速方法。",
+      "mechanism": "冷光酶在 Mg²⁺ 與 O₂ 下以 ATP 活化冷光素並氧化之，放出約 560 nm 的光，光量與 ATP 量成正比；ATP 存在於所有動植物與微生物細胞，所以殘留的食品與菌體都會發光。",
+      "example": "HACCP 衛生標準作業的清潔查核：清洗消毒後擦拭 10×10 cm 接觸面，數秒內讀出 RLU，依廠訂上限判合格、警戒或不合格，不合格就重洗。",
+      "confusion": "與生菌數（APC）：ATP 不分來源、不能辨認菌種，也不分死活，反映的是「髒不髒」而非「多少菌」；不能取代微生物檢驗，各廠牌 RLU 不能互比。",
+      "basis": "read",
+      "src": [
+        "W5-6"
+      ],
+      "lesson": "#micro/micro-control/micro-haccp/understand"
+    },
+    {
+      "id": "lyophilization",
+      "en": "Lyophilization",
+      "zh": "冷凍乾燥",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "先把含保護劑的菌懸液凍結，再在真空下使冰直接昇華除水、殘水降到 1% 以下後密封的長期保存法。",
+      "mechanism": "分預凍、一次乾燥（昇華除去冰）與二次乾燥（脫附結合水）；水少到代謝與水解反應停止，故可室溫運送、冷藏保存數年；凍結與乾燥各傷一次細胞，需脫脂乳、海藻糖等保護劑穩定膜與蛋白質。",
+      "example": "菌種保存中心以凍乾安瓿出貨，4 °C 可保存數年；商業凍乾直投式發酵種與益生菌粉也是此法。產品吸濕，須防潮、隔氧。",
+      "confusion": "與甘油冷凍保存：後者仍含水、要 −80 °C 以下維持；冷凍乾燥已除水、冷藏即可。與一般熱風乾燥不同：低溫昇華，對細胞與風味傷害較小。",
+      "basis": "read",
+      "src": [
+        "W5-7"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pure-culture/understand"
+    },
+    {
+      "id": "glycerol-stock",
+      "en": "Glycerol stock (cryopreservation)",
+      "zh": "甘油冷凍保存（甘油菌）",
+      "group": "detection",
+      "star": false,
+      "asked": [],
+      "definition": "把對數期後期的菌液加入甘油（終濃度約 10–20%），於 −80 °C 或液態氮氣相（−130 °C 以下）冷凍的長期保存法。",
+      "mechanism": "甘油穿透細胞，降低冰點並減少胞內冰晶與溶質濃縮的傷害；以每分鐘約 1 °C 慢速降溫讓水先滲出細胞；低於 −130 °C 時水不再移動，代謝幾乎停止。",
+      "example": "實驗室把純化的沙門氏菌分離株或發酵種菌株做成甘油管，可保存數年；取用時刮一點冰面接種，避免整管反覆凍融。",
+      "confusion": "與斜面繼代：斜面冷藏要每數週移植，易累積突變與性狀漂移；甘油冷凍免繼代。反覆凍融會降低存活率；對甘油敏感的菌改用約 5% DMSO。",
+      "basis": "read",
+      "src": [
+        "W5-7"
+      ],
+      "lesson": "#micro/micro-measurement/micro-pure-culture/understand"
+    }
+  ]
+}
