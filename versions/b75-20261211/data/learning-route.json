@@ -1,0 +1,5887 @@
+{
+ "format": "learning-route/v1",
+ "note": "第一輪的內容依原理排成 25 課、99 個小節：一課是一個完整的主題，小節照順序讀。foundation＝第一輪以外、補進來當基礎的小節。overview＝這一課的「先看全貌」；extras＝延伸小節（節號接在第一輪小節之後，follows＝建議接在第幾節後面讀）；more＝第一輪以外的課。全站每個小節都屬於一課。承接句與跨課連結都是本站的教學整理。",
+ "subjects": [
+  {
+   "id": "chemistry",
+   "name": "食品化學",
+   "lines": [
+    {
+     "id": "chem-water",
+     "title": "水活性：定義、吸濕等溫線與食品安定性",
+     "principle": "水有多少（含水量）和水多能用（水活性）是兩件事。先用蒸氣壓定義水活性 aw＝p／p₀；再把含水量對 aw 畫成吸濕等溫線，分三區，各區的水能不能當溶劑、能不能動都不同；最後用這三區解釋脂質氧化、梅納反應、酵素與微生物各在哪個 aw 最快。",
+     "stops": [
+      {
+       "lesson": "water-activity",
+       "name": "水活性的定義",
+       "after": null,
+       "foundation": true,
+       "link": "起點：含水量只說水有多少；品質劣變看的是水能不能參與反應、能不能被微生物利用。這一節用蒸氣壓比 aw＝p／p₀ 定義這件事。"
+      },
+      {
+       "lesson": "water-sorption-comparison",
+       "name": "吸濕等溫線",
+       "after": "water-activity",
+       "foundation": true,
+       "link": "上一節定義了 aw，也說它和含水量沒有固定換算；這一節把兩者的對應畫成吸濕等溫線，分成三區，看每一區的水是哪一種，並解釋吸濕與脫濕為什麼走不同的線。"
+      },
+      {
+       "lesson": "water-stability-map",
+       "name": "水活性與反應速率",
+       "after": "water-sorption-comparison",
+       "foundation": true,
+       "link": "上一節分出三區的水：單層水不能當溶劑，多層水開始能溶、能動，體相水完全自由；這一節把各種劣變反應放到同一條 aw 軸上，看它們各在哪一區最快。"
+      }
+     ],
+     "overview": "water-overview",
+     "extras": [
+      {
+       "lesson": "water-migration",
+       "name": "水分遷移的方向",
+       "follows": 1
+      },
+      {
+       "lesson": "water-measured-sorption",
+       "name": "優格粉吸濕數據判讀",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "chem-carbohydrate",
+     "title": "醣：單醣的構型與反應、糖苷鍵、寡醣、多醣、澱粉與食用膠",
+     "principle": "單醣先看構型與環形：OH 的方向、異頭碳與 α／β 平衡。單醣經氧化、還原、異構化得到糖酸、糖醇與果糖；半縮醛再成縮醛就是糖苷鍵，異頭碳是否游離決定還原性。寡醣用這兩件事解釋消化與轉化；多醣看 DP 與分子量分布、形狀與連接區，再落到澱粉的糊化、老化、改質與食用膠的成膠，最後接成果糖糖漿與木糖醇兩條製程。",
+     "stops": [
+      {
+       "lesson": "carb-chair-foundations",
+       "name": "單醣的構型",
+       "after": null,
+       "foundation": true,
+       "link": "起點：單醣之間的差別在每個手性碳上 OH 的方向。從 D-甘油醛推出 D-醛醣系譜，定出 D/L 與差向異構物，再把 Fischer 式換成 Haworth 與椅式；第 2 節的 α／β 平衡與第 3 節的異構化都用到這些構型。"
+      },
+      {
+       "lesson": "carb-ring-chain",
+       "name": "成環與變旋光",
+       "after": "carb-chair-foundations",
+       "foundation": true,
+       "link": "第 1 節把 OH 的方向定好；這一節讓 C5-OH 或 C4-OH 加到羰基成半縮醛環，多出異頭碳與 α／β，並用比旋光算出平衡分布。"
+      },
+      {
+       "lesson": "carb-monosaccharide-reactions",
+       "name": "單醣的反應與衍生物",
+       "after": "carb-ring-chain",
+       "foundation": true,
+       "link": "第 2 節的環與開鏈互變，讓羰基在水中仍能反應；這一節整理單醣在 C1、末端碳與羥基上的反應：糖酸與 GDL、糖醛酸、糖醇、醣酯與醣醚，以及鹼性下的異構化。"
+      },
+      {
+       "lesson": "carb-hydrolysis",
+       "name": "糖苷鍵",
+       "after": "carb-ring-chain",
+       "foundation": true,
+       "link": "第 2 節的半縮醛 OH 再和另一個 OH 脫水，就成為縮醛，也就是糖苷鍵；這一節讀懂系統名，並說明酸與酵素怎麼切開它。"
+      },
+      {
+       "lesson": "carb-reducing-end",
+       "name": "還原糖與還原端",
+       "after": "carb-hydrolysis",
+       "foundation": true,
+       "link": "第 4 節的糖苷鍵會占住異頭碳；這一節用異頭碳是否游離判斷還原糖，並推到聚合物：一條鏈只有一個還原端。"
+      },
+      {
+       "lesson": "carb-oligosaccharides",
+       "name": "雙醣與寡醣",
+       "after": "carb-reducing-end",
+       "foundation": true,
+       "link": "第 4、5 節的鍵型與還原端，用在具體的雙醣與寡醣：乳糖的消化與不耐、蔗糖與轉化糖、人體不能消化的寡醣與環糊精。"
+      },
+      {
+       "lesson": "carb-polysaccharide-properties",
+       "name": "多醣的共通性質",
+       "after": "carb-reducing-end",
+       "foundation": true,
+       "link": "鏈再加長就是多醣；第 5 節「一條鏈一個還原端」在這裡變成 DE 與 DPn 的關係。這一節講多醣共通的 DP 與分子量分布、溶解、黏度、流變、凝膠與解聚合。"
+      },
+      {
+       "lesson": "carb-starch-chemistry",
+       "name": "澱粉",
+       "after": "carb-polysaccharide-properties",
+       "foundation": true,
+       "link": "第 7 節的共通性質套在澱粉上：直鏈與支鏈澱粉構成的顆粒、糊化、老化、包合複合物、水解產物的 DE，以及改質澱粉。"
+      },
+      {
+       "lesson": "carb-food-gums",
+       "name": "非澱粉食用多醣",
+       "after": "carb-polysaccharide-properties",
+       "foundation": true,
+       "link": "第 7 節講了黏度與凝膠的原理；這一節看非澱粉的食用多醣怎麼靠取代基、側鏈、電荷與陽離子做到增稠或成膠。"
+      },
+      {
+       "lesson": "carb-hfcs-process",
+       "name": "澱粉到果糖糖漿",
+       "after": "carb-starch-chemistry",
+       "link": "第 8 節的澱粉水解與第 3 節的異構化接成製程：液化、糖化、異構化做出果糖糖漿，並和蔗糖比較組成。"
+      },
+      {
+       "lesson": "carb-xylan-xylitol",
+       "name": "木聚糖到木糖醇",
+       "after": "carb-monosaccharide-reactions",
+       "link": "第 4 節的糖苷鍵水解與第 3 節的醛基還原接成製程：木聚糖切成木糖，再還原成木糖醇。"
+      }
+     ],
+     "overview": "carb-overview",
+     "extras": [
+      {
+       "lesson": "carb-fructose-ring-choice",
+       "name": "果糖的環形",
+       "follows": 2
+      },
+      {
+       "lesson": "carb-electron-cyclization",
+       "name": "半縮醛成環的電子箭頭",
+       "follows": 2
+      },
+      {
+       "lesson": "carb-enediol-branching",
+       "name": "烯二醇中間體",
+       "follows": 3
+      },
+      {
+       "lesson": "carb-ring-opening-transfer",
+       "name": "開環與糖苷水解的比較",
+       "follows": 4
+      },
+      {
+       "lesson": "carb-electron-hydrolysis",
+       "name": "糖苷鍵的酸催化水解",
+       "follows": 4
+      },
+      {
+       "lesson": "carb-disaccharide-site-transfer",
+       "name": "還原性雙醣",
+       "follows": 5
+      },
+      {
+       "lesson": "carb-dextrose-equivalent",
+       "name": "DE 值",
+       "follows": 7
+      },
+      {
+       "lesson": "carb-starch-architecture",
+       "name": "澱粉結構",
+       "follows": 8
+      },
+      {
+       "lesson": "carb-starch-texture",
+       "name": "澱粉的糊化與老化",
+       "follows": 8
+      },
+      {
+       "lesson": "carb-names-classification",
+       "name": "醣的名詞與分類速查",
+       "follows": 1
+      }
+     ]
+    },
+    {
+     "id": "chem-carbonyl-amine",
+     "title": "梅納反應：機制、Strecker 降解、香氣與加熱產生的有害物",
+     "principle": "梅納反應是還原糖的羰基與胺基之間的一連串反應。胺基的氮帶一對孤對電子，會去攻擊缺電子的羰基碳，脫水成亞胺，這是第一步。接著重排、裂解成活性高的羰基片段，其中一支是 Strecker 降解；這些片段最後縮合成褐色的類黑素，也環化成含氮、氧、硫的雜環香氣。同樣的高溫也產生丙烯醯胺、雜環胺與多環芳香烴。貯藏時水分怎樣影響反應速率，也在這一課。",
+     "stops": [
+      {
+       "lesson": "browning-electron-condensation",
+       "name": "亞胺縮合",
+       "after": null,
+       "foundation": true,
+       "link": "起點：胺氮把孤對電子交給羰基碳，經質子轉移與脫水成亞胺；後面梅納反應與 Strecker 降解的第一步都是它。"
+      },
+      {
+       "lesson": "browning-maillard",
+       "name": "三階段機制與水活性",
+       "after": "browning-electron-condensation",
+       "link": "上一節畫出胺氮孤對電子加到羰基碳、脫水成亞胺；這一節把它當梅納反應的第一步：還原糖的游離羰基遇上可反應的胺基，脫水得席夫鹼。"
+      },
+      {
+       "lesson": "flavor-strecker",
+       "name": "Strecker 降解",
+       "after": "browning-maillard",
+       "foundation": true,
+       "link": "上一節說糖會裂解出二羰基這類活性高的羰基化合物；這一節讓胺基酸的胺基加到它的羰基、脫水成亞胺，再脫羧、水解，得到少一個碳的醛。"
+      },
+      {
+       "lesson": "flavor-maillard-aroma",
+       "name": "雜環香氣",
+       "after": "flavor-strecker",
+       "link": "上一節教了 Strecker 降解把胺基酸的氮轉到糖裂解出的二羰基片段上；這一節用它說明吡嗪、吡咯這些含氮雜環香氣分子的氮從哪裡來。"
+      },
+      {
+       "lesson": "browning-acrylamide-precursors",
+       "name": "加熱產生的有害物",
+       "after": "flavor-maillard-aroma",
+       "foundation": true,
+       "link": "前四節是梅納反應帶來的顏色與香氣；同樣的高溫也產生有害物：天門冬醯胺與羰基生成丙烯醯胺，肌酸、胺基酸與糖生成雜環胺，油脂滴到炭火不完全燃燒生成多環芳香烴。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "browning-imine-hydrolysis",
+       "name": "亞胺的水解",
+       "follows": 1
+      },
+      {
+       "lesson": "browning-rearrangement",
+       "name": "Amadori 與 Heyns 產物",
+       "follows": 2
+      },
+      {
+       "lesson": "browning-amadori-relay",
+       "name": "Amadori 重排的電子步驟",
+       "follows": 2
+      },
+      {
+       "lesson": "browning-heyns-relay",
+       "name": "Heyns 重排的電子步驟",
+       "follows": 2
+      },
+      {
+       "lesson": "browning-maillard-storage",
+       "name": "奶粉儲存數據判讀",
+       "follows": 2
+      },
+      {
+       "lesson": "browning-strecker-carbon-map",
+       "name": "Strecker 降解的碳去向",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "梅納反應是還原糖的羰基與胺基之間的一連串非酵素反應，分起始、中間、最終三階段。這一課沿著同一條鏈走：縮合成席夫鹼、重排、裂解成二羰基，再分出 Strecker 降解、雜環香氣、加熱產生的有害物與褐色的類黑素。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-ma-map-all.svg",
+       "alt": "梅納反應這一課的導覽圖。主線由左到右：還原糖加胺基、席夫鹼、Amadori 或 Heyns 產物、二羰基、類黑素；二羰基加胺基酸往下分出 Strecker 降解（得醛與 α-胺基酮，再成雜環香氣）；還原糖加天門冬醯胺經脫羧生成丙烯醯胺。第 1、6 節講縮合與水解；第 7、8、9 節講重排；第 2 節講三階段與水活性，第 10 節判讀貯藏數據；第 3、11 節講 Strecker 降解；第 4 節講雜環香氣；第 5 節講丙烯醯胺、雜環胺與多環芳香烴這些加熱產生的有害物。",
+       "width": 660,
+       "height": 306
+      },
+      "steps": [
+       {
+        "label": "縮合與水解",
+        "body": "胺氮的孤對電子進攻羰基碳，經胺醇脫水成亞胺（席夫鹼），約 pH 4–5 最快；這一步可逆，水多時水解回去。",
+        "sections": [
+         1,
+         6
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ma-s1-add-a.svg",
+            "alt": "加成的電子箭頭：胺氮的孤對電子進攻羰基碳，C=O 的 π 電子對移到氧上。",
+            "width": 250,
+            "height": 180
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s1-carbinol.svg",
+            "alt": "胺醇（carbinolamine）：同一個碳上接 −OH 與 −NH−R′，電荷消失。",
+            "width": 206,
+            "height": 152
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s1-imine.svg",
+            "alt": "亞胺（席夫鹼）R–CH=N–R′ 的鍵線式：C=N 雙鍵，氮回到中性並帶一對孤對電子。",
+            "width": 190,
+            "height": 135
+           }
+          ],
+          "caption": "加成、質子轉移、脫水：淨脫去一分子水。"
+         }
+        ]
+       },
+       {
+        "label": "起始：重排",
+        "body": "醛醣來源的席夫鹼經 Amadori 重排、酮醣來源經 Heyns 重排，得較穩定的含氮糖；此時仍無色，離胺酸已被封住。",
+        "sections": [
+         2,
+         7,
+         8,
+         9
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ma-s2-schiff.svg",
+            "alt": "葡萄糖來源的席夫鹼：C1 由醛基變成 CH=N–R（橘色），C2 到 C5 的 −OH 不變。",
+            "width": 207,
+            "height": 322
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s2-amadori.svg",
+            "alt": "Amadori 產物 1-胺基-1-去氧-2-酮醣：氮留在 C1 成 CH₂–NH–R，C2 變成酮基 C=O。",
+            "width": 202,
+            "height": 322
+           }
+          ],
+          "caption": "Amadori 重排：氮留在 C1，羰基搬到 C2。"
+         }
+        ]
+       },
+       {
+        "label": "中間：二羰基與 Strecker 降解",
+        "body": "重排產物脫水、裂解成 HMF 與二羰基；二羰基拆開胺基酸，得少一碳的醛與 α-胺基酮。",
+        "sections": [
+         2,
+         3,
+         11
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ma-s3-imine.svg",
+            "alt": "胺基酸與甲基乙二醛縮合成的亞胺：胺基酸的氮以 C=N 接到原本醛基的碳上，羧基還在，解離成羧酸根 −COO⁻。",
+            "width": 246,
+            "height": 169
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s3-ald.svg",
+            "alt": "Strecker 醛 R–CHO 的鍵線式：原本胺基酸的 α 碳成為醛基碳。",
+            "width": 183,
+            "height": 135
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s3-aminoacetone.svg",
+            "alt": "胺基丙酮 CH₃–CO–CH₂–NH₂ 的鍵線式：胺基緊鄰羰基的 α-胺基酮，氮來自胺基酸。",
+            "width": 193,
+            "height": 135
+           }
+          ],
+          "caption": "Strecker 降解：醛少一個碳，氮轉到糖片段。"
+         }
+        ]
+       },
+       {
+        "label": "香氣：雜環",
+        "body": "α-胺基酮縮合成吡嗪，脯胺酸給 2-乙醯基-1-吡咯啉，糖與含硫物給呋喃、噻吩；高溫、低水分的加工生成最多。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ma-s4-dhp.svg",
+            "alt": "二氫吡嗪的鍵線式：兩個 C=N 已形成，C3 與 C6 仍是 CH₂，比吡嗪多兩個 H。",
+            "width": 169,
+            "height": 152
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ma-s4-dmp.svg",
+            "alt": "2,5-二甲基吡嗪的鍵線式：芳香的吡嗪環，C2 與 C5 各接一個甲基。",
+            "width": 263,
+            "height": 152
+           }
+          ],
+          "caption": "兩分子 α-胺基酮縮合、氧化成吡嗪。"
+         }
+        ]
+       },
+       {
+        "label": "加熱產生的有害物",
+        "body": "同一條反應的高溫支路：天門冬醯胺與還原糖生成丙烯醯胺；煎烤肉另生成雜環胺與多環芳香烴。",
+        "sections": [
+         5
+        ]
+       },
+       {
+        "label": "最終與速率",
+        "body": "活性中間物聚合成類黑素；貯藏時速率隨水活性先增後減，aw 約 0.6–0.7 最快。",
+        "sections": [
+         2,
+         10
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ma-s2-aw.svg",
+            "alt": "梅納反應速率對水活性的示意圖：水活性低於約 0.4 時反應物難溶解、難移動，速率低；水分增加使移動性上升，在 aw 約 0.6–0.7 最快；再高時水稀釋反應物並使縮合平衡往左，速率下降。",
+            "width": 440,
+            "height": 320
+           }
+          ],
+          "caption": "aw 約 0.6–0.7 最快：水少難移動，水多稀釋且平衡左移。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-nitrosation",
+     "title": "亞硝酸鹽與亞硫酸鹽：發色、抑菌、抗褐變與亞硝胺",
+     "principle": "亞硝酸鹽讓醃肉呈粉紅色並抑制肉毒桿菌，亞硫酸鹽抑菌、防褐變；兩者都因為會和食品成分反應才有用，也因此有健康疑慮。亞硝酸鹽在酸性下變成能提供亞硝基的物種，和二級胺反應生成亞硝胺，用脯胺酸一步一步推。",
+     "stops": [
+      {
+       "lesson": "additive-nitrite-sulfite",
+       "name": "亞硝酸鹽與亞硫酸鹽的作用",
+       "after": null,
+       "foundation": true,
+       "link": "起點：先看這兩種添加物各解決什麼問題、靠哪一個反應：亞硝酸鹽變成 NO 接上肌紅素的鐵而發色，亞硫酸鹽把醌還原、和羰基加成而防褐變。"
+      },
+      {
+       "lesson": "protein-nitrosation-pathways",
+       "name": "亞硝胺的形成",
+       "after": "additive-nitrite-sulfite",
+       "link": "上一節說亞硝酸鹽的健康疑慮在亞硝胺；這一節把反應寫出來：亞硝酸鹽在酸性下成為亞硝化物種，胺氮的孤對電子攻擊亞硝基的氮，二級胺得到穩定的亞硝胺。"
+      }
+     ],
+     "tour": {
+      "lead": "這一課是一條反應鏈：亞硝酸鹽與亞硫酸鹽都因為會和食品成分反應而有用，同一個反應性也是健康疑慮的來源。第 1 節講兩者的作用與健康，第 2 節把亞硝酸鹽與二級胺的反應寫成亞硝胺的生成機制。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-ns-map-all.svg",
+       "alt": "亞硝酸鹽與亞硫酸鹽這一課的導覽圖。第一列：亞硝酸鈉在酸性下成亞硝酸，再放出一氧化氮，接上肌紅蛋白的鐵而發色，並抑菌、抗氧化，這是第 1 節。第二列：同一個亞硝酸生成三氧化二氮或亞硝鎓離子，接上二級胺成亞硝胺，這是第 2 節。第三列：亞硫酸鹽以分子態二氧化硫抑菌，以亞硫酸氫根還原醌、加成羰基而抗褐變與漂白，也屬第 1 節。",
+       "width": 660,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "肌紅蛋白的鐵決定肉色",
+        "body": "血基質鐵的價數與第六配位決定顏色：DMb 紫紅、OMb 鮮紅、MMb 褐；鮮肉要控制包裝的氧並低溫避光。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ns-tour-states.svg",
+            "alt": "鮮肉肌紅蛋白三種狀態的側視圖：去氧肌紅蛋白的二價鐵第六配位空著，呈紫紅；氧合肌紅蛋白的二價鐵第六配位接 O₂，呈鮮紅；高鐵肌紅蛋白的鐵氧化成三價，第六配位接水，呈褐色。三者第五配位都接球蛋白的組胺酸。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "第六配位：空、O₂、H₂O。"
+         }
+        ]
+       },
+       {
+        "label": "亞硝酸鹽放出 NO",
+        "body": "亞硝酸在酸性與抗壞血酸鹽下放出 NO；亞硝酸先把鐵氧化，還原回 Fe²⁺ 後 NO 接上，加熱成粉紅的亞硝基血色原；同一個 NO 抑制肉毒桿菌、抗氧化。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ns-tour-cured.svg",
+            "alt": "醃肉發色的側視圖：一氧化氮佔住二價鐵的第六配位成亞硝基肌紅蛋白，呈紅色；加熱使球蛋白變性，鐵與 NO 仍相接，成為穩定的亞硝基血色原，呈粉紅色。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "NO 佔住第六配位；加熱只讓球蛋白變性。"
+         }
+        ]
+       },
+       {
+        "label": "亞硫酸鹽加成與還原",
+        "body": "低 pH 下的分子態 SO₂ 抑菌；HSO₃⁻ 主要加成到鄰醌（也還原醌）、加在羰基上，擋住兩種褐變並漂白。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ns-tour-so2.svg",
+            "alt": "亞硫酸物種的分率對 pH：分子態 SO₂ 在低 pH 占多數，pH 1.81 時與亞硫酸氫根各半；pH 3 到 7 之間以亞硫酸氫根為主；pH 7.2 時亞硫酸氫根與亞硫酸根各半。葡萄酒的 pH 3 到 4 落在亞硫酸氫根為主、分子態只剩幾個百分點的區段。",
+            "width": 440,
+            "height": 310
+           }
+          ],
+          "caption": "只有分子態 SO₂ 穿膜抑菌。"
+         }
+        ]
+       },
+       {
+        "label": "同一反應性帶來健康疑慮",
+        "body": "亞硝酸鹽氧化血紅蛋白的鐵，加工肉列為第 1 類致癌物；亞硫酸鹽使敏感者氣喘、破壞維生素 B₁。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ns-tour-iarc.svg",
+            "alt": "IARC 2015 年把加工肉列為第 1 類致癌物、紅肉列為第 2A 類，對應大腸直腸癌。報告列出的三個機制：醃漬生成的 N-亞硝基化合物、紅肉本身的血基質鐵、高溫烹調生成的雜環胺與多環芳香烴。",
+            "width": 468,
+            "height": 198
+           }
+          ],
+          "caption": "加工肉致癌的三個機制。"
+         }
+        ]
+       },
+       {
+        "label": "亞硝酸接上二級胺：亞硝胺",
+        "body": "HNO₂ 生成 N₂O₃，脯胺酸的環氮攻擊亞硝基氮得 NPRO；煎培根的高溫下 NPRO 脫羧、或脯胺酸先脫羧再亞硝化，都得致癌的 NPYR。殘留亞硝酸鹽越少，亞硝胺越少。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ns-chain.svg",
+            "alt": "亞硝胺生成的整條鏈：亞硝酸鈉在酸性下成亞硝酸，再成三氧化二氮或亞硝鎓離子，與脯胺酸的二級胺氮反應成 N-亞硝基脯胺酸，受熱可再脫羧成 N-亞硝基吡咯烷。",
+            "width": 408,
+            "height": 214
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ns-npro.svg",
+            "alt": "N-亞硝基脯胺酸（NPRO）的鍵線式：環氮 N1 上的 H 換成亞硝基，N1–N2=O（橘色），N2 來自亞硝酸鹽；羧基仍在。",
+            "width": 195,
+            "height": 195
+           }
+          ],
+          "caption": "N1 來自脯胺酸，N2 來自亞硝酸鹽。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-enzyme-contact",
+     "title": "酵素：專一性、分類與組織破壞後的反應",
+     "principle": "酵素只認特定的基質與鍵，依催化的反應分成七大類。完整的組織把酵素和基質隔開；切、碎或成熟讓兩者相遇，後果有三種：氣味（大蒜切碎才有蒜素）、顏色（蘋果切開褐變）、質地（果膠被切短，果實變軟）。控制的辦法是讓酵素失活，或拿走一個反應物。",
+     "stops": [
+      {
+       "lesson": "enzyme-specificity",
+       "name": "酵素的專一性與分類",
+       "after": null,
+       "foundation": true,
+       "link": "起點：酵素的活性部位只容得下特定的基質、只動特定的鍵；依催化的反應分七大類。用葡萄糖氧化酶只氧化 β-D-葡萄糖的 C1 當例子。"
+      },
+      {
+       "lesson": "flavor-garlic",
+       "name": "蒜素的生成與辛辣成分",
+       "after": "enzyme-specificity",
+       "link": "上一節說酵素只作用在特定基質；這一節加上第二個條件：酵素要碰得到基質。完整蒜瓣裡蒜胺酸與蒜胺酸酶被隔開，切碎才生成蒜素。"
+      },
+      {
+       "lesson": "browning-ppo",
+       "name": "酵素性褐變",
+       "after": "flavor-garlic",
+       "link": "上一節是切碎後酵素遇到基質、產生氣味；這一節換成顏色：多酚氧化酶、酚類與氧三者相遇，酚被氧化成醌，再聚合成褐色。拿掉任何一個就不褐變。"
+      },
+      {
+       "lesson": "enzyme-texture-pectin",
+       "name": "酵素與質地",
+       "after": "browning-ppo",
+       "foundation": true,
+       "link": "前兩節的後果是氣味與顏色；這一節是質地：果膠甲酯酶與聚半乳糖醛酸酶改變果膠，果實變軟、番茄汁變稀。加工時用加熱的溫度決定要留還是要殺這些酵素。"
+      }
+     ],
+     "overview": "enzyme-overview",
+     "extras": [
+      {
+       "lesson": "enzyme-human-lactase",
+       "name": "人體乳糖酶 LPH",
+       "follows": 1
+      },
+      {
+       "lesson": "flavor-sulfur-processing",
+       "name": "蒜的含硫化合物",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "chem-lipid-structure",
+     "title": "油脂的結構、結晶與改質：命名、晶型、氫化與交酯化",
+     "principle": "先學會用碳數、雙鍵數與位置說出是哪一個脂肪酸，再看甘油怎樣用酯鍵接上三條脂肪酸，內外位置有別。同樣的分子可以排成不同的晶型（巧克力白霜）；酯鍵也能被鹼切開（皂化），切不動的部分就是不皂化物；最後用加氫與交酯化改變油脂的熔點與可塑性，並說明反式脂肪怎麼來、怎麼避免。",
+     "stops": [
+      {
+       "lesson": "lipid-fatty-acid-guide",
+       "name": "脂肪酸的命名",
+       "after": null,
+       "foundation": true,
+       "link": "起點：先學會用「碳數:雙鍵數」加雙鍵位置與順反讀出是哪個脂肪酸，並分清游離酸與油脂裡的酯化醯基；下一節的 P、O、S 靠這套標記。"
+      },
+      {
+       "lesson": "lipid-pos-structure",
+       "name": "β-POS 的結構",
+       "after": "lipid-fatty-acid-guide",
+       "link": "上一節給了「碳數:雙鍵數」的標記，並說明油脂裡的脂肪酸是酯化的醯基；這一節用這套標記讀出 P、O、S，再把三條醯基接到甘油的三個位置。"
+      },
+      {
+       "lesson": "lipid-bloom-diagnosis",
+       "name": "巧克力白霜",
+       "after": "lipid-pos-structure",
+       "link": "第 2 節教了晶型 α < β′ < β 只往穩定方向轉；這一節從調溫只留 V 型晶種出發，說明儲存中熔化、遷移、再結晶怎樣使表面泛白。"
+      },
+      {
+       "lesson": "lipid-unsaponifiable-fraction",
+       "name": "不皂化物",
+       "after": "lipid-pos-structure",
+       "link": "第 2 節「β-POS 的結構」教了酯鍵由羧基與羥基脫水形成、加水可以切回酸和醇；這一節改用鹼切開三酸甘油酯、固醇酯與蠟酯的酯鍵，再看酸與醇各到了哪一相。"
+      },
+      {
+       "lesson": "lipid-hydrogenation-sfi",
+       "name": "氫化、反式脂肪與交酯化",
+       "after": "lipid-unsaponifiable-fraction",
+       "foundation": true,
+       "link": "第 1 節教了碘價與順反，第 2 節教了 SFC 曲線的陡與緩；這一節用加氫與交酯化改變油脂的熔點，說明反式脂肪怎麼來、怎麼避免。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "lipid-family-atlas",
+       "name": "脂質的種類",
+       "follows": 1
+      },
+      {
+       "lesson": "lipid-shape",
+       "name": "雙鍵與熔點",
+       "follows": 1
+      },
+      {
+       "lesson": "lipid-cocoa-tempering",
+       "name": "巧克力調溫",
+       "follows": 3
+      },
+      {
+       "lesson": "lipid-cocoa-evidence",
+       "name": "可可脂晶型與質地",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "這一課從單一脂肪酸讀起，接上甘油成為三酸甘油酯，再看三酸甘油酯怎麼結晶、巧克力白霜怎麼形成。往下兩支：鹼切開酯鍵分出不皂化物；加氫與交酯化改變油脂的熔點與可塑性。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-ls-map-all.svg",
+       "alt": "脂質的結構這一課的導覽圖。主線由左到右：脂肪酸、三酸甘油酯、可可脂晶體、白霜；三酸甘油酯往下另有兩支：加氫或交酯化做成可塑性油脂，用鹼皂化分出皂與不皂化物。第 1 節講脂肪酸怎麼命名，第 7 節講雙鍵與熔點；第 2 節講 β-POS 的結構，第 6 節講其他脂質；第 8 節講調溫選晶型，第 9 節講晶型與質地；第 3 節講白霜怎麼形成；第 4 節講皂化與不皂化物；第 5 節講氫化、反式脂肪與交酯化。",
+       "width": 660,
+       "height": 346
+      },
+      "steps": [
+       {
+        "label": "脂肪酸的標記",
+        "body": "「碳數:雙鍵數」加 Δ（從羧基端）或 n（從甲基端）標出雙鍵；共軛的瘤胃酸屬 ω-7，魚油的 EPA、DHA 屬 ω-3。鏈短、雙鍵多、順式，熔點都下降。",
+        "sections": [
+         1,
+         7
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-s1-ala-d.svg",
+            "alt": "α-次亞麻油酸 18:3 從羧基端數：雙鍵在 C9、C12、C15，記為 Δ9,12,15。",
+            "width": 465,
+            "height": 120
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ls-s1-ala-n.svg",
+            "alt": "α-次亞麻油酸 18:3 從甲基端數：甲基碳算 1，最靠甲基端的雙鍵從第 3 個碳開始，屬 n−3（ω−3）。",
+            "width": 485,
+            "height": 120
+           }
+          ],
+          "caption": "同一個雙鍵：從羧基端數是 Δ15，從甲基端數是 n−3。"
+         }
+        ]
+       },
+       {
+        "label": "三酸甘油酯",
+        "body": "甘油的三個羥基各以酯鍵接一條醯基；β-POS 的油醯在 sn-2。可可脂 TAG 少而對稱成 β，牛油成 β′。磷脂、固醇與蠟是其他脂質家族。",
+        "sections": [
+         2,
+         6
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-s2-pos.svg",
+            "alt": "β-POS（1-棕櫚醯-2-油醯-3-硬脂醯甘油）的鍵線式：右邊是甘油的 CH₂、CH、CH₂，各以酯鍵 –O–C(=O)– 接一條醯基；sn-1 接棕櫚醯 P（16 碳），sn-2 接油醯 O（18 碳，C9=C10 順式，橘色），sn-3 接硬脂醯 S（18 碳）。",
+            "width": 564,
+            "height": 218
+           }
+          ],
+          "caption": "β-POS：油醯（橘）在 sn-2。"
+         }
+        ]
+       },
+       {
+        "label": "晶型與調溫",
+        "body": "α、β′、β 三類堆積，只往穩定方向轉（第 2 節）；調溫在 45–50、27–28、31–32 °C 三段後只留 V 型晶種（第 3 節開頭）。",
+        "sections": [
+         2,
+         3,
+         8,
+         9
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-s2-ladder.svg",
+            "alt": "可可脂六種晶型的熔點範圍（°C），由下往上：I 型 sub-α 六方 13.0–18.0；II 型 α 六方 17.1–24.0；III 型 β₂′ 斜方 22.4–28.0；IV 型 β₁′ 斜方 21.0–33.0；V 型 β₂ 三斜 30.0–34.5，是調溫的目標（綠框）；VI 型 β₁ 三斜 33.5–38.5，最穩定。",
+            "width": 460,
+            "height": 306
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "脂霜",
+        "body": "溫度波動使部分脂肪熔化、遷移，在表面再結晶成大晶體（常伴 V→VI），光漫反射而泛白；糖霜另走水的路。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-s3-chain.svg",
+            "alt": "脂霜的因果鏈：調溫留下 V 型細小晶體；溫度波動使部分脂肪熔化並遷移到表面；在表面再結晶成大晶體，常伴隨 V 型轉成 VI 型；光被漫反射，表面泛白。",
+            "width": 338,
+            "height": 300
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "皂化與不皂化物",
+        "body": "醇性 KOH 切開酯鍵，皂與甘油留在水相；固醇、生育醇、角鯊烯被溶劑萃出，就是不皂化物。精製的脫色、脫臭會改變它。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-s4-flow.svg",
+            "alt": "不皂化物的測定流程：油脂加醇性氫氧化鉀加熱回流皂化；加水後用乙醚或石油醚萃取；水相留下脂肪酸鉀鹽（皂）與甘油；有機相經洗滌、在指定溫度乾燥、稱重，得到不皂化物，以占油重的百分比表示。",
+            "width": 460,
+            "height": 372
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "氫化與交酯化",
+        "body": "鎳上加氫使熔點升高，半氫化中間物退回雙鍵就生成反式；完全氫化硬脂與液態油交酯化，可做出零反式的可塑性油脂。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ls-h-mech.svg",
+            "alt": "鎳觸媒表面上的氫化步驟：① H₂ 在鎳表面解離成 H 原子，雙鍵以 π 電子吸附在表面；② 一個 H 從鎳那一面加到 C9，C10 以單鍵接在鎳上，成為半氫化中間物，C9–C10 此時是單鍵、可以轉動；③ 表面 H 足夠時，第二個 H 加到 C10，得到飽和的 C–C，離開表面；④ 表面 H 不足時，交還 C9 的 H，C9=C10 重生，可能已轉成反式；交還 C11 的 H，則雙鍵移到 C10=C11。",
+            "width": 640,
+            "height": 400
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-lipid-oxidation",
+     "title": "脂質氧化：自由基連鎖反應、抗氧化劑與油炸指標",
+     "principle": "脂質氧化是自由基連鎖反應：自由基奪氫、加氧，一圈一圈傳下去。先學這條鏈，再看氧加在哪個碳、氫過氧化物怎麼裂解成有異味的醛，然後是加速它的金屬與中斷它的抗氧化劑，最後用這些讀油炸油的品質指標。",
+     "stops": [
+      {
+       "lesson": "lipid-autoxidation",
+       "name": "自氧化的連鎖反應",
+       "after": null,
+       "link": "起點：脂質 LH 被奪氫成自由基 L•，L• 加氧成 LOO•，LOO• 再奪別的 LH 的氫、生出氫過氧化物 LOOH 並再生 L•，鏈就循環；後面各節都在這條鏈上定位。",
+       "foundation": true
+      },
+      {
+       "lesson": "lipid-oxidation-pathways",
+       "name": "亞油酸的氧加在哪",
+       "after": "lipid-autoxidation",
+       "foundation": true,
+       "link": "上一節教了亞油酸 C11 失去 H、電子離域到 C9–C13；這一節用它說自氧化主要得 9、13 位氫過氧化物，再對照光敏氧化。"
+      },
+      {
+       "lesson": "lipid-oleate-oxidation",
+       "name": "油酸的 9、10 位產物",
+       "after": "lipid-oxidation-pathways",
+       "link": "上一節示範了用 −OOH 落在哪些碳判斷途徑（自氧化 9、13 位，光敏氧化多 10、12 位）；這一節用在油酸：只有 9、10 位指向單重態氧，自由基會多出 8、11 位。"
+      },
+      {
+       "lesson": "lipid-oxidation-cleavage",
+       "name": "氫過氧化物的裂解",
+       "after": "lipid-oxidation-pathways",
+       "link": "第 2 節「亞油酸的氧加在哪」與第 3 節教了 −OOH 接在哪個碳、雙鍵移到哪裡；這一節從那裡順推：O–O 鍵均裂成烷氧自由基（氧上帶未成對電子），再切帶氧碳旁的 C–C 得到醛，最後由醛逆推回 −OOH。"
+      },
+      {
+       "lesson": "minerals-redox",
+       "name": "金屬促氧化",
+       "after": "lipid-autoxidation",
+       "link": "第 1 節「自氧化的連鎖反應」說 LOOH 累積後，O–O 鍵遇到 Fe²⁺ 會斷成自由基 LO•，氧化加速；這一節把它展開成 Fe、Cu 兩種價態輪流分解 LOOH 的循環，說明為什麼痕量就有效。"
+      },
+      {
+       "lesson": "lipid-antioxidants",
+       "name": "抗氧化劑",
+       "after": "minerals-redox",
+       "link": "上一節教了 Fe²⁺ 分解 LOOH 遠快於 Fe³⁺；這一節用它說明抗壞血酸類把 Fe³⁺ 還原回 Fe²⁺ 反而促氧化，並加入供氫給 LOO• 的斷鏈劑。"
+      },
+      {
+       "lesson": "lipid-frying-indicators",
+       "name": "油炸油的品質指標",
+       "after": "lipid-oxidation-cleavage",
+       "link": "第 4 節「氫過氧化物的裂解」教了氫過氧化物的 O–O 鍵斷成烷氧自由基，再切 C–C 成醛；這一節用它解釋過氧化價 PV 為什麼先升後降、對茴香胺價（p-AV）為什麼晚起步。"
+      },
+      {
+       "lesson": "lipid-frying-metrics",
+       "name": "油炸時油脂的變化與換油標準",
+       "after": "lipid-frying-indicators",
+       "link": "上一節講了 p-AV 量醛、總極性化合物（TPC）量極性物質的總量；這一節把它們和誘導期、酸價放在一起比，說明量的東西不同，排序可以不一致。",
+       "foundation": true
+      }
+     ],
+     "overview": "lipid-oxidation-overview",
+     "extras": [
+      {
+       "lesson": "lipid-oxidation-indicators",
+       "name": "過氧化價與次級產物",
+       "follows": 4
+      },
+      {
+       "lesson": "lipid-flavor-origins",
+       "name": "油脂的風味",
+       "follows": 4
+      },
+      {
+       "lesson": "lipid-frying-baseline",
+       "name": "油炸數據：起始值與增幅",
+       "follows": 8
+      },
+      {
+       "lesson": "lipid-frying-evidence",
+       "name": "油炸數據：平均值與顯著性",
+       "follows": 8
+      },
+      {
+       "lesson": "oxygen-singlet-triplet",
+       "name": "三重態氧與單重態氧",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "chem-protein-charge",
+     "title": "胺基酸與蛋白質的電荷：pKa 與等電點",
+     "principle": "蛋白質帶什麼電，看每個基團有沒有接著 H⁺。先用 pH 與 pKa 算胺基酸各形態的比例與淨電荷，再把許多基團加總成蛋白質的淨電荷與等電點，最後用電荷解釋溶解度、凝乳與保水。",
+     "stops": [
+      {
+       "lesson": "protein-amino-stereochemistry",
+       "name": "胺基酸的手性與 D/L",
+       "after": null,
+       "link": "起點：碳接四個互不相同的基團才是手性中心，α碳因此有 D/L 兩型，蛋白質只用 L 型；同時先畫出胺基酸骨架 H₂N–CH(R)–COOH，後面的解離形態用同一個骨架。"
+      },
+      {
+       "lesson": "water-buffer",
+       "name": "緩衝與 pH、pKa",
+       "after": null,
+       "foundation": true,
+       "link": "起點：弱酸與共軛鹼的比例決定 pH（pH ≈ pKa + log([A⁻]/[HA])）；後面三節把這個比例用到基團上，看它接著 H⁺ 還是失去 H⁺。"
+      },
+      {
+       "lesson": "protein-amino-forms",
+       "name": "胺基酸的解離形態",
+       "after": "water-buffer",
+       "link": "上一節給了 pH 隨酸鹼比例變的式子；這一節把它移項成比值 = 10^(pH − pKa)，算胺基酸各電荷形態的分率，再求平均淨電荷與等電點 pI（平均淨電荷為零的 pH）。"
+      },
+      {
+       "lesson": "protein-isoelectric",
+       "name": "蛋白質的等電點",
+       "after": "protein-amino-forms",
+       "link": "上一節用 pKa 算出各形態的分率，平均淨電荷為零的 pH 就是 pI；這一節把「電荷加總為零」用到蛋白質的許多基團，推出 pI 兩側電荷偏正或偏負、pI 附近聚集。"
+      },
+      {
+       "lesson": "protein-salt-ph",
+       "name": "鹽與 pH 的溶解保水",
+       "after": "protein-isoelectric",
+       "link": "上一節建立了：pH 低於 pI 淨電荷偏正、高於偏負、近 pI 排斥與水合最低；這一節直接沿用它，再加鹽的電荷遮蔽，解釋溶解與保水。"
+      }
+     ],
+     "overview": "protein-overview",
+     "extras": [
+      {
+       "lesson": "protein-titration-evidence",
+       "name": "胺基酸的滴定與緩衝",
+       "follows": 3
+      },
+      {
+       "lesson": "protein-pi-calculation",
+       "name": "pI 的計算",
+       "follows": 3
+      },
+      {
+       "lesson": "protein-peptide-termini",
+       "name": "肽的帶電基團",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "這一課是一條鏈：胺基酸的 α碳決定 L 型；每個基團依 pKa 與 pH 得失 H⁺，加總成胺基酸與蛋白質的淨電荷；淨電荷為零的 pI 處分子聚集，溶解、乳化與水合都最差；pH、鹽與溫度再把水合往上或往下推。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-pc-map-all.svg",
+       "alt": "胺基酸與蛋白質的電荷這一課的導覽圖。主線：胺基酸的 α碳骨架、單一基團得失 H⁺、胺基酸的 +1／0／−1 形態，接成肽後的帶電基團、蛋白質的淨電荷，最後是溶解、乳化與水合。第 1 節講手性與 L 型；第 2 節講 H–H 比例式；第 3 節講三種形態、可解離側鏈、pI 與芳香族側鏈，第 6、7 節接著講滴定與 pI 計算；第 8 節講肽的末端與側鏈；第 4 節講 pI 兩側的電荷、溶解度與乳化；第 5 節講 pH、鹽與溫度對水合的影響與肉的保水。",
+       "width": 660,
+       "height": 284
+      },
+      "steps": [
+       {
+        "label": "α碳與 L 型",
+        "body": "α碳接胺基、羧基、氫與側鏈四個不同基團，是手性中心；人體蛋白質只用 L 型。甘胺酸的側鏈是 H，沒有鏡像異構物。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pc-s1-lala.svg",
+            "alt": "L-丙胺酸的 Fischer 投影：COOH 在上、CH₃ 在下，NH₂ 在左、H 在右，胺基與 L-甘油醛的 OH 同側。",
+            "width": 200,
+            "height": 232
+           },
+           {
+            "img": "data/sugar-diagrams/b50-pc-s1-dala.svg",
+            "alt": "D-丙胺酸的 Fischer 投影：COOH 在上、CH₃ 在下，H 在左、NH₂ 在右。",
+            "width": 200,
+            "height": 232
+           }
+          ],
+          "caption": "鏡像不能重疊；人體只用 L 型。"
+         }
+        ]
+       },
+       {
+        "label": "pKa 與 pH 決定比例",
+        "body": "Henderson–Hasselbalch 方程式：pH 比 pKa 每高 1，去質子化對質子化的比值大 10 倍；緩衝靠兩種形式互換，在 pKa ± 1 內有效。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pc-s3-ratio7.svg",
+            "alt": "由 H–H 方程式移項得 去質子化比質子化 = 10 的 (pH − pKa) 次方。丙胺酸在 pH 7：羧基（pKa 2.34）的比值約 4.6 萬比 1，幾乎全是 COO⁻；胺基（pKa 9.69）的比值約 490 分之 1，幾乎全是 NH₃⁺，所以是雙極離子。",
+            "width": 430,
+            "height": 192
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "胺基酸的形態、側鏈與 pI",
+        "body": "pH 由低到高，胺基酸由 +1 經雙極離子到 −1；七種可解離側鏈依 pKa 加減電荷，Lys 在 pH 7.4 為 +1。pI 是零電荷形態兩側 pKa 的平均。Trp、Tyr 的芳香環在 280 nm 吸收。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pc-s3-lys.svg",
+            "alt": "離胺酸在生理 pH 7.4 的主要形態：α-羧基（pKa 2.18）已失去 H⁺ 成 COO⁻，帶 −1；α-胺基（pKa 8.95）與側鏈 ε-胺基（pKa 10.53）的 pKa 都高於 7.4，仍為 NH₃⁺，各帶 +1；淨電荷 +1。",
+            "width": 290,
+            "height": 304
+           },
+           {
+            "img": "data/sugar-diagrams/b50-pc-s3-ladder.svg",
+            "alt": "天門冬胺酸與離胺酸的電荷階梯：Asp 由 +1 起，依 pKa 1.88（α-COOH）、3.65（側鏈 COOH）、9.60（α-NH₃⁺）依序放出 H⁺，到 −2；零電荷形態夾在 1.88 與 3.65 之間，pI 2.77。Lys 由 +2 起，依 2.18（α-COOH）、8.95（α-NH₃⁺）、10.53（ε-NH₃⁺）依序放出 H⁺，到 −1；零電荷形態夾在 8.95 與 10.53 之間，pI 9.74。",
+            "width": 590,
+            "height": 230
+           }
+          ],
+          "caption": "pKa 低於 pH 已失去 H⁺，高於 pH 仍接著 H⁺。"
+         }
+        ]
+       },
+       {
+        "label": "蛋白質的淨電荷與 pI",
+        "body": "蛋白質的淨電荷是所有可解離基團的加總，低於 pI 為正、高於為負。pI 時沒有同號排斥，分子聚集、溶解度最低，乳化也差；牛乳酸化到酪蛋白 pI 4.6 而凝乳。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pc-s4-net.svg",
+            "alt": "蛋白質淨電荷隨 pH 變化的示意曲線：pH 很低時淨電荷為正，pH 升高時各基團陸續失去 H⁺，淨電荷連續下降，在 pI 通過零，之後為負。",
+            "width": 440,
+            "height": 290
+           },
+           {
+            "img": "data/sugar-diagrams/b50-pc-s4-aggr.svg",
+            "alt": "左：偏離 pI 時蛋白質分子都帶同號淨電荷（此圖為負），互相排斥而分開，周圍結合較多水，溶解度高。右：在 pI 時正負相抵，排斥最小，分子靠近，異號區域互相吸引、疏水區彼此貼合，聚集沉澱。",
+            "width": 460,
+            "height": 250
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "水合：pH、鹽與溫度",
+        "body": "水合在 pI 最低、pH 9–10 最大；低鹽遮蔽電荷而上升、高鹽搶水而下降；未變性時升溫使水合下降。肌凝蛋白在約 0.5 M 鹽中溶出才能乳化；聚合磷酸鹽把肉的 pH 拉離 pI 而保水。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pc-s5-ph-hydration.svg",
+            "alt": "蛋白質水合對 pH 的示意曲線：在 pI 最低，往兩側上升；多數蛋白質在 pH 9–10 水合最大，pH 超過 10 後離胺酸 ε-胺基失去正電荷，水合下降。",
+            "width": 440,
+            "height": 310
+           },
+           {
+            "img": "data/sugar-diagrams/b50-pc-s5-temp.svg",
+            "alt": "溫度對蛋白質水合的影響：未變性時升溫使氫鍵與離子—偶極作用減弱，結合水減少；部分變性露出原本埋在內部的極性基，水合上升；變性後聚集，蛋白質之間的作用取代蛋白質與水的作用，水被排出，水合下降。",
+            "width": 506,
+            "height": 128
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "延伸",
+        "body": "滴定曲線如何讀出 pKa、多個 pKa 的 pI 計算，以及肽的兩個末端與側鏈的電荷，是這一課的延伸小節。",
+        "sections": []
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-protein-folding",
+     "title": "蛋白質的結構：作用力、變性與營養品質",
+     "principle": "蛋白質的立體結構靠幾種作用力維持：疏水作用、氫鍵、離子作用、凡得瓦力與雙硫鍵。先認肽鏈與一到四級結構，再看熱、酸鹼、鹽與溶劑各破壞哪一種力（變性時肽鍵不斷），最後看加熱對營養的好處與代價。",
+     "stops": [
+      {
+       "lesson": "protein-peptide-backbone",
+       "name": "肽鍵與水解",
+       "after": null,
+       "foundation": true,
+       "link": "起點：先認出肽鍵是前一個胺基酸的羰基碳接上下一個的氮（醯胺 C–N），序列有從 N 端到 C 端的方向；後面各節談結構與變性，都在這條不斷的主鏈上。"
+      },
+      {
+       "lesson": "protein-structure-hierarchy",
+       "name": "一至四級結構與作用力",
+       "after": "protein-peptide-backbone",
+       "link": "肽鍵把殘基連成有方向的鏈，次序就是一級結構；這一節在鏈上往上疊：主鏈氫鍵成二級、側鏈作用力成三級、多鏈成四級。"
+      },
+      {
+       "lesson": "protein-fibrous-globular",
+       "name": "纖維狀與球狀蛋白",
+       "after": "protein-structure-hierarchy",
+       "link": "上一節列出維持摺疊的各種作用力；這一節看整條鏈的形狀：沿長軸重複、並排成束的纖維狀蛋白，或摺成緊密球形的球狀蛋白，形狀與分子之間的作用一起決定溶不溶、軟不軟。"
+      },
+      {
+       "lesson": "protein-denaturation",
+       "name": "變性：穩定度曲線與變性因子",
+       "after": "protein-structure-hierarchy",
+       "foundation": true,
+       "link": "第 2 節說摺疊靠許多弱作用加總、淨穩定度很小；這一節由此推出變性為何在窄範圍內一次發生、為何高溫低溫都會變性，再看熱、冷、壓力、pH 與剪切各拆哪一種作用。"
+      },
+      {
+       "lesson": "protein-solvent-evidence",
+       "name": "有機溶劑與變性劑",
+       "after": "protein-denaturation",
+       "link": "上一節的變性因子都改變蛋白質周圍的環境；這一節換掉溶劑本身：介電常數下降、疏水作用變弱，以及尿素、SDS、還原劑直接作用在蛋白上。"
+      },
+      {
+       "lesson": "protein-heat-quality",
+       "name": "大豆加熱與 PER",
+       "after": "protein-denaturation",
+       "link": "第 4 節「變性與破壞條件」說加熱改變的是高階結構、肽鍵不斷；這一節用它解釋大豆的胰蛋白酶抑制因子失活、蛋白質效率比（PER）上升，並看過度加熱的代價。"
+      },
+      {
+       "lesson": "protein-alternative-quality",
+       "name": "替代蛋白的營養評估",
+       "after": "protein-heat-quality",
+       "link": "上一節說加熱讓蛋白質更好消化、過度加熱損失離胺酸；這一節把「能用多少」推到替代蛋白：必需胺基酸組成、限制胺基酸與消化率。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "protein-bond-evidence",
+       "name": "電泳證據的判讀",
+       "follows": 4
+      }
+     ],
+     "tour": {
+      "lead": "這一課是一條鏈：胺基酸以肽鍵接成有方向的肽鏈，靠許多弱作用加上雙硫鍵摺成原生結構；淨穩定度很小，所以熱、冷、壓力、pH、溶劑都能使它變性，肽鍵卻不斷。變性改變溶解度與消化率，最後落到蛋白質的營養品質。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-pf-map-all.svg",
+       "alt": "蛋白質的結構這一課的導覽圖。主線由左到右：胺基酸、肽鏈、原生摺疊、變性展開、營養品質。第 1 節講胺基酸接成有方向的肽鏈；第 2 節講一到四級結構與維持摺疊的作用力；第 3 節講纖維狀與球狀兩種摺疊；第 4 節講變性曲線與熱、冷、壓力、酸鹼使摺疊展開；第 5 節講有機溶劑與尿素、SDS 等變性劑；第 8 節講用電泳分辨變性、水解與雙硫鍵還原；第 6 節講大豆加熱後營養變好；第 7 節講替代蛋白的營養評估。",
+       "width": 660,
+       "height": 270
+      },
+      "steps": [
+       {
+        "label": "肽鏈",
+        "body": "羧基與胺基脫水成醯胺 C–N；共振使它平面、不能轉，序列由 N 端寫向 C 端。只有加水並以酸、鹼或酵素催化才切得斷。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s1-dipep.svg",
+            "alt": "二肽 H₂N−CH(R₁)−C(=O)−NH−CH(R₂)−COOH 的鍵線式：前一個殘基的羰基碳接上後一個殘基的氮，這根 C−N 是肽鍵（橘色）。",
+            "width": 275,
+            "height": 169
+           }
+          ],
+          "caption": "肽鍵：前一個殘基的羰基碳接下一個殘基的氮。"
+         }
+        ]
+       },
+       {
+        "label": "摺疊與作用力",
+        "body": "主鏈氫鍵成 α 螺旋、β 股；疏水作用、氫鍵、鹽橋、凡得瓦力與雙硫鍵摺成三級結構。疏水作用升溫反而增強；各項相抵後摺疊只穩約 20–60 kJ/mol。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s2-helix.svg",
+            "alt": "α 螺旋的氫鍵，主鏈攤平來畫：第 i 個殘基的 C=O 與第 i+4 個殘基的 N−H 形成氫鍵（橘色虛線）；側鏈省略。",
+            "width": 440,
+            "height": 250
+           },
+           {
+            "img": "data/sugar-diagrams/b50-pf-s2-sheet.svg",
+            "alt": "反平行 β 片層的鍵線式，主鏈攤平來畫：上下兩股方向相反，一股的 N−H 對著另一股的 C=O 形成氫鍵（橘色虛線）；側鏈 R 上下交替。",
+            "width": 311,
+            "height": 339
+           }
+          ],
+          "caption": "二級結構只用主鏈的 C=O 與 N–H。"
+         }
+        ]
+       },
+       {
+        "label": "兩種形狀",
+        "body": "纖維狀蛋白平行緊貼、親水基被鄰鏈用掉又有交聯，所以不溶、蹄筋乾時很硬；球狀蛋白疏水在內、極性在表面，多可溶。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s3-shapes.svg",
+            "alt": "纖維狀蛋白與球狀蛋白的形狀：左邊是細長分子平行緊貼成束，大部分表面貼著別的分子；右邊是摺成近球形的單一分子，四周被水包圍。",
+            "width": 450,
+            "height": 226
+           }
+          ],
+          "caption": "纖維狀平行緊貼，球狀各自被水包圍。"
+         }
+        ]
+       },
+       {
+        "label": "變性",
+        "body": "淨穩定度小又協同，變性在 Tm 附近一次發生；穩定度曲線是拱形，冷也會變性。熱、壓力、pH、剪切各拆不同的作用，肽鍵不斷；電泳可分辨變性、水解與雙硫鍵還原。",
+        "sections": [
+         4,
+         8
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s4-melt2.svg",
+            "alt": "兩態轉變的變性曲線：橫軸是溫度（或變性劑濃度、pH），縱軸是比例。原生態比例 fN（綠）由 1 降到 0，變性態比例 fD（橘）由 0 升到 1，兩條 S 形曲線在一段很窄的範圍內交換，於 fN＝fD＝0.5 交叉，交點是 Tm（或 Cm）。",
+            "width": 420,
+            "height": 310
+           }
+          ],
+          "caption": "兩態轉變：fN、fD 在 Tm 交叉。"
+         }
+        ]
+       },
+       {
+        "label": "溶劑與變性劑",
+        "body": "有機溶劑降低介電常數、削弱疏水作用：低濃度較穩，高濃度變性；尿素與鹽酸胍優先結合變性態，SDS 不可逆，還原劑切雙硫鍵。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s5-conc.svg",
+            "alt": "示意圖：橫軸是乙醇濃度，縱軸是摺疊穩定度（Tm）。低濃度區曲線先略為上升（靜電作用與主鏈氫鍵增強佔上風，結構較穩），進入高濃度區後快速下降（疏水作用變弱佔上風，變性）。",
+            "width": 420,
+            "height": 310
+           }
+          ],
+          "caption": "低濃度較穩，高濃度變性。"
+         }
+        ]
+       },
+       {
+        "label": "營養品質",
+        "body": "適度加熱使大豆胰蛋白酶抑制因子失活、PER 上升，過度加熱損失離胺酸；評估替代蛋白看必需胺基酸組成、限制胺基酸與消化率。",
+        "sections": [
+         6,
+         7
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pf-s6-range.svg",
+            "alt": "示意圖：橫軸是加熱強度，縱軸是蛋白質營養價值。曲線在 60–90 °C 的適度加熱因抑制因子失活、消化率上升而上升；過度加熱後因離胺酸損失、200 °C 以上胺基酸被破壞而下降。",
+            "width": 420,
+            "height": 310
+           }
+          ],
+          "caption": "營養價值對加熱先升後降。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-colloids",
+     "title": "膠體：乳液、泡沫與凝膠",
+     "principle": "乳液、泡沫與凝膠都是一相分散在另一相，界面越多自由能越高，所以都會自發分離。乳化劑與蛋白質吸附在界面、降低界面張力並成膜，靠靜電、立體排斥與連續相黏度讓分離變慢；蛋白質的表面疏水性決定它多快上界面、會不會聚集成膠。凝膠靠網絡固定水，接合區的鍵決定加熱後會不會化開；牛乳、奶油與乾酪把這些原理合在一起。",
+     "overview": "colloid-overview",
+     "stops": [
+      {
+       "lesson": "colloid-emulsion",
+       "name": "膠體與乳化劑",
+       "after": null,
+       "foundation": true,
+       "link": "起點：乳液、泡沫與凝膠都是一相分散在另一相；這一節從界面自由能說明為什麼需要乳化劑，再用 HLB 與 protein load 選擇與估算乳化劑。"
+      },
+      {
+       "lesson": "colloid-stokes-separation",
+       "name": "乳液的失穩與穩定",
+       "after": "colloid-emulsion",
+       "foundation": true,
+       "link": "上一節說乳液熱力學上一定會分層；這一節分辨五種失穩，用 Stokes 定律、靜電與立體排斥說明怎樣讓分層變慢，並看連續相的黏度。"
+      },
+      {
+       "lesson": "colloid-protein-hydrophobicity",
+       "name": "疏水性與蛋白質功能性",
+       "after": "colloid-stokes-separation",
+       "foundation": true,
+       "link": "第 1、2 節的乳化劑是小分子；蛋白質能不能上界面、能不能成膠，先看它的疏水區露在哪裡。這一節說明疏水性怎樣影響溶解度、乳化、起泡、凝膠與風味結合。"
+      },
+      {
+       "lesson": "colloid-protein-emulsifying",
+       "name": "蛋白質的乳化性",
+       "after": "colloid-protein-hydrophobicity",
+       "foundation": true,
+       "link": "第 1 節說蛋白質是大分子乳化劑，第 3 節說它靠表面疏水區上界面；這一節看乳化性怎麼量，以及溶解度、等電點與變性的影響。"
+      },
+      {
+       "lesson": "colloid-foam",
+       "name": "泡沫",
+       "after": "colloid-protein-emulsifying",
+       "foundation": true,
+       "link": "第 4 節的界面吸附換成氣液界面就是泡沫；這一節分開起泡力與泡沫穩定性，用等電點、鹽、糖與油解釋打發蛋白的實驗。"
+      },
+      {
+       "lesson": "colloid-gels",
+       "name": "蛋白質的凝膠",
+       "after": "colloid-foam",
+       "foundation": true,
+       "link": "乳液與泡沫靠界面膜，凝膠靠貫穿全體的網絡；這一節由接合區的鍵說明明膠凍為什麼加熱會化開、水煮蛋不會，冷凍蛋黃又為什麼成膠。"
+      },
+      {
+       "lesson": "colloid-milk-fat",
+       "name": "牛乳、奶油與乾酪中的脂質",
+       "after": "colloid-gels",
+       "foundation": true,
+       "link": "前六節的原理合在牛乳上：脂肪球是 O/W 乳液；攪打成奶油時經過泡沫、部分聚集與轉相；做成乾酪時被酪蛋白凝膠包住，熟成時再被脂解。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "colloid-interface-area",
+       "name": "乳液的界面面積",
+       "follows": 1
+      },
+      {
+       "lesson": "colloid-size-distribution",
+       "name": "粒徑分布",
+       "follows": 1
+      },
+      {
+       "lesson": "colloid-interface-gelation",
+       "name": "乳液穩定機制",
+       "follows": 2
+      },
+      {
+       "lesson": "colloid-flow-evidence",
+       "name": "表觀黏度與剪切速率",
+       "follows": 2
+      },
+      {
+       "lesson": "colloid-creaming",
+       "name": "乳析與 Stokes 關係",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "chem-phenolics",
+     "title": "酚類：類黃酮的骨架與吸收",
+     "principle": "酚類先用碳骨架分類：兩個苯環之間隔三個碳是類黃酮，隔兩個碳是二苯乙烯類。再看接上的基團改變什麼：接了糖的分子更親水也更大，要先去掉糖才容易吸收。",
+     "stops": [
+      {
+       "lesson": "pigment-flavonoid-structure",
+       "name": "類黃酮的骨架與八類",
+       "after": null,
+       "link": "起點：類黃酮是兩個苯環中間隔三個碳（C₆–C₃–C₆），八類只差 C 環的幾個位置；先認骨架與糖苷，後面的吸收與分類才有依據。"
+      },
+      {
+       "lesson": "pigment-glycoside-absorption",
+       "name": "配醣體去醣與吸收",
+       "after": "pigment-flavonoid-structure",
+       "link": "上一節說食物中的類黃酮多半接著糖，是糖苷（糖的 C1 與苷元的 OH 脫水相接）；這一節解釋為什麼要先去掉糖才容易吸收：糖基讓分子更親水也更大，不容易穿過細胞膜。"
+      },
+      {
+       "lesson": "pigment-resveratrol-evidence",
+       "name": "白藜蘆醇與二苯乙烯",
+       "after": "pigment-flavonoid-structure",
+       "link": "第 1 節「類黃酮的骨架與八類」用骨架（兩個苯環隔三個碳）分類，環上有幾個 OH 不改變類別；這一節用同一把尺，認出白藜蘆醇的兩個苯環只隔兩個碳（C₆–C₂–C₆），屬於二苯乙烯類。"
+      }
+     ],
+     "tour": {
+      "lead": "酚類這一課用碳骨架分類：兩個苯環之間隔三個碳是類黃酮，隔兩個碳是二苯乙烯類。類黃酮在食物裡多接著糖，要先去醣成苷元才容易吸收；吸收後被結合代謝，這決定了它們在體內能發揮多少作用。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-ph-map-all.svg",
+       "alt": "酚類這一課的導覽圖。多酚依兩個苯環之間的碳數分成兩支：上面一支是類黃酮（C₆–C₃–C₆），食物中多以糖苷存在，去醣成苷元後吸收；下面一支是二苯乙烯類（C₆–C₂–C₆），代表是白藜蘆醇。第 1 節講類黃酮的骨架與八類，第 2 節講糖苷去醣與吸收，第 3 節講白藜蘆醇。",
+       "width": 660,
+       "height": 250
+      },
+      "steps": [
+       {
+        "label": "共同骨架與八類",
+        "body": "類黃酮苷元是 C₆–C₃–C₆，C 環依序 O1、C2、C3、C4，B 環接 C2。以黃酮為基準，其他各類只改 C3-OH、C2–C3 鍵、C4 羰基、B 環接點、電荷或閉環。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ph-s1-core.svg",
+            "alt": "類黃酮苷元的共同骨架：左邊的 A 環與右上的 B 環都是苯環，中間三個碳與 A 環的酚氧閉成含氧的 C 環；環內的 O 是 1 位，依序是 C2、C3、C4，B 環接在 C2，B 環上的位置加撇號。",
+            "width": 278,
+            "height": 251
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ph-s1-flavone.svg",
+            "alt": "黃酮（flavone）的骨架：C 環閉合，B 環接 C2，C2＝C3 雙鍵，C4 有羰基，C3 沒有 OH。",
+            "width": 258,
+            "height": 251
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ph-s1-iso.svg",
+            "alt": "異黃酮（isoflavone）的骨架：C2＝C3、C4 有羰基都和黃酮一樣，差別是 B 環改接在 C3（橘色的鍵）。",
+            "width": 266,
+            "height": 217
+           }
+          ],
+          "caption": "橘色是和黃酮不同的地方。"
+         }
+        ]
+       },
+       {
+        "label": "食物：茶與澀味",
+        "body": "食物中多為糖苷。黃烷醇不接糖：綠茶以 EGCG 為主，紅茶被氧化成茶黃質、茶紅質；兒茶素聚合成原花青素，結合唾液蛋白造成澀味。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ph-s1-egcg.svg",
+            "alt": "EGCG（表沒食子兒茶素-3-沒食子酸酯）的鍵線式：黃烷醇骨架，C4 是 CH₂；B 環的 3′、4′、5′ 位有三個相鄰的 OH；C3 的氧與沒食子酸（3,4,5-三羥基苯甲酸）以酯鍵相連（橘色的 O 與 C=O），沒食子醯基又帶三個 OH。C2 的 B 環與 C3 的氧都畫成虛楔形，同在紙面後方：(2R,3R)，2,3-cis。",
+            "width": 385,
+            "height": 377
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ph-s1-procyanidin.svg",
+            "alt": "原花青素 B2 的鍵線式：上下兩個表兒茶素單元，上面單元的 C4 與下面單元 A 環的 C8 以碳–碳鍵相連（橘色實楔形，4β）；每個單元都是 (2R,3R)-表兒茶素：B 環與 3-OH 畫成虛楔形，同在紙面後方；4β 的鍵在紙面前方，和 3-OH 反側。每個單元都有 C3-OH、A 環 5、7 位 OH 與 B 環 3′、4′ 位的鄰二酚。",
+            "width": 407,
+            "height": 339
+           }
+          ],
+          "caption": "EGCG 與原花青素 B2 都是黃烷醇。"
+         }
+        ]
+       },
+       {
+        "label": "去醣與吸收",
+        "body": "糖基使分子親水、難穿膜；LPH 在小腸、腸道微生物在結腸去醣，苷元擴散入胞，再經 Phase I、Phase II 代謝成結合物。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ph-s2-route.svg",
+            "alt": "槲皮素葡萄糖苷的吸收路徑示意圖：腸腔中的糖苷在刷狀緣被 LPH 水解成苷元，苷元擴散進腸上皮細胞，在細胞與肝臟接上葡萄糖醛酸、硫酸基或甲基，以結合物進入血液；完整糖苷不易直接穿膜。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "水解 → 擴散入胞 → 結合代謝。"
+         }
+        ]
+       },
+       {
+        "label": "二苯乙烯：白藜蘆醇",
+        "body": "兩環只隔兩個碳，屬二苯乙烯類。保護心血管的兩條機制：酚羥基供氫斷鏈（抗氧化）、抑制血小板 COX-1 使 TXA₂ 減少（抗凝集）；另可增加內皮 NO。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-ph-s3-resv.svg",
+            "alt": "反式白藜蘆醇的鍵線式：左邊苯環的 3、5 位與右邊苯環的 4′ 位各有一個酚 OH，兩個苯環之間只有兩個碳，以反式雙鍵相連（橘色）。",
+            "width": 355,
+            "height": 245
+           },
+           {
+            "img": "data/sugar-diagrams/b50-ph-s3-cox.svg",
+            "alt": "血小板聚集的啟動鏈：花生四烯酸經環氧合酶 COX-1 氧化成前列腺素內過氧化物 PGG₂、PGH₂，再生成血栓素 A₂，使血小板聚集並收縮血管；白藜蘆醇抑制的是 COX-1 這一步。",
+            "width": 342,
+            "height": 214
+           }
+          ],
+          "caption": "C₆–C₂–C₆；抑制 COX-1，TXA₂ 減少。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "chem-pigments",
+     "title": "色素：顏色的來源、葉綠素、類胡蘿蔔素、肌紅蛋白、花青素與甜菜色素",
+     "principle": "顏色來自長共軛吸收一段可見光，天然色素依發色結構分四類。四吡咯看中央金屬：葉綠素的 Mg 被酸取代而褐，肌紅蛋白的 Fe 接 O₂ 或氧化而變色；類胡蘿蔔素看 C40 共軛多烯是否被異構化、氧化；花青素看 pH，水加到 C2 就無色；甜菜色素 pH 3–7 都紅，但怕熱。依產品的 pH 與加熱選色素。",
+     "overview": "pigment-overview",
+     "stops": [
+      {
+       "lesson": "pigment-color-basis",
+       "name": "顏色的來源與色素分類",
+       "after": null,
+       "foundation": true,
+       "link": "起點：分子為什麼有顏色；這一節由共軛吸收可見光、看到補色，推到發色團與助色團，再依發色結構把天然色素分成四類。"
+      },
+      {
+       "lesson": "pigment-chlorophyll",
+       "name": "葉綠素",
+       "after": "pigment-color-basis",
+       "foundation": true,
+       "link": "上一節的第一類四吡咯；這一節看葉綠素中央的 Mg 與側鏈的植醇怎樣在酸、熱與葉綠素酶下改變，怎麼護綠，以及銅葉綠素與銅葉綠素鈉。"
+      },
+      {
+       "lesson": "pigment-carotenoid",
+       "name": "類胡蘿蔔素",
+       "after": "pigment-chlorophyll",
+       "foundation": true,
+       "link": "第二類類異戊二烯；這一節由 C40 共軛多烯推出顏色與維生素 A 原活性，再看加熱、光、氧使它異構化與斷鏈，以及蝦蟹煮熟變紅。"
+      },
+      {
+       "lesson": "pigment-myoglobin",
+       "name": "肌紅蛋白與肉色",
+       "after": "pigment-carotenoid",
+       "foundation": true,
+       "link": "回到四吡咯，中央換成 Fe；這一節看鐵的價數與第六配位怎樣決定肉色、加熱為什麼灰褐，並與蘋果褐變、蝦蟹變紅比較。"
+      },
+      {
+       "lesson": "pigment-anthocyanin",
+       "name": "花青素的結構與 pH",
+       "after": "pigment-myoglobin",
+       "foundation": true,
+       "link": "第三類苯并吡喃；這一節畫出花青素配基，看 pH 改變時水加到 C2 或去質子，形式與顏色怎樣改變，以及它的生理活性。"
+      },
+      {
+       "lesson": "pigment-anthocyanin-stability",
+       "name": "花青素的安定性",
+       "after": "pigment-anthocyanin",
+       "foundation": true,
+       "link": "上一節的 C2 缺電子；這一節由此推出熱、亞硫酸鹽、氧與抗壞血酸、光、糖、酵素與金屬怎樣破壞花青素，以及怎麼改善。"
+      },
+      {
+       "lesson": "pigment-betalain-choice",
+       "name": "甜菜色素與色素的選用",
+       "after": "pigment-anthocyanin-stability",
+       "foundation": true,
+       "link": "第四類含氮的甜菜色素；這一節看它為什麼 pH 3–7 都紅卻怕熱，再把三類蔬果色素並排比較呈色、區分與安定性，依產品選色素。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "pigment-chlorophyll-acid",
+       "name": "去鎂與脫植醇",
+       "follows": 2
+      },
+      {
+       "lesson": "pigment-anthocyanin-assay",
+       "name": "花青素 pH 差示法",
+       "follows": 5
+      },
+      {
+       "lesson": "pigment-color-readouts",
+       "name": "L*a*b* 與色差",
+       "follows": 7
+      }
+     ]
+    }
+   ],
+   "more": [
+    {
+     "id": "chem-enzyme-kinetics",
+     "title": "酵素動力學：米氏方程式、抑制與數據判讀",
+     "principle": "酵素降低反應的能障，但不改變平衡。這一課先講催化與平衡的關係，再講速率為什麼會飽和（Km、Vmax、kcat），接著是抑制劑怎麼改變表觀的 Km 與 Vmax，最後三節講實驗數據：初速怎麼取、參數怎麼擬合、下結論前要排除哪些干擾。",
+     "stops": [
+      {
+       "lesson": "enzyme-catalysis",
+       "name": "催化與能障",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-saturation",
+       "name": "速率飽和、Km 與 Vmax",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-steady-state",
+       "name": "準穩態假設",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-turnover",
+       "name": "周轉數 kcat",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-inhibition",
+       "name": "競爭性抑制",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-mixed-inhibition",
+       "name": "混合型抑制",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-initial-rate",
+       "name": "初速的求法",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-kinetic-fitting",
+       "name": "動力學資料擬合",
+       "link": null
+      },
+      {
+       "lesson": "enzyme-evidence-limits",
+       "name": "判定抑制機制的證據",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-lipid-reactions",
+     "title": "油脂的水解：反應總覽與水解酸敗",
+     "principle": "油脂除了氧化，還會水解、皂化、氫化與交酯化。這一課先把這幾種反應的條件、反應部位與產物排在一起，再講水解酸敗：酯鍵斷開、放出游離脂肪酸。氧化另有「脂質氧化」一課；氫化與交酯化在「油脂的結構、結晶與改質」一課第 5 節。",
+     "stops": [
+      {
+       "lesson": "lipid-reaction-map",
+       "name": "脂質反應總覽",
+       "link": null
+      },
+      {
+       "lesson": "lipid-hydrolysis",
+       "name": "水解酸敗",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-protein-hydrolysis",
+     "title": "蛋白質水解：物料平衡、水解度與水解條件",
+     "principle": "水解是把肽鍵切開，每切一個鍵加進一分子水。這一課先算斷鍵數、耗水量與質量，再講水解度 DH 怎麼改變溶解、界面性質與苦味，最後比較酸、鹼、酵素三種水解條件各適合做什麼、會損失哪些胺基酸。",
+     "stops": [
+      {
+       "lesson": "protein-hydrolysis-balance",
+       "name": "肽鍵水解的物料平衡",
+       "link": null
+      },
+      {
+       "lesson": "protein-hydrolysis",
+       "name": "水解度與功能性質",
+       "link": null
+      },
+      {
+       "lesson": "protein-hydrolysis-conditions",
+       "name": "酸、鹼、酵素水解",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-protein-gel",
+     "title": "蛋白質的水合與凝膠：水合容量、網路與酸凝乳",
+     "principle": "蛋白質抓水與成膠，靠的是殘基與水、殘基與殘基之間的作用。這一課先用殘基種類估水合容量，再講分子之間怎麼連成凝膠網路（非共價作用與二硫鍵交換），最後用酸凝乳的保水性與離水數據練習判讀。",
+     "stops": [
+      {
+       "lesson": "protein-hydration-capacity",
+       "name": "水合容量",
+       "link": null
+      },
+      {
+       "lesson": "protein-networks",
+       "name": "凝膠網路",
+       "link": null
+      },
+      {
+       "lesson": "protein-yogurt-acid-gel",
+       "name": "酸凝乳的保水與離水",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-browning-routes",
+     "title": "褐變的其他途徑：焦糖化、抗壞血酸褐變與四條途徑的比較",
+     "principle": "食品變褐有四條途徑：梅納反應、焦糖化、抗壞血酸降解與酵素性褐變。梅納反應與酵素性褐變各在自己的課裡；這一課講另外兩條（糖自己受熱的焦糖化、抗壞血酸的氧化與非氧化降解），最後把四條途徑的反應入口排在一起，比較各自怎麼控制。",
+     "overview": "browning-overview",
+     "stops": [
+      {
+       "lesson": "browning-caramel",
+       "name": "焦糖化",
+       "link": null
+      },
+      {
+       "lesson": "browning-ascorbic-pathways",
+       "name": "抗壞血酸的褐變途徑",
+       "link": null
+      },
+      {
+       "lesson": "browning-mechanism-comparison",
+       "name": "四條途徑的控制比較",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-flavor-perception",
+     "title": "風味的釋放與感知：分配、閾值與氣味活性值",
+     "principle": "香氣分子生成之後，還要從食品跑到空氣裡、被鼻子與舌頭感覺到。這一課先講香氣分子在氣、水、油之間的分配，再講味覺、嗅覺與化學刺激感各走哪條途徑，接著是閾值（單位、基質與類型要一致才能比），最後用氣味活性值 OAV 把濃度與閾值合起來看。香氣怎麼生成，在「梅納反應」與「脂質氧化」等課。",
+     "overview": "flavor-overview",
+     "stops": [
+      {
+       "lesson": "flavor-partition",
+       "name": "香氣分子的分配",
+       "link": null
+      },
+      {
+       "lesson": "flavor-sensory-channels",
+       "name": "味覺、嗅覺與化學刺激感",
+       "link": null
+      },
+      {
+       "lesson": "flavor-threshold-basis",
+       "name": "閾值的比較基準",
+       "link": null
+      },
+      {
+       "lesson": "flavor-taste-evidence",
+       "name": "味覺閾值數據判讀",
+       "link": null
+      },
+      {
+       "lesson": "flavor-odor-activity",
+       "name": "氣味活性值 OAV",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-vitamins",
+     "title": "維生素：流失途徑、留存率、光與維生素 C",
+     "principle": "維生素在加工與儲存中會流失，要分清楚是溶進湯汁、被光或氧破壞，還是只是算法不同。這一課先分水溶性與脂溶性，再講留存率與真保留率怎麼算，接著是光（核黃素與光敏氧化），最後四節講維生素 C：氧化還原、半反應的配平、分析時量到的是哪一種形式，以及葉菜儲存數據的判讀。",
+     "overview": "vitamin-overview",
+     "stops": [
+      {
+       "lesson": "vitamin-solubility",
+       "name": "水溶性與脂溶性維生素",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-retention",
+       "name": "留存率的計算",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-true-retention",
+       "name": "真保留率",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-light",
+       "name": "光與核黃素",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-light-oxidation",
+       "name": "光敏氧化",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-c-redox",
+       "name": "抗壞血酸的氧化還原",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-c-electron-balance",
+       "name": "抗壞血酸氧化半反應",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-c-assay-identity",
+       "name": "維生素 C 分析",
+       "link": null
+      },
+      {
+       "lesson": "vitamin-c-food-fractions",
+       "name": "葉菜儲存數據判讀",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-minerals",
+     "title": "礦物質：灰分、配位與生體可利用性",
+     "principle": "礦物質的總量用灰分估，但吃進去能用多少，要看它和什麼結合。這一課先講灰分量到的是什麼，再講鈣怎麼把果膠鏈接成凝膠，接著是植酸與礦物質的結合、鐵的氧化態與可溶性，最後講加工怎麼降低植酸。金屬促進油脂氧化在「脂質氧化」第 5 節。",
+     "overview": "mineral-overview",
+     "stops": [
+      {
+       "lesson": "minerals-ash",
+       "name": "灰分",
+       "link": null
+      },
+      {
+       "lesson": "minerals-calcium-gel",
+       "name": "鈣與果膠凝膠",
+       "link": null
+      },
+      {
+       "lesson": "minerals-binding",
+       "name": "植酸與礦物質",
+       "link": null
+      },
+      {
+       "lesson": "mineral-iron-complexation",
+       "name": "鐵的氧化態與配位",
+       "link": null
+      },
+      {
+       "lesson": "mineral-phytate-processing",
+       "name": "加工降低植酸",
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "chem-analysis",
+     "title": "分析數據：粗蛋白換算、檢量線、回收率與不確定度",
+     "principle": "分析報告上的數字，要知道它怎麼算出來、可信到哪裡。這一課從氮換算粗蛋白與差減法開始，接著照一次分析的順序講：取樣與試劑空白、吸光值換算成含量、加標回收、檢量線的殘差、用驗證樣品回推，最後是回推濃度的不確定度。",
+     "overview": "chem-processing-overview",
+     "stops": [
+      {
+       "lesson": "processing-analysis",
+       "name": "氮換算粗蛋白與差減法",
+       "link": null
+      },
+      {
+       "lesson": "analysis-sampling-blank",
+       "name": "取樣、均質與試劑空白",
+       "link": null
+      },
+      {
+       "lesson": "analysis-calibration-chain",
+       "name": "由吸光值換算含量",
+       "link": null
+      },
+      {
+       "lesson": "analysis-recovery-matrix",
+       "name": "加標回收",
+       "link": null
+      },
+      {
+       "lesson": "analysis-calibration-residuals",
+       "name": "檢量線的殘差分析",
+       "link": null
+      },
+      {
+       "lesson": "analysis-validation-prediction",
+       "name": "驗證樣品的回推",
+       "link": null
+      },
+      {
+       "lesson": "analysis-calibration-uncertainty",
+       "name": "回推濃度的不確定度",
+       "link": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "processing",
+   "name": "食品加工學",
+   "lines": [
+    {
+     "id": "proc-drying",
+     "title": "乾燥：熱風乾燥、噴霧乾燥與低溫乾燥",
+     "principle": "乾燥靠把水活性降低來保存，只移走水、乾物質不變，所以先用乾物質算除水量。熱風供熱並帶走水蒸氣，驅動力是表面與空氣的水蒸氣壓差；表面有水時是恆率期、品溫停在濕球溫度，內部補水不足後進入減率期、品溫上升，品質變化多在此時發生。換成液滴、熱面、降壓、微波或熱泵，就是換一種供熱與排水方式。",
+     "stops": [
+      {
+       "lesson": "proc-mass-basis",
+       "name": "乾燥的目的與含水量",
+       "after": null,
+       "link": "起點：乾燥靠降低水活性保存；乾燥只移走水，所以用不變的乾物質當基準，算出要除掉多少水。後面每一節談的都是這份水怎麼被移走。"
+      },
+      {
+       "lesson": "proc-psychrometric-chart",
+       "name": "熱風與濕空氣圖",
+       "after": "proc-mass-basis",
+       "link": "上一節算出要除多少水；這一節看熱風怎麼把水帶走：表面與空氣的水蒸氣壓差是驅動力，加熱使 RH 下降，濕表面停在濕球溫度。"
+      },
+      {
+       "lesson": "proc-drying-rate",
+       "name": "乾燥曲線",
+       "after": "proc-mass-basis",
+       "link": "上一節看表面怎麼蒸發；這一節加上內部移水：表面有水時速率由熱風決定（恆率期），內部補水不足後速率遞減（減率期）。"
+      },
+      {
+       "lesson": "proc-drying-quality",
+       "name": "乾燥中的品質變化",
+       "after": "proc-drying-rate",
+       "link": "上一節區分表面有水與供水不足的兩期；這一節由它推出品溫與內外含水差，解釋收縮、表面硬化與褐變，以及怎麼減少收縮。"
+      },
+      {
+       "lesson": "proc-spray-drum-drying",
+       "name": "噴霧乾燥與滾筒乾燥",
+       "after": "proc-drying-quality",
+       "foundation": true,
+       "link": "前四節是熱風吹固體；液體可以噴成細霧在熱風中乾燥（液滴停在濕球溫度），或塗在熱面上傳導乾燥，兩者產品性質不同。"
+      },
+      {
+       "lesson": "proc-low-temp-drying",
+       "name": "低溫乾燥",
+       "after": "proc-spray-drum-drying",
+       "foundation": true,
+       "link": "前面的乾燥都在常壓用熱空氣供熱；改變壓力或供熱方式，就能在低溫下除水：降壓降沸點、三相點以下昇華、微波由內生熱、熱泵回收潛熱。"
+      }
+     ],
+     "overview": "proc-drying-overview",
+     "extras": [
+      {
+       "lesson": "proc-dryer-air-balance",
+       "name": "乾空氣量與加熱器負荷",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-drying-characteristic",
+       "name": "乾燥特性曲線",
+       "follows": 3
+      },
+      {
+       "lesson": "proc-air-humidity",
+       "name": "含濕比與相對濕度",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "proc-freezing",
+     "title": "冷凍：冷凍機、凍結曲線、凍結方法、凍藏品質與冰晶控制",
+     "principle": "冷凍要先有冷凍機把熱由低溫的食品搬到高溫的室外；食品結冰時析出純冰、溶液凍結濃縮，大部分水在 −1 至 −5 °C 結冰，通過越快冰晶越小、滴液越少；凍結法依熱傳方式而異，凍藏中再結晶、凍燒與氧化仍在進行；冰淇淋要小冰晶，冷凍濃縮要大冰晶。冷凍乾燥另有一課。",
+     "overview": "proc-freezing-overview",
+     "stops": [
+      {
+       "lesson": "proc-refrigeration-cycle",
+       "name": "冷凍機：四個單元與 COP",
+       "after": null,
+       "link": "起點：熱只會自己由高溫流向低溫；要把冷凍庫裡食品的熱排到較暖的室外，必須輸入功。這一節說明蒸氣壓縮冷凍機的四個單元怎樣讓冷媒在低壓吸熱、高壓放熱，並用焓差算 COP。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-freezing-front",
+       "name": "凍結曲線",
+       "after": "proc-refrigeration-cycle",
+       "link": "上一節的蒸發器把熱由食品帶走；這一節看食品這一端：移走熱時溫度怎樣變化，為什麼純水有平台而溶液與食品的曲線下斜。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-freezing-load",
+       "name": "凍結速率與 IQF",
+       "after": "proc-freezing-front",
+       "link": "上一節看到大部分水在起始凍結點以下不遠處結冰；這一節算要移走多少熱、多快才算快凍，說明冰晶大小與滴液，用 Plank 式估凍結時間，並由尺寸效應講到 IQF。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-freezing-methods",
+       "name": "凍結與解凍的方法",
+       "after": "proc-freezing-load",
+       "link": "上一節的 Plank 式說凍結時間由冷媒溫度與熱傳係數決定；這一節依熱傳方式比較空氣、平板、浸漬與液態氮凍結，再反過來看解凍為什麼比凍結慢、各法怎麼取捨。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-frozen-storage-quality",
+       "name": "冷凍儲藏的品質",
+       "after": "proc-freezing-methods",
+       "link": "前兩節把食品快速凍好；凍好之後的變化並未停止。這一節以冷凍魚片的流程說明冰藏、快速凍結、包冰與凍藏，以及再結晶、凍燒、氧化與酵素怎樣影響品質。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-ice-cream-freezing",
+       "name": "冰淇淋與刮面式冷凍機",
+       "after": "proc-frozen-storage-quality",
+       "link": "上一節的再結晶會讓冰晶變大；冰淇淋是要把冰晶控制得最小的產品。這一節說明它的原料、製程、刮面式冷凍機怎樣做出細小冰晶，以及硬化與貯藏。",
+       "foundation": true
+      },
+      {
+       "lesson": "proc-freeze-concentration",
+       "name": "冷凍濃縮",
+       "after": "proc-ice-cream-freezing",
+       "link": "上一節的刮面式冷凍機要小冰晶；冷凍濃縮用同一種結晶器，卻要把冰晶養大，才能把冰與濃縮液分開。這一節講原理、懸浮結晶的設備與四種做法。",
+       "foundation": true
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-refrigeration-cop",
+       "name": "冷凍機的 COP",
+       "follows": 1
+      }
+     ]
+    },
+    {
+     "id": "proc-freeze-drying",
+     "title": "冷凍乾燥：一次乾燥、崩塌與益生菌凍乾",
+     "principle": "冷凍乾燥先凍結，冰晶的位置就是日後的孔道，未凍相濃縮成 Tg′ 的玻璃骨架。一次乾燥在低壓下讓冰昇華：要供熱，蒸氣也要流到更冷的冷凝器凍成霜。產品溫度超過崩塌溫度，骨架就流動塌陷。二次乾燥隨水分減少、Tg 上升而逐步升溫。益生菌凍乾用同一條鏈說明傷菌、保護劑與儲藏。",
+     "stops": [
+      {
+       "lesson": "proc-freeze-drying",
+       "name": "凍結與一次乾燥",
+       "after": null,
+       "foundation": true,
+       "link": "起點：壓力低於三相點時冰直接昇華；這一節由此說明凍結怎樣決定孔道，一次乾燥怎樣供熱、移走蒸氣，以及冷凝器為什麼不可少。"
+      },
+      {
+       "lesson": "proc-freeze-drying-collapse",
+       "name": "崩塌與二次乾燥",
+       "after": "proc-freeze-drying",
+       "link": "上一節說產品溫度由熱進與蒸氣出的平衡決定，上限是崩塌溫度；這一節說明這個上限從哪裡來、超過時為什麼塌陷、怎樣改善，再接到二次乾燥。"
+      },
+      {
+       "lesson": "proc-probiotic-encapsulation",
+       "name": "益生菌的冷凍乾燥",
+       "after": "proc-freeze-drying",
+       "link": "前兩節講凍結、昇華、玻璃與二次乾燥；這一節把同一條鏈用在活菌上：設計時要考量什麼、凍結與乾燥怎樣傷菌、保護劑怎樣保護、儲藏時怎樣保持穩定。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "water-freezing",
+       "name": "凍結濃縮",
+       "follows": 1
+      },
+      {
+       "lesson": "processing-glass",
+       "name": "玻璃轉移溫度",
+       "follows": 2
+      },
+      {
+       "lesson": "processing-glass-plasticization",
+       "name": "水的塑化作用",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-freeze-drying-storage",
+       "name": "凍乾菌粉的儲藏",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "冷凍乾燥這一課是一條鏈：先凍結，冰晶的位置就是日後的孔道，未凍相濃縮成 Tg′ 的骨架；一次乾燥在低壓下讓冰昇華，要供熱，也要把蒸氣送到冷凝器凍成霜；產品溫度超過崩塌溫度就塌陷；二次乾燥隨水分減少、Tg 上升逐步升溫；最後把同一條鏈用在益生菌上。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-fdmap-map-all.svg",
+       "alt": "冷凍乾燥這一課的導覽圖。上排是流程：凍結（冰晶的位置就是日後的孔道）、一次乾燥（冰昇華，要供熱也要把蒸氣送到冷凝器）、二次乾燥（升溫脫附未凍結水）、乾品儲藏。中排是限制：未凍相濃縮成最大凍結濃縮相，Tg′ 與崩塌溫度決定一次乾燥時產品溫度的上限，水分決定二次乾燥與儲藏的 Tg。下排是應用：益生菌的冷凍乾燥。第 1 節講凍結與一次乾燥，第 2 節講崩塌與二次乾燥，第 3 節講益生菌；延伸小節第 4 節凍結濃縮、第 5 節玻璃轉移、第 6 節水的塑化。",
+       "width": 660,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "凍結：冰晶＝孔道，未凍相成骨架",
+        "body": "冰析出時溶質被排到冰晶之間，濃到 Tg′ 成為玻璃骨架。慢凍或退火冰晶大、孔粗，一次乾燥快；快凍孔細，蒸氣難出去。",
+        "sections": [
+         1,
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-pores.svg",
+            "alt": "凍結決定孔道：左邊快凍，冰晶多而小，冰昇華後留下細孔，蒸氣路徑窄、一次乾燥慢；右邊慢凍，冰晶少而大，留下粗孔，昇華與復水都快。米色是未凍相成為的固體骨架，藍色六角形是冰晶的位置。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "冰晶大，孔道粗。"
+         }
+        ]
+       },
+       {
+        "label": "一次乾燥：供熱、移汽、冷凝器",
+        "body": "冰面蒸氣壓要高於乾燥室分壓才會昇華：−25 °C 冰面 63 Pa、乾燥室 15 Pa、−50 °C 冷凝器 3.9 Pa。昇華仍需供熱，蒸氣凍成霜，真空泵只抽空氣。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-ladder.svg",
+            "alt": "水蒸氣由蒸氣壓高處流向低處：−25 °C 冰面 63 Pa，乾燥室 15 Pa，−50 °C 冷凝器上的霜 3.9 Pa；兩段壓差 48 Pa 與 11 Pa 推著蒸氣由產品流向冷凝器，在那裡凝華成霜。",
+            "width": 460,
+            "height": 190
+           }
+          ],
+          "caption": "蒸氣由高壓流向低壓。"
+         }
+        ]
+       },
+       {
+        "label": "崩塌：產品溫度超過 Tc",
+        "body": "Tc 比 Tg′ 高 1–3 °C；超過就黏性流動、孔道閉合。原因是熱進太多、蒸氣出不去或配方 Tg′ 低；對策是看產品溫度、加大分子、退火。",
+        "sections": [
+         2,
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-visc.svg",
+            "alt": "示意：無定形骨架的黏度（對數）隨溫度變化。低於 Tg′ 是玻璃態，幾乎不流動；溫度超過 Tg′ 後黏度急降，降到骨架撐不住自身重量的黏度時就是崩塌溫度 Tc，約比 Tg′ 高 1–3 °C。",
+            "width": 460,
+            "height": 280
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "二次乾燥：水越少，Tg 越高",
+        "body": "冰昇華完後升溫脫附未凍結水，乾到 2–5%。水是塑化劑，產品溫度要一路低於當時的 Tg；乾品吸濕也會在儲藏中崩塌。",
+        "sections": [
+         2,
+         6
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-tg.svg",
+            "alt": "二次乾燥示意：Tg 隨含水量下降而上升（水是塑化劑）；橫軸由左（濕）往右（乾），也就是時間的方向；產品溫度由冰昇華完的起點一階一階往上升，始終留在 Tg 曲線下方，最後乾到 2–5% 水分。若在含水量還高時就升溫，產品溫度越過 Tg，就會崩塌。",
+            "width": 460,
+            "height": 290
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "益生菌：同一條鏈用在活菌",
+        "body": "凍結使細胞脫水或胞內結冰，乾燥使膜轉成膠相；海藻糖、蔗糖、脫脂乳以水取代與玻璃化保護。9 個月蔗糖配方少 3 log，含酪蛋白者只少 0.38 log。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-membrane.svg",
+            "alt": "細胞膜的磷脂頭基：左邊含水時頭基之間有水，膜是流動的液晶相；中間乾燥後水被拿走，頭基靠緊，膜變成硬的膠相，復水時再相變而暫時滲漏；右邊加糖時，糖的羥基佔住原本水的位置與頭基形成氫鍵，頭基不靠緊，復水時不經相變。",
+            "width": 460,
+            "height": 250
+           },
+           {
+            "img": "data/sugar-diagrams/b50-fdmap-tour-temps.svg",
+            "alt": "三種做法的溫度：冷凍乾燥先凍到 −40 °C 以下，乾燥時產品溫度由崩塌溫度以下升到室溫；噴霧乾燥的熱風入口 150–200 °C，粒子本身約 40–70 °C；凍乾沒有高溫，所以對熱敏感的益生菌存活較高。",
+            "width": 460,
+            "height": 200
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-thermal",
+     "title": "加熱殺菌：殺菌強度、熱穿透與罐頭製程",
+     "principle": "殺菌強度由最耐熱的目標決定（D、z、F，pH 4.6 與 12D），熱要以冷點的溫度歷程計算；同樣殺菌效果下溫度越高、時間越短，品質保留越多。殺菁、UHT 與罐頭製程都是這條原則的應用。",
+     "stops": [
+      {
+       "lesson": "proc-equivalent-time",
+       "name": "D、z、F 值",
+       "after": null,
+       "foundation": true,
+       "link": "起點：食品微生物「控制微生物」課的結論：定溫下菌數按一級反應下降，低酸罐頭以肉毒桿菌孢子減 12 個 log 為底線；這一節把它寫成 D、z、F 的算法。"
+      },
+      {
+       "lesson": "proc-temperature-history",
+       "name": "熱穿透與冷點",
+       "after": "proc-equivalent-time",
+       "link": "上一節的 F 值要用食品的溫度算；這一節說明熱怎麼傳進罐內、哪裡最慢（冷點），以及如何用冷點溫度算 F₀。"
+      },
+      {
+       "lesson": "proc-thermal-process-comparison",
+       "name": "巴氏殺菌與商業滅菌",
+       "after": "proc-temperature-history",
+       "link": "前兩節教了殺菌強度與冷點；這一節依目標菌（pH 4.6 分界）選溫度與時間，比較巴氏殺菌與商業滅菌，並用 z 值說明高溫短時保留營養。"
+      },
+      {
+       "lesson": "proc-blanching-endpoint-dz",
+       "name": "殺菁",
+       "after": "proc-thermal-process-comparison",
+       "link": "上一節以最耐熱的目標決定殺菌強度；這一節把目標換成酵素，以最耐熱的過氧化酶為指標，用 D、z 訂殺菁終點。"
+      },
+      {
+       "lesson": "proc-direct-indirect-heating",
+       "name": "間接與直接加熱、UHT",
+       "after": "proc-blanching-endpoint-dz",
+       "foundation": true,
+       "link": "第 3 節說溫度越高、時間越短越保留品質；這一節說明流動的液體怎麼在數秒內加熱與冷卻：熱交換器或蒸汽直接加熱，以及 UHT。"
+      },
+      {
+       "lesson": "proc-canning-headspace",
+       "name": "罐頭製程",
+       "after": "proc-direct-indirect-heating",
+       "link": "上一節是先殺菌再無菌充填；這一節是另一條路：先裝罐密封、再連容器殺菌，包括酸化、脫氣、二重捲封、殺菌與冷卻。"
+      },
+      {
+       "lesson": "proc-canned-food-defects",
+       "name": "罐頭的缺陷",
+       "after": "proc-canning-headspace",
+       "foundation": true,
+       "link": "上一節的每一步出錯都會留下缺陷；這一節由膨罐、平酸與保溫試驗分辨原因，並說明蟹肉罐頭的黑變、青變與褐變。"
+      }
+     ],
+     "overview": "proc-thermal-overview",
+     "extras": [
+      {
+       "lesson": "processing-temperature",
+       "name": "Arrhenius 與活化能",
+       "follows": 1
+      },
+      {
+       "lesson": "proc-thermal-validation",
+       "name": "熱處理確效",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-sensible-latent",
+       "name": "顯熱與潛熱",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-thermal-size",
+       "name": "大小與升降溫速度",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-heat-transfer",
+       "name": "穩態平板導熱",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-thermal-quality",
+       "name": "微生物與品質的 z 值",
+       "follows": 3
+      },
+      {
+       "lesson": "proc-blanching-evidence",
+       "name": "殺菁的目的與證據",
+       "follows": 4
+      },
+      {
+       "lesson": "proc-heat-penetration-profile",
+       "name": "熱穿透歷程",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-heat-penetration-scale",
+       "name": "熱穿透的尺度",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-heat-penetration-effects",
+       "name": "中心與表面的 F 值",
+       "follows": 2
+      }
+     ]
+    },
+    {
+     "id": "proc-process-choice",
+     "title": "非熱殺菌與無菌加工：高壓、照射、冷電漿與無菌包裝",
+     "principle": "不升溫的殺菌改用壓力、射線、電場、光或活性物種打細胞，品質保留，但多半殺不死孢子、穿透各有限度，產品要冷藏或酸性；要常溫保存又保住品質，就把產品與包材分開殺菌、在無菌區會合。選製程依序看目標、形態、品質與法規。",
+     "stops": [
+      {
+       "lesson": "proc-nonthermal-methods",
+       "name": "高壓處理",
+       "after": null,
+       "foundation": true,
+       "link": "起點：「加熱殺菌」課第 3 節的結論：高溫短時已把品質損失壓到最小，維生素與香氣仍會損失。這一課改用不升溫的方法殺菌，先講穿透整包的高壓：壓力怎樣殺細胞、為什麼孢子不死、草莓為什麼被壓壞。"
+      },
+      {
+       "lesson": "proc-food-irradiation",
+       "name": "游離輻射照射",
+       "after": "proc-nonthermal-methods",
+       "foundation": true,
+       "link": "上一節的壓力穿透整包、不打斷共價鍵；這一節的射線也穿透整包，卻直接打斷 DNA，劑量可由抑制發芽一路調到滅菌，代價是自由基也打食品成分，所以臺灣只准表列品目。"
+      },
+      {
+       "lesson": "proc-plasma-pef-light",
+       "name": "冷電漿、脈衝電場、紫外光與臭氧",
+       "after": "proc-food-irradiation",
+       "foundation": true,
+       "link": "前兩節的壓力與射線都穿透整包；這一節的方法穿透淺：冷電漿、紫外光與脈衝光只殺表面，脈衝電場只處理液體；臭氧與超音波各用一句帶過。"
+      },
+      {
+       "lesson": "proc-aseptic-chain",
+       "name": "無菌加工與包裝",
+       "after": "proc-plasma-pef-light",
+       "foundation": true,
+       "link": "前三節的方法多只殺營養細胞，產品要冷藏；要常溫保存又保住品質，另一條路是無菌加工：產品連續加熱數秒、包材另外滅菌，在無菌區會合後密封。"
+      },
+      {
+       "lesson": "proc-process-tradeoffs",
+       "name": "三種非熱方法的比較與製程選擇",
+       "after": "proc-aseptic-chain",
+       "foundation": true,
+       "link": "前三節各講一種方法；這一節依 109 學年第 1 題把冷電漿、高壓、照射的原理、優點、缺點並排，再依目標、形態與流通替產品選製程。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-homogenizer",
+       "name": "均質機",
+       "follows": 4
+      },
+      {
+       "lesson": "proc-residence-time-evidence",
+       "name": "保持管與停留時間",
+       "follows": 4
+      }
+     ],
+     "tour": {
+      "lead": "這一課是一條鏈：加熱殺菌保不住所有品質，於是改用不升溫的方法。先看穿透整包的高壓與照射，再看只到表面或只處理液體的電漿、光、臭氧與電場；它們多半殺不死孢子，常溫保存另走無菌加工；最後依目標與產品形態選製程。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-nmap-map-all.svg",
+       "alt": "非熱殺菌與無菌加工課的導覽：不升溫一列是第 1 節高壓處理、第 2 節游離輻射照射、第 3 節冷電漿、脈衝電場、紫外光與臭氧；無菌加工一列是第 4 節無菌加工與包裝，以及延伸的第 6 節均質機、第 7 節保持管與停留時間；最後一列是第 5 節製程選擇。",
+       "width": 660,
+       "height": 162
+      },
+      "steps": [
+       {
+        "label": "穿透整包：高壓與照射",
+        "body": "高壓 400–600 MPa 均勻傳到各處，推動體積變小的變化，殺營養細胞而不斷共價鍵；照射使 DNA 斷裂、幾乎不升溫，劑量由抑制發芽調到滅菌，臺灣限表列品目並要標章。",
+        "sections": [
+         1,
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-iso.svg",
+            "alt": "等壓原理：高壓槽內的水把壓力同時、均勻地傳到大小不同的包裝的每一處，沒有冷點；加熱則要等熱由外傳到中心的冷點。",
+            "width": 460,
+            "height": 250
+           },
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-dose.svg",
+            "alt": "照射劑量的三級：低於 1 kGy 抑制發芽、殺蟲、延緩後熟；1–10 kGy 減少腐敗菌與病原菌；10 kGy 以上殺菌到滅菌，放射線滅菌用 25–45 kGy。",
+            "width": 460,
+            "height": 156
+           }
+          ],
+          "caption": "壓力瞬間傳遍整包；照射劑量依目的分三級。"
+         }
+        ]
+       },
+       {
+        "label": "只到表面或液體",
+        "body": "冷電漿的活性物種、紫外光與脈衝光、臭氧都走不遠，只殺表面；脈衝電場使細胞膜電穿孔，只處理可泵送的液體。它們都殺不死孢子。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-depth.svg",
+            "alt": "各方法能到達的深度：高壓與 γ 射線遍及整個包裝；脈衝電場要靠液體導通，只處理可泵送的液體；冷電漿、紫外光、脈衝光與臭氧只作用在表面。",
+            "width": 460,
+            "height": 250
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "常溫保存：無菌加工",
+        "body": "產品在熱交換器連續加熱數秒，保持管以最快的流體設計；包材以過氧化氫滅菌，兩者在正壓的無菌區會合密封。紙盒以鋁箔擋氧與光。乳在殺菌線上還要均質。",
+        "sections": [
+         4,
+         6,
+         7
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-asep.svg",
+            "alt": "無菌加工：產品在熱交換器內連續殺菌、冷卻，容器另外滅菌，兩者在無菌區會合，充填後密封。",
+            "width": 378,
+            "height": 170
+           },
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-carton.svg",
+            "alt": "無菌紙盒的六層，由外而內：PE 防外部水氣；紙板占約 70–75%，給強度與印刷面；PE 黏合紙板與鋁箔；鋁箔約 5%，阻隔氧與光；黏合層 PE；內層 PE 接觸果汁並熱封。",
+            "width": 460,
+            "height": 270
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "比較與選製程",
+        "body": "冷電漿、高壓、照射的優缺點都由殺菌因子與穿透深度推出。選製程先問要殺什麼，再問形態與流通：要殺孢子就得加熱；非熱方法用在冷藏或酸性產品，以冷藏、低 pH 補足。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-nmap-tour-choice.svg",
+            "alt": "四個產品的選擇：柳橙汁是酸性液體，用高壓或脈衝電場再冷藏；帶殼生蠔用高壓，兼脫殼；乾燥香辛料粉用照射；常溫低酸玉米濃湯要殺肉毒桿菌孢子，只能加熱。",
+            "width": 460,
+            "height": 190
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-concentration",
+     "title": "蒸發濃縮：真空蒸發、傳熱、多效蒸發與濃縮方法的比較",
+     "principle": "濃縮是把水拿走。蒸發靠降壓讓水在低溫沸騰，但每 kg 水仍要供潛熱；能蒸多快由 q＝U·A·ΔT 決定，沸點上升、邊界薄膜與積垢會拖慢它；多效與蒸氣再壓縮讓同一份熱重複使用；最後依黏度、香氣與濃度選蒸發器，並和冷凍濃縮、逆滲透比較。",
+     "stops": [
+      {
+       "lesson": "proc-vacuum-evaporation",
+       "name": "真空蒸發與閃蒸",
+       "after": null,
+       "foundation": true,
+       "link": "起點：液體的飽和蒸氣壓等於外壓時沸騰；這一節由此說明減壓蒸發為什麼能低溫濃縮、為什麼仍要供潛熱，以及液體進入低壓時的閃蒸。"
+      },
+      {
+       "lesson": "proc-evaporator-heat-transfer",
+       "name": "單效蒸發的衡算與傳熱",
+       "after": "proc-vacuum-evaporation",
+       "foundation": true,
+       "link": "上一節說汽化的潛熱一點也不能省；這一節用質量與能量衡算算出要多少蒸汽，再由 q＝U·A·ΔT 看溫差、邊界薄膜與積垢怎樣限制蒸發速率。"
+      },
+      {
+       "lesson": "proc-multiple-effects",
+       "name": "多效蒸發與蒸氣再壓縮",
+       "after": "proc-vacuum-evaporation",
+       "link": "上一節的單效每 kg 蒸汽蒸不到 1 kg 水，蒸出的蒸氣帶著潛熱被冷凝掉；這一節把它拿去加熱壓力更低的下一效，再比較進料方式與蒸氣再壓縮。"
+      },
+      {
+       "lesson": "proc-concentration-methods",
+       "name": "蒸發器型式與三種濃縮法",
+       "after": "proc-multiple-effects",
+       "foundation": true,
+       "link": "前三節講熱怎麼供、怎麼省；這一節回到食品：依黏度與怕不怕熱選蒸發器，說明香氣回收與濃度上限，再和冷凍濃縮、逆滲透比較。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-concentration-balance",
+       "name": "濃縮的物料衡算",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-evaporation-balance",
+       "name": "雙效蒸發的質能衡算",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "蒸發濃縮這一課是一條鏈：先用降壓讓水在低溫沸騰，但每 kg 水的潛熱一點也省不了；能蒸多快由 q＝U·A·ΔT 決定；再讓同一份潛熱在多效或再壓縮中重複使用；最後回到食品，依黏度與香氣選蒸發器，並和冷凍濃縮、逆滲透比較。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-evmap-map-all.svg",
+       "alt": "蒸發濃縮課的導覽：原理一列是第 1 節降壓降沸點與閃蒸；單效一列是第 2 節質能衡算與 q＝U·A·ΔT；省蒸汽一列是第 3 節多效、進料方式與蒸氣再壓縮；選擇一列是第 4 節蒸發器型式、品質與三種濃縮方法的比較。",
+       "width": 660,
+       "height": 210
+      },
+      "steps": [
+       {
+        "label": "降壓降沸點，潛熱照付",
+        "body": "沸騰是蒸氣壓等於外壓：12.35 kPa 時水 50 °C 就沸騰，熱敏成分少受傷。但每 kg 水仍要約 2300–2400 kJ 潛熱。液體一進入低壓，顯熱瞬間變成潛熱而閃蒸，用於冷卻、脫氣與膨發。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-evmap-tour-vp.svg",
+            "alt": "水的飽和蒸氣壓隨溫度上升的曲線（蒸汽表）：外壓 101.3 kPa 時沸點 100 °C；把外壓降到 12.35 kPa，水在 50 °C 的蒸氣壓就等於外壓，沸點降到 50 °C；198.5 kPa 的加熱蒸汽凝結溫度是 120 °C。",
+            "width": 460,
+            "height": 290
+           }
+          ],
+          "caption": "壓力越低，沸點越低。"
+         }
+        ]
+       },
+       {
+        "label": "單效：衡算與 q＝U·A·ΔT",
+        "body": "固形物守恆算出要蒸多少水，能量衡算算出要多少蒸汽：單效 1 kg 蒸汽蒸不到 1 kg 水。蒸多快看 U、A、ΔT；沸點上升與液柱吃掉溫差，邊界薄膜與積垢使 U 變小。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-evmap-tour-area.svg",
+            "alt": "傳熱速率與加熱面積：蒸汽每秒放出 q＝0.645×2162.5＝1395 kW；溫差 ΔT＝134−62.2＝71.8 °C；U＝943 W/(m²·°C)，所需加熱面積 A＝1395000÷(943×71.8)＝20.6 m²。蒸發能力由 U、A、ΔT 三者決定。",
+            "width": 424,
+            "height": 232
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "多效與再壓縮：同一份熱用很多次",
+        "body": "前一效的蒸氣加熱壓力更低的下一效，經濟性約等於效數；代價是面積。正向饋料不需泵、受熱輕，反向饋料讓最濃的液體在高溫下傳熱好。TVR、MVR 把蒸氣升溫送回再用。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-evmap-tour-ladder.svg",
+            "alt": "多效蒸發的溫度階梯：198.5 kPa 的加熱蒸汽 120 °C 加熱第一效，液體 95 °C 沸騰；第一效的蒸氣加熱第二效，第二效抽真空，液體 70 °C 沸騰；最後的蒸氣進冷凝器。每一段都要有溫差，熱才傳得過去。",
+            "width": 352,
+            "height": 186
+           },
+           {
+            "img": "data/sugar-diagrams/b50-evmap-tour-econ.svg",
+            "alt": "蒸汽經濟性隨效數增加：單效例 0.85、雙效例 1.51（同一進料與終濃度）；果汁廠的七效蒸發器每 kg 蒸汽約蒸 6 kg 水。經濟性接近效數但略低。",
+            "width": 460,
+            "height": 200
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "回到食品：型式、香氣與三種濃縮法",
+        "body": "低到中等黏度、怕熱用降膜，黏稠用強制循環或刮板；香氣回收再加回。蒸發濃度最高、成本最低；冷凍濃縮香氣最好但最貴；逆滲透省能，作預濃縮。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-evmap-tour-limit.svg",
+            "alt": "三種方法以柳橙汁可達的最高濃度：蒸發 65–66 °Brix；冷凍濃縮越濃越黏、凝固點越低，約 40 °Brix；單道逆滲透只作預濃縮（約 2–4 倍），以緊膜加鬆膜兩道膜的高濃度逆滲透約到 40 °Brix，此時滲透壓已超過 100 bar。",
+            "width": 460,
+            "height": 200
+           }
+          ],
+          "caption": "可達濃度：蒸發最高。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-membrane",
+     "title": "分離：膜過濾、逆滲透、離心與製糖",
+     "principle": "分離依成分的差異下手：膜依大小，逆滲透先要克服滲透壓；離心依密度；結晶依溶解度，把溶質變成固體再分出。把這些單元依序接起來，就能把牛乳分成各種產品，或由甘蔗製出砂糖。",
+     "stops": [
+      {
+       "lesson": "proc-membrane-driving",
+       "name": "膜過濾的四個等級",
+       "after": null,
+       "foundation": true,
+       "link": "起點：膜把進料分成透過液與保留液；多孔膜依孔徑篩分，緻密膜只讓水溶入擴散。這一節依孔徑排出微過濾、超過濾、奈米過濾、逆滲透，比較透過性（截留率）、壓力與食品用途。"
+      },
+      {
+       "lesson": "proc-osmotic-driving",
+       "name": "滲透壓與逆滲透",
+       "after": "proc-membrane-driving",
+       "link": "上一節的逆滲透壓力最高，因為它要對抗滲透壓。這一節定義滲透壓、用 van 't Hoff 式算果汁與乳清的 π，說明 ΔP 要超過 Δπ 才壓得出水，以及越濃越推不動的濃縮上限與正滲透。"
+      },
+      {
+       "lesson": "proc-whey-ro-fo-fouling",
+       "name": "通量下降、清洗與膜模組",
+       "after": "proc-membrane-driving",
+       "link": "上一節的通量式假設膜面與主體一樣濃；實際上溶質堆在膜面，還會沉積。這一節先承接滲透壓的結論，再以乳清濃縮說明濃差極化、凝膠層與污堵，錯流與清洗的對策，膜材與模組，以及整套元件；114-2 的完整答案在這一節。"
+      },
+      {
+       "lesson": "proc-disc-centrifuge",
+       "name": "離心分離與盤式離心機",
+       "after": "proc-whey-ro-fo-fouling",
+       "foundation": true,
+       "link": "膜依大小分；兩種不互溶的液體大小相近、密度不同，改用離心。這一節由 Stokes 定律說明離心力怎樣加快分離、盤片為什麼縮短沉降距離，再看盤式離心機的組件與牛乳的分離、標準化。"
+      },
+      {
+       "lesson": "proc-cane-sugar-separation",
+       "name": "甘蔗製砂糖的分離",
+       "after": "proc-disc-centrifuge",
+       "foundation": true,
+       "link": "第 4 節的盤式離心機依密度把兩種液體分開；蔗糖卻溶在汁裡，要先以澄清除去雜質、依溶解度結晶成固體，再用籃式（過濾式）離心機把晶體和母液分開。"
+      },
+      {
+       "lesson": "proc-milk-membrane-fractionation",
+       "name": "牛乳成分分流與胜肽",
+       "after": "proc-cane-sugar-separation",
+       "foundation": true,
+       "link": "第 1–5 節各分一種差異；把離心（第 4 節）和四級膜（第 1–3 節）依成分大小串起來，就能把牛乳整杯分完。"
+      }
+     ],
+     "overview": "proc-separation-overview",
+     "extras": []
+    },
+    {
+     "id": "proc-supercritical",
+     "title": "超臨界 CO₂ 萃取：溶劑萃取、超臨界態、操作參數與優勢",
+     "principle": "萃取靠溶質在溶劑中的溶解度。溫度與壓力都高於臨界點（CO₂ 31.1 °C、7.38 MPa）時，CO₂ 密度接近液體而能溶解、黏度與擴散接近氣體而易滲入；溶解力隨密度，可用壓力與溫度調整，減壓就析出萃出物、CO₂ 回收。比起己烷，它無殘留、低溫無氧、不燃，代價是高壓設備，對極性成分要加乙醇。",
+     "stops": [
+      {
+       "lesson": "proc-supercritical-co2",
+       "name": "超臨界 CO₂ 萃取",
+       "after": null,
+       "link": "起點：「分離」課依大小、密度與溶解度把成分分開；萃取改用溶劑，依溶質在溶劑中的溶解度把它從原料帶出。這一節由溶劑萃取講到超臨界 CO₂ 的性質、操作參數、製程，以及和己烷的比較。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-extraction",
+       "name": "萃取的回收率與兩相收支",
+       "follows": 1
+      },
+      {
+       "lesson": "proc-ethanol-partition",
+       "name": "乙醇的分配",
+       "follows": 1
+      }
+     ],
+     "tour": {
+      "lead": "萃取靠溶質在溶劑中的溶解度；超臨界 CO₂ 是一種溶解力可用壓力與溫度調整、減壓就自行離開的溶劑。這一課一節講完：從溶劑萃取出發，到超臨界態、密度調控、製程，最後和己烷比較。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-scmap-map-all.svg",
+       "alt": "超臨界 CO₂ 萃取課的導覽：一條鏈依序是溶劑萃取靠溶解度、超臨界態（31.1 °C、7.38 MPa）、密度可由壓力與溫度調整、萃取槽到減壓分離槽與 CO₂ 循環、和己烷比的優勢與食品用途；整條鏈都在第 1 節。",
+       "width": 660,
+       "height": 150
+      },
+      "steps": [
+       {
+        "label": "萃取靠溶解度",
+        "body": "溶劑滲入原料、溶解溶質、擴散出來；粒徑、攪拌、溫度與溶劑量各改速率式的一項。傳統用己烷，萃完要加熱蒸除。",
+        "sections": [
+         1,
+         2,
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-scmap-tour-leach.svg",
+            "alt": "固液萃取的三段質傳示意：左邊是一顆原料顆粒，溶劑先滲入顆粒溶解溶質（第 1 段），溶液在顆粒內擴散到表面（第 2 段），再穿過表面的液膜散入主體溶劑（第 3 段）。下方寫出速率式 N＝kL·a·(c*−c)：粒徑小使比表面積 a 大，攪拌與流速使 kL 大，溶劑多使主體濃度 c 低，在液體溶劑中溫度高使溶解度 c* 與擴散都增加（超臨界 CO₂ 的溫度效應另見第 4 步）。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "固液萃取的三段質傳。"
+         }
+        ]
+       },
+       {
+        "label": "超臨界：密度像液體、流動像氣體",
+        "body": "溫度高於 31.1 °C、壓力高於 7.38 MPa，CO₂ 氣液不分；密度 0.2–0.9 g/cm³ 可調，黏度低、擴散快。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-scmap-tour-pt.svg",
+            "alt": "CO₂ 的壓力–溫度相圖（示意）：橫軸溫度、縱軸壓力。昇華線、熔化線與汽化線交於三相點，汽化線向右上延伸，終止於臨界點 31.1 °C、7.38 MPa。溫度與壓力都高於臨界點的右上區域（虛線圍起、橘色）是超臨界流體；只加壓而溫度低於 31.1 °C 是液態 CO₂，只升溫而壓力低於 7.38 MPa 仍是氣體。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "溫度與壓力都高於臨界點才是超臨界。"
+         }
+        ]
+       },
+       {
+        "label": "壓力與溫度經由密度調溶解力",
+        "body": "加壓使溶解力升高；升溫在低壓區減產、高壓區增產，分界是交叉壓力。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-scmap-tour-cross.svg",
+            "alt": "萃取得率對壓力（示意）：兩條等溫線，低溫（如 40 °C）與高溫（如 60 °C）。壓力低時低溫線在上，升溫使 CO₂ 密度下降、溶解力降低而減產；壓力高時密度對溫度不敏感，升溫使溶質蒸氣壓上升而增產，高溫線在上。兩線交會處的壓力叫交叉壓力。",
+            "width": 460,
+            "height": 320
+           }
+          ],
+          "caption": "升溫在交叉壓力兩側方向相反。"
+         }
+        ]
+       },
+       {
+        "label": "高壓溶出、減壓析出",
+        "body": "萃取槽 10–35 MPa、35–60 °C；減壓到臨界壓力以下萃出物析出，CO₂ 冷凝循環；極性成分加乙醇共溶劑。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-scmap-tour-proc.svg",
+            "alt": "超臨界 CO₂ 萃取流程：液態 CO₂ 由儲槽經高壓泵加壓到約 10–35 MPa，再經加熱器升到 35–60 °C，成為超臨界流體，由下往上流過裝原料的萃取槽，把溶質溶出；需要時由另一台泵加入 1–10% 乙醇共溶劑。含溶質的流體經減壓閥降到臨界壓力以下，密度驟降，萃出物在分離槽析出，由底部取出；CO₂ 變成氣體，經冷凝器冷成液體回到儲槽循環使用。",
+            "width": 460,
+            "height": 360
+           }
+          ],
+          "caption": "萃取槽、減壓閥、分離槽與 CO₂ 循環。"
+         }
+        ]
+       },
+       {
+        "label": "和己烷比與食品用途",
+        "body": "無殘留、低溫無氧、不燃無毒；代價是高壓設備與對極性成分無力。用於脫咖啡因、啤酒花、香辛料油樹脂與精油。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-scmap-tour-vs.svg",
+            "alt": "溶劑怎麼離開產品：上排是己烷萃取，萃取後要把萃取液加熱蒸餾、汽提脫除己烷，成品仍要管控溶劑殘留，己烷易燃；下排是超臨界 CO₂，萃取後只要減壓，CO₂ 變成氣體自行離開萃出物，沒有溶劑殘留，CO₂ 冷凝後回收再用。",
+            "width": 460,
+            "height": 230
+           }
+          ],
+          "caption": "己烷要蒸除，CO₂ 減壓即離開。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-oil-refining",
+     "title": "食用油精製：取油、橄欖油等級與五步精製",
+     "principle": "油在細胞的油體裡：先壓片破細胞，含油高壓榨、含油低用己烷萃取，得到帶磷脂、游離脂肪酸、色素、蠟與異味物的毛油；橄欖油只用物理方法冷壓，依酸度分級。毛油再經五步，各依一種性質除去一類雜質：脫膠靠親水、脫酸靠酸鹼、脫色靠吸附、冬化靠熔點、脫臭靠揮發；脫臭越熱代價越大。",
+     "stops": [
+      {
+       "lesson": "proc-oil-extraction",
+       "name": "取油與橄欖油等級",
+       "after": null,
+       "foundation": true,
+       "link": "起點：「超臨界 CO₂ 萃取」課講過溶劑依溶解度把成分帶出；這一節用在油料上：壓榨或己烷萃取取得毛油，並以橄欖油說明冷壓、混揉溫度與等級為何決定價格。"
+      },
+      {
+       "lesson": "proc-oil-refining-route",
+       "name": "精製五步",
+       "after": "proc-oil-extraction",
+       "link": "上一節得到的毛油帶磷脂、游離脂肪酸、色素、蠟與異味物；這一節依序用脫膠、脫酸、脫色、冬化、脫臭各除一類，再看脫臭的代價與物理精製。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-oil-degumming",
+       "name": "脫膠",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-oil-neutralization",
+       "name": "脫酸",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-oil-bleaching",
+       "name": "脫色",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-oil-winterization",
+       "name": "冬化",
+       "follows": 2
+      },
+      {
+       "lesson": "proc-oil-deodorization",
+       "name": "脫臭",
+       "follows": 2
+      }
+     ],
+     "tour": {
+      "lead": "油料先取油：含油高壓榨、含油低用己烷萃取，橄欖油以冷壓混揉取得初榨油；毛油再經脫膠、脫酸、脫色、冬化、脫臭，各依一種性質除去一類雜質。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-olmap-map-all.svg",
+       "alt": "食用油精製課的導覽：一條鏈依序是破壞細胞、壓榨或溶劑萃取得到毛油（第 1 節，含橄欖油的冷壓與等級），再經脫膠、脫酸、脫色、冬化、脫臭成為精製油（第 2 節，含脫臭的代價與物理精製）。",
+       "width": 660,
+       "height": 150
+      },
+      "steps": [
+       {
+        "label": "破壞細胞、取出毛油",
+        "body": "壓片破細胞；含油高壓榨、含油低用己烷萃取、中間的預榨再萃取，所得毛油帶磷脂、游離脂肪酸、色素、蠟與異味物。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-olmap-tour-choose.svg",
+            "alt": "依原料含油量選取油方法：橫軸是含油量。低於約 30%（大豆、米糠、玉米胚）直接用己烷萃取，壓榨榨不乾淨；介於中間（花生、葵花子）先預榨取出大部分油，再用己烷萃取餅中殘油；高於約 50% 可直接壓榨；講究風味的橄欖油、芝麻油用壓榨或冷壓。",
+            "width": 460,
+            "height": 230
+           }
+          ],
+          "caption": "依含油量選壓榨或溶劑萃取。"
+         }
+        ]
+       },
+       {
+        "label": "橄欖油：冷壓與等級",
+        "body": "碎果後 27 °C 以下慢速混揉、離心；只用物理方法得初榨油，依酸度分級。升溫多出油、少多酚，價差由此而來。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-olmap-tour-grade.svg",
+            "alt": "橄欖油的等級與來源：鮮果經碎果、混揉、離心或壓榨，只用物理方法得到初榨橄欖油，依游離酸度與品評分級：特級初榨酸度 0.8% 以下、初榨 2.0% 以下，酸度更高的燈油級不能直接食用，要化學精製成精製橄欖油；精製橄欖油混入少量初榨油，以「橄欖油」出售。榨後的橄欖粕以己烷萃取殘油再精製，成為橄欖粕油。越往下，多酚、香氣越少，價格越低。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "橄欖油的等級與來源。"
+         }
+        ]
+       },
+       {
+        "label": "五步各除一類雜質",
+        "body": "脫膠靠親水、脫酸靠酸鹼、脫色靠吸附、冬化靠熔點、脫臭靠揮發；順序先除會干擾下一步的雜質。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-olmap-tour-flow.svg",
+            "alt": "食用油化學精製的流程：毛油含磷脂、游離脂肪酸、色素、蠟、異味物與金屬；依序脫膠（加 1–3% 水、60–80 °C，除磷脂）、脫酸（NaOH 中和成皂，除游離脂肪酸與棉籽酚）、脫色（活性白土、80–110 °C、真空，除色素）、冬化（慢冷到 5–10 °C，除蠟與硬脂）、脫臭（180–270 °C、2–6 mbar 通蒸汽，除異味），得到色淺、味淡、酸價低、冷藏不混濁的精製油。",
+            "width": 460,
+            "height": 408
+           }
+          ],
+          "caption": "精製五步與各自的條件。"
+         }
+        ]
+       },
+       {
+        "label": "高溫的代價與兩條路線",
+        "body": "脫臭越熱，反式脂肪酸、縮水甘油酯越多，生育醇損失越多；3-MCPD 酯靠除氯控制。物理精製在脫臭時蒸掉游離脂肪酸。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-olmap-tour-cost.svg",
+            "alt": "脫臭溫度的取捨（示意）：橫軸脫臭溫度，異味去除隨溫度上升；生育醇保留隨溫度下降；縮水甘油酯由二酸、單酸甘油酯生成，約 230 °C 以上陡增；3-MCPD 酯由油中氯與醯基甘油生成，一般脫臭溫度就有，隨溫度增加較緩，要靠毛油水洗除氯控制。所以溫度只取除得掉異味的最低值。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "脫臭溫度的取捨。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-packaging",
+     "title": "包裝：功能、阻隔原理與金屬罐、殺菌軟袋與氣調包裝",
+     "principle": "包裝要擋住讓食品劣變的外在因素：水氣、氧、光、微生物與外力。塑膠靠溶入與擴散讓氣體穿過，金屬與玻璃不透；沒有一種材料樣樣都擋，所以積層，殺菌軟袋就是 PET／鋁箔／CPP。氣調包裝再把擋氧改成調氣：肉品用 CO₂ 抑菌、O₂ 定肉色、N₂ 填充；蔬果則讓呼吸耗氧與膜透氧達到平衡。",
+     "stops": [
+      {
+       "lesson": "proc-package-functions-evidence",
+       "name": "包裝的四項功能",
+       "after": null,
+       "link": "起點：包裝從「這種食品會遇到什麼問題」出發；四項功能中，保護就是擋住水氣、氧、光、微生物與外力，只在包裝完整時成立。"
+      },
+      {
+       "lesson": "proc-package-barriers",
+       "name": "阻隔原理與金屬罐",
+       "after": "proc-package-functions-evidence",
+       "foundation": true,
+       "link": "上一節說保護要擋住水氣與氧；這一節先看氣體怎樣穿過塑膠、為什麼金屬與玻璃不透，再由鋼板的鍍層說明馬口鐵、無錫鋼皮與兩片罐。"
+      },
+      {
+       "lesson": "proc-retort-pouch",
+       "name": "殺菌軟袋",
+       "after": "proc-package-barriers",
+       "foundation": true,
+       "link": "上一節說塑膠會透、金屬不透；這一節比較各種塑膠擋什麼，再把它們與鋁箔積層成能耐 121 °C 殺菌的軟罐頭，說明每層的功能與優缺點。"
+      },
+      {
+       "lesson": "proc-meat-map-evidence",
+       "name": "肉品的氣調包裝",
+       "after": "proc-package-functions-evidence",
+       "link": "前兩節的阻隔材料把外界擋在外面；這一節把包內的空氣換成 CO₂、O₂、N₂ 混合氣，看三種氣體對肉的作用，以及包材怎樣把組成留住。"
+      },
+      {
+       "lesson": "proc-modified-atmosphere",
+       "name": "蔬果的平衡氣調包裝",
+       "after": "proc-meat-map-evidence",
+       "foundation": true,
+       "link": "肉不會呼吸，包材要盡量不透；蔬果還在呼吸，包材反而要透得剛好，讓耗氧與透氧平衡。這一節算出平衡組成，並說明適用與不適用的蔬果。"
+      }
+     ],
+     "extras": [],
+     "tour": {
+      "lead": "包裝這一課是一條鏈：先看包裝要解決的問題與要擋的劣變因素；再看塑膠為什麼會透、金屬為什麼不透與金屬罐怎麼做；塑膠各擋一種，就積層成殺菌軟袋；最後把擋氧改成調氣，肉品用三種氣體，蔬果讓呼吸與透膜平衡。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-pkmap-map-all.svg",
+       "alt": "包裝課的導覽：功能一列是第 1 節容裝、保護、便利、資訊傳遞；材料一列是第 2 節透過與阻隔、塑膠、金屬罐、玻璃與紙；積層一列是第 3 節殺菌軟袋；氣調一列是第 4 節肉品的三種氣體與包材，以及第 5 節蔬果的呼吸與平衡氣調。",
+       "width": 660,
+       "height": 210
+      },
+      "steps": [
+       {
+        "label": "四項功能，保護只在完整時成立",
+        "body": "容裝、保護、便利、資訊傳遞互相關聯。保護擋水氣、氧、光、微生物與外力；封口漏或有針孔，膜再好也沒用。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pkmap-tour-factors.svg",
+            "alt": "包裝要擋的五種外在因素與它們在食品裡引起的劣變：水氣使乾脆食品吸濕失脆、結塊；氧使油脂氧化、維生素 C 損失；光加速光氧化與褪色；微生物與蟲引起腐敗與污染；外力造成壓碎與破損。中間的直線代表包材與封口。",
+            "width": 460,
+            "height": 340
+           }
+          ],
+          "caption": "包裝要擋的五種外在因素與它們引起的劣變。"
+         }
+        ]
+       },
+       {
+        "label": "阻隔原理與金屬罐",
+        "body": "塑膠讓氣體溶入、擴散、脫出，J＝P·Δp÷L；金屬與玻璃不透。馬口鐵鍍錫；TFS 鍍鉻，塗料附著好、便宜，但不能錫焊，多做 DRD 兩片罐。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pkmap-tour-tfs.svg",
+            "alt": "無錫鋼皮的鉻層能做與不能做的事：金屬鉻防鏽、氧化鉻讓塗料附著極好、耐熱、便宜；但沒有錫，不能錫焊，熔接前要先磨掉鉻層，也沒有錫來潤滑拉薄罐壁，所以不做三片罐側縫與 D&I 罐，而做 DRD 兩片罐與罐蓋。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "無錫鋼皮的鉻層能做與不能做的事。"
+         }
+        ]
+       },
+       {
+        "label": "積層：殺菌軟袋",
+        "body": "極性的 EVOH、尼龍擋氧，非極性的 PE、PP 擋水，所以積層。殺菌軟袋外 PET、中鋁箔、內 CPP（熔點約 165 °C）；袋薄熱穿透快，但要反壓、充填慢。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pkmap-tour-layers.svg",
+            "alt": "典型三層殺菌軟袋的剖面，由外而內：PET 給強度與印刷面；鋁箔完全擋住氧、水氣與光；CPP 接觸食品並熱封。層與層之間用耐殺菌的接著劑貼合。最下面是袋內的食品。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "殺菌軟袋由外而內：PET、鋁箔、CPP。"
+         }
+        ]
+       },
+       {
+        "label": "肉品氣調：CO₂、O₂、N₂",
+        "body": "CO₂ 溶成碳酸抑制好氧菌；O₂ 讓肌紅蛋白鮮紅，約 1% 最易變褐；N₂ 填充。包材 OTR 低於 2 或 10 mL/(m²·日·atm)（23 °C、75% RH）。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pkmap-tour-mb.svg",
+            "alt": "肉色由肌紅蛋白的狀態決定：沒有氧時是紫紅的去氧肌紅蛋白；接觸足夠的氧，結合氧成鮮紅的氧合肌紅蛋白；氧很低（約 1%）時鐵被氧化成三價，變成褐色的高鐵肌紅蛋白，最難逆轉。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "肌紅蛋白的三種狀態決定肉色。"
+         }
+        ]
+       },
+       {
+        "label": "蔬果氣調：呼吸與透膜平衡",
+        "body": "耗氧等於透氧時包內組成穩定，目標約 1 至 5% O₂、3 至 10% CO₂；O₂ 不低於約 1%，CO₂ 不超過耐受度，並全程冷藏。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-pkmap-tour-calc.svg",
+            "alt": "算例（全部為設定值）：0.5 kg 蔬菜，O₂ 消耗 10 mL/(kg·h)，每日 120 mL；膜面積 0.1 m²；LDPE 25 μm 的透過量 O₂ 7140、CO₂ 38440 mL/(m²·日·atm)；RQ 取 1。包內平衡約 4.2% O₂、3.1% CO₂。",
+            "width": 361,
+            "height": 274
+           }
+          ],
+          "caption": "由耗氧與膜的透過量算出包內平衡組成。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-meat",
+     "title": "肉品加工：死後僵直、PSE 與 DFD、醃漬與重組肉的結著",
+     "principle": "肌肉變成肉，靠屠宰後的缺氧：肝醣變乳酸使 pH 由約 7.0 降到約 5.5，ATP 耗盡使肌凝蛋白鎖住肌動蛋白而僵直，之後肌肉自身的蛋白酶把骨架切斷而熟成。pH 降得太快或太少，就成了 PSE 或 DFD。加工從食鹽開始：鹽降低水活性並溶出肌凝蛋白，亞硝酸鹽放出 NO 發色、抑菌；溶出的肌凝蛋白再加上磷酸鹽，加熱成膠把碎肉黏成一塊，轉麩胺醯胺酶則以共價交聯在不加熱下黏合。",
+     "stops": [
+      {
+       "lesson": "proc-meat-rigor",
+       "name": "死後僵直、解僵與熟成",
+       "after": null,
+       "foundation": true,
+       "link": "起點：屠宰後肌肉不再得到氧；這一節由缺氧推出 pH 下降、ATP 耗盡與僵直，再看冷得太快或凍得太早的異常收縮，以及蛋白酶怎樣解僵、熟成。"
+      },
+      {
+       "lesson": "proc-meat-pse-dfd",
+       "name": "PSE 與 DFD 豬肉",
+       "after": "proc-meat-rigor",
+       "foundation": true,
+       "link": "上一節說 pH 由約 7.0 降到約 5.5；這一節看它降得太快（屠體還熱，成 PSE）或降得太少（肝醣不夠，成 DFD）時，肉色、保水與保存性怎樣改變，以及怎麼預防。"
+      },
+      {
+       "lesson": "proc-meat-curing",
+       "name": "鹽漬與醃漬",
+       "after": "proc-meat-pse-dfd",
+       "foundation": true,
+       "link": "前兩節得到 pH 約 5.5 的肉；這一節加工從食鹽開始：鹽降低水活性、溶出肌凝蛋白、也促進氧化；醃漬再加亞硝酸鹽，NO 發色、抑菌、抗氧化，最後比較醃漬劑進入肉裡的方法。"
+      },
+      {
+       "lesson": "proc-meat-phosphate",
+       "name": "重組肉的熱結著與磷酸鹽",
+       "after": "proc-meat-curing",
+       "foundation": true,
+       "link": "上一節的鹽溶出肌凝蛋白；這一節讓溶出的蛋白質加熱成膠，把碎肉黏成一塊，再看磷酸鹽怎樣提高 pH 與離子強度、解離肌動凝蛋白，以及它的健康疑慮與替代品。"
+      },
+      {
+       "lesson": "proc-meat-transglutaminase",
+       "name": "轉麩胺醯胺酶與冷結著",
+       "after": "proc-meat-phosphate",
+       "foundation": true,
+       "link": "上一節的結著要靠鹽溶與加熱；這一節改用酵素：轉麩胺醯胺酶在麩醯胺酸與離胺酸之間生成共價的異肽鍵，不加熱、少鹽就能把肉塊接起來，也加強香腸與魚漿的凝膠。"
+      }
+     ],
+     "extras": [],
+     "tour": {
+      "lead": "肉品加工這一課是一條鏈：先看肌肉怎麼變成肉——ATP 耗盡而僵直，蛋白酶切斷骨架而解僵；pH 降得太快或太少就成 PSE 與 DFD；再用食鹽與亞硝酸鹽保存並發色；最後把碎肉黏成一塊，加熱靠鹽與磷酸鹽溶出的肌凝蛋白，不加熱靠轉麩胺醯胺酶的共價交聯。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mtmap-map-all.svg",
+       "alt": "肉品加工課的導覽：肌肉變成肉一列是第 1 節死後僵直、解僵與熟成，第 2 節 PSE 與 DFD；保存與發色一列是第 3 節鹽漬與醃漬；結著一列是第 4 節熱結著與磷酸鹽、第 5 節轉麩胺醯胺酶與冷結著。",
+       "width": 660,
+       "height": 162
+      },
+      "steps": [
+       {
+        "label": "肌肉變成肉：僵直、解僵、熟成",
+        "body": "屠宰後缺氧，肝醣變乳酸，pH 由約 7.0 降到約 5.5；ATP 耗盡時肌凝蛋白頭部鎖在肌動蛋白上而僵直，肉硬、保水最低。之後鈣蛋白酶切斷 Z 線與骨架蛋白，肉變軟；控制溫度延長這段就是熟成。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mtmap-tour-rigor.svg",
+            "alt": "屠宰後的變化（示意，無刻度）：磷酸肌酸最先用光，ATP 隨後下降；ATP 開始下降時進入僵直，伸展性急降，ATP 耗盡時僵直完成；之後蛋白酶作用，進入解僵。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "ATP 耗盡時進入僵直。"
+         }
+        ]
+       },
+       {
+        "label": "pH 走偏：PSE 與 DFD",
+        "body": "屠體還熱時 pH 就降到 5.8 以下，肌凝蛋白變性，成淡、軟、滲水的 PSE；宰前肝醣耗盡，最終 pH 停在 6.0 以上，成深、硬、乾的 DFD。前者怕急性緊迫，後者怕長時間緊迫。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mtmap-tour-ph.svg",
+            "alt": "宰後 pH 的三條路徑（示意）：PSE 在宰後 15 分鐘就降到約 5.6，45 分鐘約 5.5，最終約 5.35；正常豬肉 45 分鐘仍約 6.5，24 小時降到約 5.5；DFD 降得很少，最終 pH 停在 6.0 以上。",
+            "width": 460,
+            "height": 300
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "鹽漬與醃漬：保存、保水、發色",
+        "body": "食鹽降低水活性、溶出肌凝蛋白，也促進氧化使肉灰褐。醃漬再加亞硝酸鹽：NO 接上肌紅蛋白的鐵而發色，並抑制肉毒桿菌、抗氧化；殘留亞硝酸可生成亞硝胺。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mtmap-tour-no.svg",
+            "alt": "醃漬發色的三個反應：亞硝酸根在弱酸中成亞硝酸；2 分子亞硝酸被 1 分子抗壞血酸還原成 2 分子 NO，抗壞血酸變成去氫抗壞血酸並生成 2 分子水；沒有還原劑時 3 分子亞硝酸歧化成硝酸、2 分子 NO 與水；NO 接上肌紅蛋白的 Fe²⁺ 成紅色亞硝基肌紅蛋白，加熱後成粉紅的亞硝基血色原。",
+            "width": 540,
+            "height": 212
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "把碎肉黏成一塊：熱結著與冷結著",
+        "body": "熱結著靠鹽與鹼性磷酸鹽溶出肌凝蛋白，加熱成膠；磷酸鹽提高 pH 與離子強度並解離肌動凝蛋白，但吸收率高、腎功能差者要限制。冷結著靠轉麩胺醯胺酶在麩醯胺酸與離胺酸之間生成共價異肽鍵。",
+        "sections": [
+         4,
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mtmap-tour-restr.svg",
+            "alt": "重組肉的熱結著流程：碎肉加約 2% 食鹽與 0.2–0.3% 磷酸鹽滾打，接著面溶出肌凝蛋白，壓模成型後加熱，蛋白質成膠把肉塊黏成一塊。",
+            "width": 408,
+            "height": 186
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mtmap-tour-rxn.svg",
+            "alt": "交聯反應：蛋白質 A 的麩醯胺酸 –CO–NH₂ 與蛋白質 B 的離胺酸 –NH₂ 反應，放出 NH₃，生成 ε-(γ-麩胺醯基)離胺酸異肽鍵 –CO–NH–。",
+            "width": 440,
+            "height": 174
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-grain",
+     "title": "穀物加工：碾米、製粉、麵糰、麵包與澱粉製品",
+     "principle": "穀物加工先把穀粒由外往內拆開（碾米、製粉），再把澱粉與蛋白質重組：麵筋以雙硫鍵連成網，保住 CO₂ 成麵包；糊化澱粉冷後老化，決定米飯與米製品的質地，改質可以延緩它；擠壓與膨發用熱、剪切與壓力驟降把澱粉與蛋白質重塑。",
+     "stops": [
+      {
+       "lesson": "proc-rice-milling-damage",
+       "name": "稻穀：碾米、磨粉與貯藏",
+       "after": null,
+       "link": "起點：食品化學「醣」課的結論：澱粉顆粒加水加熱才糊化，直鏈澱粉多的冷後老化快；這一節由稻穀的構造說起，碾米去殼去糠、磨粉時避免打裂澱粉顆粒，並用臭氧保護貯藏的穀物。"
+      },
+      {
+       "lesson": "proc-wheat-flour-milling",
+       "name": "小麥製粉與麵粉分級",
+       "after": "proc-rice-milling-damage",
+       "foundation": true,
+       "link": "上一節的米由外往內碾掉糠層；小麥有腹溝不能這樣碾，要先打開麥粒再把胚乳刮下、漸進磨細，麵粉再依灰分與蛋白質分級。"
+      },
+      {
+       "lesson": "proc-dough-gluten",
+       "name": "麵糰：麵筋與改良劑",
+       "after": "proc-wheat-flour-milling",
+       "foundation": true,
+       "link": "上一節依蛋白質把麵粉分級；這一節說明那些蛋白質（麵筋）加水揉捏後怎樣以雙硫鍵連成網、為什麼雙硫鍵貢獻最大、揉過頭為什麼變弱，以及氧化劑與還原劑怎樣調整它。"
+      },
+      {
+       "lesson": "proc-bread-baking",
+       "name": "麵包與無麩質麵包",
+       "after": "proc-dough-gluten",
+       "foundation": true,
+       "link": "上一節的麵筋網能保氣；這一節讓酵母產 CO₂ 撐開它、烤焙時固定成麵包，說明麵包為什麼老化，以及沒有麵筋時怎樣做無麩質麵包。"
+      },
+      {
+       "lesson": "proc-rice-products",
+       "name": "米飯與米粉絲的老化",
+       "after": "proc-bread-baking",
+       "foundation": true,
+       "link": "上一節的麵包放冷藏老化最快；同樣的老化決定米飯與米製品的質地：飯糰要避開它，米粉絲反而要靠它定形。"
+      },
+      {
+       "lesson": "proc-modified-starch-maleic",
+       "name": "改質澱粉",
+       "after": "proc-rice-products",
+       "foundation": true,
+       "link": "上一節靠選米、添加物與溫度對付老化；改質是直接改澱粉鏈：酯基撐開鏈（穩定化）、交聯綁住顆粒。這一節用順丁烯二酸酐化製澱粉事件說明它與法規。"
+      },
+      {
+       "lesson": "proc-extrusion-evidence",
+       "name": "擠壓機與組織化植物蛋白",
+       "after": "proc-modified-starch-maleic",
+       "link": "前面的米粉絲已用到擠壓成形；這一節拆開擠壓機的結構與原理，說明熱與剪切怎樣把大豆蛋白排成纖維，做成素漢堡。"
+      },
+      {
+       "lesson": "proc-puffing-popcorn",
+       "name": "膨發與爆米花",
+       "after": "proc-extrusion-evidence",
+       "foundation": true,
+       "link": "上一節說擠壓機出模時若高於 100 °C，水汽化而膨發；這一節把膨發獨立出來：爆米花、膨發機與擠壓膨發都靠壓力驟降時水瞬間汽化。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "carb-starch-pasting-evidence",
+       "name": "RVA 糊化黏度曲線",
+       "follows": 5
+      },
+      {
+       "lesson": "carb-starch-state-evidence",
+       "name": "DSC 熱轉變與回熱焓",
+       "follows": 5
+      }
+     ],
+     "tour": {
+      "lead": "穀物加工這一課是一條鏈：先由外往內把穀粒拆開，留下澱粉與蛋白質；再用水、熱、剪切與壓力把它們重組成麵包、米製品與擠壓食品。每一種產品的質地，都看麵筋網、澱粉的糊化與老化怎樣被控制。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-grmap-map-all.svg",
+       "alt": "穀物加工課的導覽：穀粒一列是第 1 節稻穀的碾米與磨粉、第 2 節小麥製粉；小麥一列是第 3 節麵糰與麵筋、第 4 節麵包；澱粉一列是第 5 節米飯與米粉絲的老化、第 6 節改質澱粉；擠壓一列是第 7 節擠壓機與素肉、第 8 節膨發與爆米花。",
+       "width": 660,
+       "height": 210
+      },
+      "steps": [
+       {
+        "label": "拆開穀粒",
+        "body": "稻米由外往內去殼、碾白，濕磨使破損澱粉最少，臭氧保護貯藏中的穀物。小麥有腹溝，要先打開麥粒、刮下胚乳再漸進磨細，麵粉依灰分與蛋白質分級。",
+        "sections": [
+         1,
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-kernel.svg",
+            "alt": "稻穀縱切示意：最外層是穀殼，約占稻穀 20%，由纖維素、木質素與二氧化矽組成；去殼後的糙米外層是糠層（果皮、種皮、糊粉層），約占糙米 7%；一端是胚，約 2–3%；其餘約 90% 是胚乳，主要是澱粉。",
+            "width": 460,
+            "height": 250
+           },
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-ash.svg",
+            "alt": "小麥粒各部位的灰分（乾基，約略）：麩皮（含糊粉層）約 5%，其中糊粉層最高；胚約 4–5%；胚乳約 0.4%。胚乳占麥粒約 84%，灰分最低；所以麵粉的灰分越高，表示混入越多麩皮與糊粉層。",
+            "width": 460,
+            "height": 200
+           }
+          ],
+          "caption": "糠層與麩皮灰分高、胚乳灰分低：碾米與製粉都在把它們分開。"
+         }
+        ]
+       },
+       {
+        "label": "麵筋網與麵包",
+        "body": "麵筋蛋白加水揉捏，以雙硫鍵連成網，雙硫鍵貢獻最大；揉過頭網會斷，氧化劑強化、還原劑軟化。酵母的 CO₂ 撐開網，烤焙時澱粉糊化、麵筋凝固而定形。沒有麵筋要用親水膠體補。",
+        "sections": [
+         3,
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-gluten.svg",
+            "alt": "兩種麵筋蛋白：麥穀蛋白是以鏈間雙硫鍵（橙色）頭尾相連的長鏈大聚合物，給彈性；醇溶蛋白是單條、只有鏈內雙硫鍵的小球，夾在長鏈之間，給黏性與延展性。",
+            "width": 460,
+            "height": 230
+           },
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-gf.svg",
+            "alt": "有麵筋時，麵筋網像薄膜包住每個氣泡，CO₂ 留在裡面，麵糰膨大；無麩質的米、玉米或馬鈴薯粉加水只成糊，氣泡浮起合併、從表面逸散，麵包長不大、內部塌陷或出現大洞。",
+            "width": 460,
+            "height": 240
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "label": "澱粉的老化與改質",
+        "body": "糊化的澱粉冷後老化，0–4 °C 左右最快：飯糰放 18 °C 避開它，米粉絲反而靠它定形。改質澱粉以穩定化（酯基撐開鏈）與交聯延緩老化、耐煮；順丁烯二酸酐化製澱粉因未核准而違法。",
+        "sections": [
+         5,
+         6,
+         9,
+         10
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-retro.svg",
+            "alt": "老化速度與溫度（示意）：60 °C 以上鏈段動得太快不易排列；溫度降低時越容易聚集成結晶核，在 0–4 °C 左右最快；冷凍到 −18 °C 以下鏈段幾乎不動，老化近乎停止。",
+            "width": 460,
+            "height": 290
+           }
+          ],
+          "caption": "老化在冷藏溫度最快，冷凍幾乎停止。"
+         }
+        ]
+       },
+       {
+        "label": "擠壓與膨發",
+        "body": "擠壓機的螺桿把原料推過越來越淺的流道，混合、熟化、成形；蛋白質沿流向排成纖維，做組織化蛋白與素漢堡。壓力驟降時水瞬間汽化，爆米花、爆米香與擠壓點心因此膨發。",
+        "sections": [
+         7,
+         8
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-extruder.svg",
+            "alt": "擠壓機剖面：進料斗把粉料加進套筒；螺桿在套筒內轉動，分進料段、壓縮段、計量段，流道越往前越淺；套筒外有加熱或冷卻夾套；末端是模頭與切刀。壓力在螺桿末端最高，通過模頭後降到大氣壓。",
+            "width": 560,
+            "height": 270
+           },
+           {
+            "img": "data/sugar-diagrams/b50-grmap-tour-puff.svg",
+            "alt": "膨發的共同原理：糊化的澱粉把高於 100 °C、受壓的水封在裡面；壓力突然下降，水瞬間汽化（閃蒸），氣泡長大把澱粉撐開；澱粉失水降溫成玻璃態，變得酥脆。",
+            "width": 411,
+            "height": 186
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "proc-fermentation-state",
+     "title": "發酵製程：發酵槽、發芽、水果酒與乳製品",
+     "principle": "菌與代謝在食品微生物已學過；加工端的問題是怎麼給菌它要的條件，又擋住不要的菌：固態或液態、通氣與攪拌、溫度、殺菌與酸鹼。每一種產品的製程，都是先準備好基質（發芽、破碎、熱處理），再控制發酵條件，最後用冷卻、殺菌、乾燥或熟成把結果固定下來。",
+     "stops": [
+      {
+       "lesson": "proc-fermentation-physical-state",
+       "name": "固態與液態發酵",
+       "after": null,
+       "link": "起點：食品微生物「發酵」課的結論：菌把糖轉成酸、醇與香氣。這一節問製程怎麼給菌水、氧與溫度，並分出固態與液態兩種做法。"
+      },
+      {
+       "lesson": "proc-fermenter-operation",
+       "name": "液態發酵槽",
+       "after": "proc-fermentation-physical-state",
+       "foundation": true,
+       "link": "上一節說液態發酵靠槽來送氧、散熱；這一節看槽的構造、批次與連續操作，以及通氣攪拌怎麼決定供氧量。"
+      },
+      {
+       "lesson": "proc-malting-beer",
+       "name": "製麥",
+       "after": "proc-fermenter-operation",
+       "foundation": true,
+       "link": "釀啤酒要先有糖；大麥的澱粉要靠酵素切開。這一節看穀粒怎麼經浸漬、發芽自己生出酵素，再焙乾保存，以及每一步怎麼影響啤酒品質。"
+      },
+      {
+       "lesson": "proc-germinated-rice",
+       "name": "發芽米",
+       "after": "proc-malting-beer",
+       "foundation": true,
+       "link": "上一節的發芽是為了酵素；糙米走同一條路，但要留下的是 GABA 與較軟的口感，所以在芽很短時就加熱乾燥。"
+      },
+      {
+       "lesson": "proc-fruit-wine-process",
+       "name": "水果酒與品管",
+       "after": "proc-germinated-rice",
+       "foundation": true,
+       "link": "換到原料本身有糖的水果：破碎、加 SO₂ 後直接發酵，再換桶熟成。這一節順著製程找出每一步要檢驗的項目。"
+      },
+      {
+       "lesson": "proc-yogurt-process",
+       "name": "優格與柵欄技術",
+       "after": "proc-fruit-wine-process",
+       "foundation": true,
+       "link": "換到乳：乳酸菌產酸使酪蛋白在 pH 4.6 凝固。這一節看熱處理、接種、發酵與冷卻怎麼做出優格，以及多道障礙怎麼讓它不加防腐劑也耐放。"
+      },
+      {
+       "lesson": "proc-cheese-process",
+       "name": "乾酪製程",
+       "after": "proc-yogurt-process",
+       "foundation": true,
+       "link": "優格靠酸凝固；乾酪再加凝乳酶，並把乳清排掉、熟成。這一節比較天然乾酪與用天然乾酪再加工的再製乾酪。"
+      },
+      {
+       "lesson": "proc-natural-fermentation",
+       "name": "酸菜與咖啡的自然發酵",
+       "after": "proc-cheese-process",
+       "foundation": true,
+       "link": "前面都接種純菌；不接種時，只能靠鹽、缺氧與溫度讓對的菌勝出。這一節以東北酸菜與濕式咖啡看自然發酵的控制。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "proc-fermentation-comparison",
+       "name": "發酵試驗設計",
+       "follows": 2
+      }
+     ],
+     "tour": {
+      "lead": "菌與代謝在食品微生物已學過；這一課看製程怎麼給菌它要的水、氧與溫度，又擋住不要的菌。每個產品都走同一個順序：備好基質，控制發酵，再以冷卻、殺菌、乾燥或熟成把結果固定下來。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-fmap-map-all.svg",
+       "alt": "發酵製程這一課的導覽圖。上排：先決定給菌水、氧與溫度的方式，分成固態與液態發酵；液態發酵靠發酵槽送氧與散熱。中排是四類產品：穀物發芽，製麥保留酵素、發芽米留下 GABA；水果酒原料本身有糖，破碎加二氧化硫後直接發酵；乳先熱處理再以乳酸菌酸凝成優格，加凝乳酶並排乳清、熟成成乾酪；不接種的自然發酵以酸菜與咖啡為例。最下面是共同的順序：備好基質、控制發酵、固定結果。",
+       "width": 660,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "固態、液態與發酵槽",
+        "body": "固態發酵（麴）水少、氧易進但熱難散；液態發酵靠槽攪拌通氣送氧、夾套散熱。槽可批次、饋料批次或連續操作，連續時 μ＝D。",
+        "sections": [
+         1,
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fmap-map-all.svg",
+            "alt": "發酵製程這一課的導覽圖。上排：先決定給菌水、氧與溫度的方式，分成固態與液態發酵；液態發酵靠發酵槽送氧與散熱。中排是四類產品：穀物發芽，製麥保留酵素、發芽米留下 GABA；水果酒原料本身有糖，破碎加二氧化硫後直接發酵；乳先熱處理再以乳酸菌酸凝成優格，加凝乳酶並排乳清、熟成成乾酪；不接種的自然發酵以酸菜與咖啡為例。最下面是共同的順序：備好基質、控制發酵、固定結果。",
+            "width": 660,
+            "height": 300
+           },
+           {
+            "img": "data/sugar-diagrams/b50-fmap-tour-order.svg",
+            "alt": "發酵製程的共同順序：先備好基質（發芽、破碎、熱處理），再控制發酵條件（溫度、通氣、pH），最後以冷卻、殺菌、乾燥或熟成把結果固定下來。",
+            "width": 424,
+            "height": 100
+           }
+          ],
+          "caption": "每類產品都走同一個順序。"
+         }
+        ]
+       },
+       {
+        "label": "穀物：發芽生酵素",
+        "body": "大麥浸漬到約 45% 含水、發芽生出澱粉酶等酵素，焙乾時先低溫保酵素再升溫上色。糙米走同一條路，芽 0.5–1 mm 時加熱乾燥，留下 GABA。",
+        "sections": [
+         3,
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fmap-tour-grain.svg",
+            "alt": "穀物的發芽：大麥或糙米浸漬吸水、發芽生出酵素；製麥以焙乾保留酵素供釀酒，發芽米在芽 0.5–1 毫米時加熱乾燥，留下 GABA。",
+            "width": 460,
+            "height": 100
+           }
+          ],
+          "caption": "同樣發芽，乾燥時留下的東西不同。"
+         }
+        ]
+       },
+       {
+        "label": "水果酒與品管",
+        "body": "水果本身有糖：破碎、加 SO₂ 約 50 mg/L 後接酵母發酵，換桶去渣、添滿熟成。糖度、SO₂、品溫、揮發酸、甲醇是主要檢驗點。",
+        "sections": [
+         5
+        ]
+       },
+       {
+        "label": "乳：優格與乾酪",
+        "body": "優格乳先 90–95 °C 熱處理，兩種乳酸菌在 42–43 °C 產酸，pH 4.6 酸凝；乾酪另加凝乳酶，切塊加熱排乳清、加鹽壓製後熟成。",
+        "sections": [
+         6,
+         7
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-fmap-tour-milk.svg",
+            "alt": "乳的發酵：優格是熱處理後以乳酸菌產酸，pH 4.6 酸凝；乾酪另加凝乳酶，排乳清、加鹽壓製後熟成。",
+            "width": 414,
+            "height": 100
+           }
+          ],
+          "caption": "優格靠酸，乾酪再加凝乳酶。"
+         }
+        ]
+       },
+       {
+        "label": "不接種：自然發酵",
+        "body": "東北酸菜靠壓石淹水、少量鹽讓乳酸菌勝出，酸與缺氧成為新的障礙；濕式咖啡以發酵分解果膠層，發酵時間決定酸質與缺陷。",
+        "sections": [
+         8
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "more": []
+  },
+  {
+   "id": "microbiology",
+   "name": "食品微生物學",
+   "lines": [
+    {
+     "id": "micro-cell",
+     "title": "微生物的構造：細菌、黴菌、酵母與病毒",
+     "principle": "細胞有什麼構造，決定它怎麼增殖、怕什麼。先分原核與真核（有沒有膜包住的細胞核），把細菌、酵母、黴菌、病毒放進同一張表；再看細菌的細胞壁：革蘭氏陽性與陰性的差別，以及部分陽性菌的內生孢子為什麼耐熱；最後比較細菌的二分裂與病毒借宿主複製。",
+     "stops": [
+      {
+       "lesson": "micro-cell-types",
+       "name": "原核與真核",
+       "after": null,
+       "link": "起點：原核與真核的分界是有沒有膜包住的細胞核與胞器；細菌是原核，酵母與黴菌是真核，病毒不是細胞。後面每一課講到「哪一類菌耐酸、耐乾、怕什麼」，都回到這張表。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-cell-state-evidence",
+       "name": "革蘭氏染色與細胞壁",
+       "after": "micro-cell-types",
+       "link": "上一節把細菌的細胞壁定為肽聚醣；這一節看它的厚薄與外膜：決定脫色後留不留得住染劑，所以染成紫或粉紅；它不決定耐熱，下一節就從這裡看加熱。"
+      },
+      {
+       "lesson": "micro-spores",
+       "name": "內生孢子的耐熱",
+       "after": "micro-cell-state-evidence",
+       "link": "上一節說細胞壁厚薄不決定耐熱，真正的大差別是部分陽性菌的內生孢子；這一節拆開孢子，說明核心低含水等構造為何撐得過加熱。"
+      },
+      {
+       "lesson": "micro-cells-viruses",
+       "name": "細菌與病毒的增殖",
+       "after": "micro-cell-types",
+       "link": "第 1 節說病毒不是細胞；這一節把差別落到增殖：增殖要有遺傳物質、能量與核糖體三樣，細菌三樣自備、靠二分裂，病毒缺核糖體與代謝，只能借宿主。"
+      },
+      {
+       "lesson": "micro-phage-evidence",
+       "name": "噬菌體的增殖",
+       "after": "micro-cells-viruses",
+       "link": "上一節建立「病毒提供指令，宿主提供機器與材料」；這一節以噬菌體逐階段示範：吸附、注入、接管宿主合成、組裝、裂解釋出，以及溶原。"
+      }
+     ],
+     "tour": {
+      "lead": "這一課是整個鏈的第一站：先認出它是誰，後面才談它怎麼活、怎麼變多。這一課從「它是什麼」出發：細菌是原核，酵母與黴菌是真核，病毒不是細胞。接著看細菌的細胞壁：肽聚醣的厚薄與外膜決定革蘭氏染色的顏色，而部分陽性菌還能把自己變成內生孢子，那才是加熱時存活與否的關鍵。最後比較增殖：有遺傳物質、代謝與核糖體的細菌能自己二分裂，病毒只能借宿主細胞複製。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mc-map-all.svg",
+       "alt": "這一課的導覽圖。上排是分類：細菌是原核（沒有膜包住的細胞核），酵母與黴菌是真核，病毒不是細胞。中排是細菌的細胞壁：肽聚醣的厚薄與外膜決定革蘭氏染色的顏色；耐熱不由細胞壁決定，部分陽性菌另外形成內生孢子。下排是增殖：細菌自備遺傳物質、能量與核糖體，以二分裂加倍；病毒只帶指令，要進宿主細胞才能複製、組裝、釋放。第 1 節分類，第 2 節染色與細胞壁，第 3 節孢子，第 4 節比較兩種增殖，第 5 節以噬菌體走完各階段。",
+       "width": 660,
+       "height": 420
+      },
+      "steps": [
+       {
+        "label": "原核、真核與病毒",
+        "body": "分界是有沒有核膜包住的細胞核：細菌是原核，酵母與黴菌是真核，病毒只有核酸與衣殼、不是細胞。核糖體 70S 或 80S、壁是肽聚醣或幾丁質，決定哪些抗菌物質打得到它。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-tour-tree.svg",
+            "alt": "微生物的分類全貌。最上層分成有細胞的生物與不是細胞的病毒。細胞生物依有沒有核膜包住的細胞核分成原核與真核，再依 rRNA 序列分成三域：原核的細菌域與古菌域，以及真核生物域。細菌域的例子是乳酸菌、沙門氏菌；古菌域多是嗜鹽、嗜熱、產甲烷的菌；真核生物域裡的真菌包括酵母與黴菌，另有動物、植物。病毒只有核酸與衣殼，不屬任何一域。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "先分有沒有細胞，再分有沒有核膜，最後依 rRNA 分三域。"
+         }
+        ]
+       },
+       {
+        "label": "細胞壁決定染色的顏色",
+        "body": "陽性菌的厚肽聚醣脫色後留住結晶紫—碘複合物呈紫色，陰性菌有外膜、肽聚醣薄而被番紅染成粉紅。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-s3-env-pos.svg",
+            "alt": "革蘭氏陽性菌細胞包被的剖面圖，外側在上：最外是 20–80 nm 的多層肽聚醣網；網中有磷壁酸的直鏈接在肽聚醣上，另有脂磷壁酸穿過整層壁、錨在細胞膜上；肽聚醣內側是細胞膜（磷脂雙層），再內是細胞質。沒有外膜。",
+            "width": 460,
+            "height": 296
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mc-s3-env-neg.svg",
+            "alt": "革蘭氏陰性菌細胞包被的剖面圖，外側在上：最外是外膜，外葉帶脂多醣的 O 抗原鏈並有孔蛋白通道；外膜內是周質空間，脂蛋白把外膜連在肽聚醣上，中間只有 2–7 nm 的薄肽聚醣；再內是細胞膜與細胞質。",
+            "width": 460,
+            "height": 296
+           }
+          ],
+          "caption": "厚肽聚醣沒有外膜（陽性）對上薄肽聚醣加外膜（陰性）。"
+         }
+        ]
+       },
+       {
+        "label": "加熱殺營養細胞，冷藏選出耐冷菌",
+        "body": "加熱同時傷膜、蛋白質與核糖體，兩類營養細胞都會被殺；一般陽性較耐熱，但各屬 D 值重疊。冷藏只減慢代謝，耐冷菌靠膜脂組成與冷休克蛋白生長。",
+        "sections": [
+         2
+        ]
+       },
+       {
+        "label": "內生孢子才是耐熱的大差別",
+        "body": "部分陽性菌把一個細胞換成一個孢子：核心低含水與 Ca-DPA 使它耐濕熱，萌發後才恢復成營養細胞再增殖。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-s4-spore.svg",
+            "alt": "內生孢子的分層構造，由外而內：蛋白質多層的孢子外殼、交聯較少的肽聚醣皮層、萌發後會成為細胞壁的胚細胞壁、通透性很低的內膜，最內是核心。核心含 DNA、核糖體與吡啶二羧酸鈣，含水只占濕重 25–50%（營養細胞約 80%），標成橘色，就是孢子耐濕熱的主因。",
+            "width": 520,
+            "height": 330
+           }
+          ],
+          "caption": "內生孢子的分層構造：橘色的低含水核心是耐濕熱的主因。"
+         }
+        ]
+       },
+       {
+        "label": "增殖要的三樣",
+        "body": "遺傳物質、產能代謝、核糖體。細菌三樣自備，病毒只有第一樣，所以兩者的增殖方式完全不同。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-s1-three.svg",
+            "alt": "增殖要的三樣東西：遺傳物質、產能代謝、核糖體。細菌三樣都有；病毒顆粒只有遺傳物質，沒有代謝、也沒有核糖體，所以不能自己增殖，只能借宿主細胞。",
+            "width": 460,
+            "height": 326
+           }
+          ],
+          "caption": "三樣缺一就不能自己增殖：病毒缺了代謝與核糖體。"
+         }
+        ]
+       },
+       {
+        "label": "細菌：二分裂",
+        "body": "染色體複製、中段形成隔膜、分成兩個子細胞，族群每個世代時間加倍，在食品上就能完成整個過程。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-s1-fission.svg",
+            "alt": "二分裂的四個階段：細胞長大、環狀染色體複製成兩份、兩份分別移向兩端並在中段形成隔膜、最後分成兩個各含一套染色體的子細胞，數量加倍。",
+            "width": 460,
+            "height": 196
+           }
+          ],
+          "caption": "二分裂：一個細胞變兩個，數量每代加倍。"
+         }
+        ]
+       },
+       {
+        "label": "病毒：借宿主的機器",
+        "body": "病毒提供指令，宿主提供核糖體、能量與原料；以噬菌體為例走完吸附、注入、合成、組裝、裂解，溫和噬菌體另有溶原。",
+        "sections": [
+         4,
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mc-s2-cycle.svg",
+            "alt": "噬菌體注入 DNA 後的兩條路。裂解途徑：DNA 複製、合成蛋白、組裝子代、細胞裂解釋出，宿主死亡。溶原途徑：DNA 整合進宿主染色體成為原噬菌體，隨宿主二分裂一起複製，宿主存活；紫外線等壓力誘導後，原噬菌體切出，轉入裂解途徑。",
+            "width": 460,
+            "height": 360
+           }
+          ],
+          "caption": "噬菌體注入 DNA 之後的兩條路：裂解與溶原。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-metabolism",
+     "title": "代謝：呼吸、發酵與 NAD⁺ 再生",
+     "principle": "微生物從糖拿能量，關鍵是電子最後交給誰：交給氧是有氧呼吸，交給其他無機物是無氧呼吸，交給自己做出的有機物就是發酵。發酵每個葡萄糖只得 2 個 ATP，所以要吃大量的糖、堆出大量的酸、醇與氣體，這就是發酵食品的來源；它非做不可的理由是要把 NADH 變回 NAD⁺。",
+     "stops": [
+      {
+       "lesson": "micro-energy-metabolism",
+       "name": "呼吸與發酵",
+       "after": null,
+       "link": "起點：從糖拿出的電子最後交給誰，決定是有氧呼吸、無氧呼吸還是發酵，也決定一個菌需不需要氧、怕不怕氧。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-fermentation-redox",
+       "name": "NAD⁺ 再生的平衡",
+       "after": "micro-energy-metabolism",
+       "link": "上一節說發酵的電子交給有機物；這一節說為什麼非交不可：糖解用掉 NAD⁺ 變成 NADH，NAD⁺ 用完就停，乳酸或乙醇就是把它變回來的末端。",
+       "foundation": true
+      },
+      {
+       "lesson": "flavor-fermentation",
+       "name": "乳酸發酵與酒精發酵的碳去向",
+       "after": "micro-fermentation-redox",
+       "link": "上一節說末端產物是為了回收 NAD⁺；這一節算碳：同一個葡萄糖在不同菌走到乳酸、乙醇與 CO₂ 各多少，發酵食品的酸、酒與氣泡就從這裡來。",
+       "foundation": true
+      }
+     ],
+     "tour": {
+      "lead": "這一課是一條鏈：葡萄糖經糖解交出電子，電子最後交給誰，決定微生物是呼吸還是發酵、需不需要氧。發酵只得 2 ATP，要不斷把 NADH 變回 NAD⁺，順帶留下的乳酸、乙醇與 CO₂ 就是發酵食品的酸、酒與氣泡。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mmap-map-all.svg",
+       "alt": "這一課的導覽圖。葡萄糖經糖解變成丙酮酸，同時把 NAD⁺ 變成 NADH。接下來看電子交給誰：交給氧是有氧呼吸，交給硝酸鹽等無機物是無氧呼吸，交給丙酮酸或它的衍生物就是發酵，產物是乳酸或乙醇加二氧化碳。第 1 節比較三種方式，第 2 節講發酵為什麼要把 NADH 變回 NAD⁺，第 3 節算碳去了哪裡。",
+       "width": 660,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "電子交給誰",
+        "body": "交給 O₂ 是有氧呼吸，交給 NO₃⁻、SO₄²⁻ 等是無氧呼吸，交給自己做的有機物是發酵；呼吸約 30–32 ATP，發酵只得 2。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mmap-tour-fate.svg",
+            "alt": "葡萄糖經糖解變成丙酮酸，電子由 NAD⁺ 接成 NADH。NADH 的電子最後交給誰，分成三條路：有氧呼吸交給 O₂，還原成 H₂O；無氧呼吸交給 NO₃⁻、SO₄²⁻、Fe³⁺ 等外來無機物，還原成 NO₂⁻ 或 N₂、H₂S、Fe²⁺；發酵交給由葡萄糖自己變來的丙酮酸或乙醛，還原成乳酸或乙醇。每個葡萄糖的 ATP：有氧呼吸約 30–32，無氧呼吸較少，發酵 2。",
+            "width": 460,
+            "height": 372
+           }
+          ],
+          "caption": "電子最後交給誰，決定是呼吸還是發酵。"
+         }
+        ]
+       },
+       {
+        "label": "需不需要氧",
+        "body": "能否以 O₂ 呼吸、能否清除活性氧，把微生物分成五類：假單胞菌、腸桿菌科、彎曲桿菌、乳酸菌、梭菌各是一類。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mmap-tour-tubes.svg",
+            "alt": "五支硫乙醇酸鹽液體培養基試管，上端接觸空氣、氧多，越往下越缺氧。絕對好氧菌只長在最上層（例：假單胞菌）；兼性厭氧菌整管都長、上層最多（例：腸桿菌科）；微需氧菌長在表面下方一帶（例：彎曲桿菌）；耐氧厭氧菌整管均勻（例：乳酸菌）；絕對厭氧菌只長在底部（例：梭菌，包括肉毒桿菌）。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "在試管裡長在哪一層，就看它對氧的需求。"
+         }
+        ]
+       },
+       {
+        "label": "NAD⁺ 非回收不可",
+        "body": "糖解的 GAPDH 把 NAD⁺ 變成 NADH，池子有限；缺氧時乳酸去氫酶或乙醇去氫酶把電子還給丙酮酸或乙醛，NAD⁺ 才回來；乳酸菌、雙歧桿菌、梭菌、大腸桿菌的不同終產物，就是不同的回收法。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mmap-tour-cycle.svg",
+            "alt": "NAD⁺ 的循環：糖解的甘油醛-3-磷酸去氫酶（GAPDH）把 NAD⁺ 變成 NADH；NADH 要再交出電子才能變回 NAD⁺。有氧時由呼吸鏈交給 O₂；無氧時由乳酸去氫酶或乙醇去氫酶交給丙酮酸或乙醛，這就是發酵。回來的 NAD⁺ 再進糖解。池子總量固定，回收停了，糖解也跟著停。",
+            "width": 460,
+            "height": 270
+           }
+          ],
+          "caption": "NAD⁺ 在糖解與末端之間循環。"
+         }
+        ]
+       },
+       {
+        "label": "碳去了哪裡",
+        "body": "同型乳酸 6 碳全成乳酸，異型乳酸分成 3：2：1，酒精發酵分成 4：2；180 g 葡萄糖得 92 g 乙醇與 88 g CO₂。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mmap-tour-split.svg",
+            "alt": "一個葡萄糖的六個碳在三種發酵中的去向，每個圓點是一個碳。同型乳酸發酵：3 個碳＋3 個碳，成為兩個乳酸。異型乳酸發酵：3 個碳成乳酸，2 個碳成乙醇（或乙酸），1 個碳成 CO₂。酒精發酵：2＋2 個碳成兩個乙醇，1＋1 個碳成兩個 CO₂。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "六個碳分到哪些產物。"
+         }
+        ]
+       },
+       {
+        "label": "產物就是食品",
+        "body": "乳酸使優格凝固、抑制雜菌，CO₂ 使麵糰膨發，乙醇成為葡萄酒與清酒的酒精；酵母糖多時即使有氧也產乙醇。",
+        "sections": [
+         1,
+         3
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-genetics",
+     "title": "基因與調控：基因表現、回饋抑制與基因轉移",
+     "principle": "細胞用兩層開關控制代謝：要不要做這個酵素（基因表現，誘導、抑制與分解物抑制），以及做好的酵素現在活不活（回饋抑制）。新的性狀則來自突變與基因轉移（轉形、轉導、接合），發酵種失去產酸能力、抗藥性與毒素基因的散播都從這裡解釋。",
+     "stops": [
+      {
+       "lesson": "micro-gene-regulation",
+       "name": "基因表現的調控",
+       "after": null,
+       "link": "起點：細菌只在需要時才做某個酵素；乳糖操縱組被乳糖打開、色胺酸操縱組被終產物關上，有葡萄糖時其他糖的酵素先不做。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-feedback-inhibition",
+       "name": "終產物的回饋抑制",
+       "after": "micro-gene-regulation",
+       "link": "上一節管的是做不做酵素，要幾分鐘到幾代才見效；這一節管已經做好的酵素：終產物直接結合在前段的調節酵素上，幾秒內就把流量降下來。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-gene-transfer",
+       "name": "突變與基因轉移",
+       "after": "micro-feedback-inhibition",
+       "link": "前兩節是已有基因的開關；這一節講新性狀從哪來：突變改寫自己的基因，轉形、轉導、接合從別的細胞拿基因，質體上的乳糖利用、抗藥與毒素基因都靠它散播。",
+       "foundation": true
+      }
+     ],
+     "tour": {
+      "lead": "這一課講細胞怎麼控制自己的代謝，以及新性狀從哪裡來。控制有兩層：要不要做這個酵素（基因表現），以及做好的酵素現在活不活（回饋抑制）；前者省材料但慢，後者快。新性狀則來自突變與水平基因轉移，發酵種為什麼會失去產酸能力、抗藥與毒素基因怎麼散播，都從這裡解釋。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mgmap-map-all.svg",
+       "alt": "這一課的導覽圖。基因（DNA）轉錄成 mRNA，再轉譯成酵素，酵素催化產生產物。第 1 節管第一段：要不要做這個酵素（誘導、阻遏、分解物抑制）；第 2 節管最後一段：產物回頭抑制已經做好的酵素（回饋抑制）；第 3 節管基因本身從哪來：突變，以及轉形、轉導、接合從別的細胞拿到基因。",
+       "width": 660,
+       "height": 270
+      },
+      "steps": [
+       {
+        "label": "兩層開關",
+        "body": "基因表現決定酵素做多少，要數分鐘到幾代才見效；回饋抑制決定現有酵素多活潑，數秒內生效。細胞兩層並用。",
+        "sections": [
+         1,
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s1-levels.svg",
+            "alt": "兩個調控層次。上排由右往左：基因轉錄成 mRNA，再轉譯成路徑第一個酵素 E₁。下排是合成路徑 A → B → C → 終產物 P，E₁ 催化 A → B。終產物 P 有兩條回頭的控制：藍色往上到基因，是阻遏，決定酵素做多少，要數分鐘；橘色繞到 E₁，是回饋抑制，決定現有酵素多活潑，數秒內生效。",
+            "width": 460,
+            "height": 290
+           }
+          ],
+          "caption": "做不做酵素、酵素活不活：兩個層次。"
+         }
+        ]
+       },
+       {
+        "label": "誘導與阻遏",
+        "body": "lac 操縱組：有乳糖才把阻遏蛋白拿開（誘導）；trp 操縱組：色胺酸夠了就讓阻遏蛋白坐上操縱子（阻遏）。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s1-lac-on.svg",
+            "alt": "lac 操縱組，有乳糖時：乳糖轉成的異乳糖（橘色）結合阻遏蛋白，使它變形、離開操縱子；RNA 聚合酶沿 lacZ、lacY、lacA 轉錄出一條 mRNA，轉譯成 β-半乳糖苷酶、通透酶與轉乙醯酶。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "異乳糖使阻遏蛋白離開操縱子，lac 酵素才被合成。"
+         }
+        ]
+       },
+       {
+        "label": "分解物抑制與二次生長",
+        "body": "有葡萄糖時 cAMP 低，乳糖酵素只低量轉錄，菌先用葡萄糖、停一段合成新酵素，再用乳糖，生長曲線出現兩段對數期。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s1-diauxie.svg",
+            "alt": "大腸桿菌在同時含葡萄糖與乳糖的培養基中的二次生長。實線是 log 菌數：先以葡萄糖快速生長；葡萄糖（藍色虛線）用完時，生長停一段，是第二個遲滯期，細胞在合成 lac 酵素；乳糖（金色虛線）在這之前一直不減，之後才被利用，菌再生長一段，斜率較小；乳糖用完後進入穩定期。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "兩段對數期之間的遲滯期，是在合成利用乳糖的酵素。"
+         }
+        ]
+       },
+       {
+        "label": "回饋抑制",
+        "body": "終產物異位結合路徑第一個專一步驟的酵素；分支路徑有協同、累積等形式。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s2-path.svg",
+            "alt": "回饋抑制的示意：合成路徑 A → B → C → D → 終產物 P，各步由酵素 E₁ 到 E₄ 催化。終產物 P 回頭抑制第一個承諾步驟的酵素 E₁（橘色），P 多時整條路徑減速，中間物也不累積；P 用掉後抑制解除。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "終產物回頭抑制路徑的第一個酵素。"
+         }
+        ]
+       },
+       {
+        "label": "解除調節：胺基酸發酵",
+        "body": "要大量累積離胺酸，得拆掉協同抑制（AEC 抗性株、高絲胺酸缺陷株）；麩胺酸則是改變碳流並讓產物排出胞外。這些突變株用第 3 節的方法得來。",
+        "sections": [
+         2,
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s2-lys.svg",
+            "alt": "解除回饋抑制以過量生產離胺酸。野生株：離胺酸加蘇胺酸協同抑制天冬胺酸激酶，離胺酸只合成需要的量。做法一：以 AEC（離胺酸類似物）抗性篩出天冬胺酸激酶不受抑制的突變株，離胺酸累積。做法二：高絲胺酸缺陷株，高絲胺酸去氫酶失活，蘇胺酸與甲硫胺酸只少量補給，協同抑制湊不齊，離胺酸累積。",
+            "width": 469,
+            "height": 228
+           }
+          ],
+          "caption": "拆掉煞車，離胺酸才會過量累積。"
+         }
+        ]
+       },
+       {
+        "label": "新性狀的兩個來源",
+        "body": "突變改寫自己的序列；轉形、轉導、接合從別的細胞拿到整組基因。質體自己複製、可得可失，乳酸菌的乳糖利用與蛋白酶基因就在上面。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s3-sources.svg",
+            "alt": "細菌新性狀的兩個來源。左邊是突變：改寫原有序列，一次只動幾個鹼基，分自發與誘發。右邊是水平基因轉移：從別的細胞取得原本沒有的基因，一次給一整組，可以跨種跨屬；它有三種方式，差別在 DNA 靠什麼過去：轉形靠環境中的游離 DNA、轉導靠噬菌體顆粒、接合靠性線毛。",
+            "width": 460,
+            "height": 288
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mgmap-tour-s3-feature.svg",
+            "alt": "質體的構造與特徵。左邊是一個環狀雙股 DNA 的質體，上方是複製起點 ori，右上是分配系統 par，右下是接合轉移基因 tra，下方是帶抗生素抗性基因的轉位子。右邊列出依功能分的五類質體：F 接合、R 抗性、Col 細菌素、分解型、Ti 毒力。下方兩行：每細胞 1 到數百套，同一不相容群不能共存；宿主範圍有窄有廣，不帶生存必需基因，可以去除（curing）。",
+            "width": 460,
+            "height": 340
+           }
+          ],
+          "caption": "左：突變改寫序列，水平轉移一次給一整組。右：質體的特徵。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-kinetics",
+     "title": "生長：生長曲線、世代時間、計數與混合菌群",
+     "principle": "前三課回答它是誰、怎麼活；這一課問它怎麼變多。一個細胞分裂成兩個，族群按倍數增加，所以用對數與世代時間來算；封閉的環境會讓生長停下來，形成四期的生長曲線。接著看菌數怎麼量、哪些活細胞量不到（受傷細胞、VBNC），最後把一種菌換成食品裡真實的混合菌群。",
+     "stops": [
+      {
+       "lesson": "micro-growth-cycle",
+       "name": "生長曲線四階段",
+       "after": null,
+       "link": "起點：一個細胞分裂成兩個，族群按倍數增加；封閉培養的養分有限，所以依序出現遲滯、對數、穩定、死亡四期。保存食品就是把菌留在遲滯期。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-generation-time",
+       "name": "世代時間與倍增",
+       "after": "micro-growth-cycle",
+       "link": "上一節說對數期每一代乘二；這一節把它寫成算式 N = N₀ × 2ⁿ，由前後菌數求代數與世代時間，再算食品放多久會長到危險的量。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-plate-count",
+       "name": "平板計數與其他計數法",
+       "after": "micro-generation-time",
+       "link": "前兩節的菌數都要有人量出來；這一節看每一種計數法量到的是什麼：平板計數只數長得成菌落的單位（CFU），培養基一換，被數到的菌就換一群。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-injured-cells",
+       "name": "受傷細胞與 VBNC",
+       "after": "micro-plate-count",
+       "link": "上一節說平板只數得到長成菌落的細胞；這一節看數不到的兩種活細胞：受傷細胞在選擇培養基上長不出來，VBNC 連非選擇培養基也長不出來。"
+      },
+      {
+       "lesson": "micro-mixed-growth",
+       "name": "混合菌群的生長",
+       "after": "micro-injured-cells",
+       "link": "前四節都當作只有一種菌；食品裡通常好幾種一起長。這一節把它們的關係分成互利、片利、拮抗、競爭與先後接力，再用酸菜、優格與克菲爾走一遍。",
+       "foundation": true
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "micro-growth-estimation",
+       "name": "生長數據判讀",
+       "follows": 2
+      },
+      {
+       "lesson": "micro-count-represented-sample",
+       "name": "平板計數的換算",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "在「它是誰（構造）→ 它怎麼活（代謝、基因）→ 它怎麼變多」這條鏈上，這一課是「怎麼變多」：一個細胞分成兩個，族群按倍數增加，封閉培養中走過遲滯、對數、穩定、死亡四期，對數期的倍增可以用世代時間算。接著問菌數怎麼量、哪些活細胞量不到，最後看食品裡多種菌一起長時怎麼互相影響。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mkmp-map-all.svg",
+       "alt": "這一課的導覽圖：微生物怎麼變多，是一條鏈。一個細胞二分裂成兩個；族群按倍數增加，封閉培養中依序走過遲滯、對數、穩定、死亡四期；對數期的倍增可以用世代時間計算；菌數用平板計數等方法量；受傷細胞與活的非可培養（VBNC）細胞量不到；食品裡多種菌一起長，彼此競爭、共生或先後接手。第 1 節講生長曲線，第 2 節講世代時間，第 3 節講計數方法，第 4 節講受傷細胞與 VBNC，第 5 節講混合菌群。",
+       "width": 660,
+       "height": 280
+      },
+      "steps": [
+       {
+        "label": "一個變兩個，族群按倍數增加",
+        "body": "二分裂使細胞數每一輪乘二，N＝N₀·2ⁿ；log N 每輪加 0.301，所以生長畫在對數縱軸上。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-fission.svg",
+            "alt": "二分裂的示意圖。左起第一欄是一個桿菌，長大後從中間分隔成兩個；第二欄 2 個、第三欄 4 個、第四欄 8 個。每一欄下方寫出分裂次數 n、細胞數 N＝2ⁿ 與 log N：n＝0、1、2、3 時 N＝1、2、4、8，log N＝0、0.30、0.60、0.90，每分裂一輪 log N 就加 0.301，所以在對數縱軸上是直線。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "一個細胞分成兩個：2ⁿ。"
+         }
+        ]
+       },
+       {
+        "label": "封閉培養一定會停：四期",
+        "body": "接種後先適應（遲滯），再固定速率倍增（對數）；養分耗盡、產物累積後淨生長歸零（穩定），最後死亡多於分裂。防腐劑把曲線往右下壓。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-stat.svg",
+            "alt": "批次培養的生長曲線，穩定期塗綠、該段曲線為橘色，活菌數變平：分裂速率等於死亡速率。灰色點線是初級代謝物（如乳酸），隨對數期生長一起上升；藍色虛線是次級代謝物（如抗生素、色素），在對數期末才開始、到穩定期大量累積。穩定期的細胞分解儲存物維持能量，產孢菌在此形成內生孢子，對熱、酸與氧化的抵抗力提高。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "四期：穩定期時次級代謝物才上來。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-dose.svg",
+            "alt": "添加防腐劑時的生長曲線，縱軸是活菌量（對數），橫軸是儲存時間，虛線是接種量。黑線：不加防腐劑，遲滯、對數、穩定、死亡四期完整。藍線：低劑量，遲滯期延長、對數期斜率變小、最高菌數降低。綠線：中劑量，活菌數停在接種量，一直不增加，是抑菌（bacteriostatic）。橘線：高劑量，log 活菌數隨時間沿直線下降到接種量以下，是殺菌（bactericidal）。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "防腐劑的劑量越高，曲線越往右下。"
+         }
+        ]
+       },
+       {
+        "label": "倍增可以算",
+        "body": "只在對數期：n＝(log N − log N₀)／0.301，g＝t／n，μ＝0.693／g。保溫不足的剩飯放 8 小時，仙人掌桿菌就超過 10⁶ CFU/g。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-double.svg",
+            "alt": "對數期的 log N 對時間圖，是一條直線。橫軸每隔一個世代時間 g 畫一條刻度，縱軸對應升高 0.301（log 2），所以每過一個 g 菌數乘二：N₀、2N₀、4N₀、8N₀。直線下方畫成階梯，表示「每個世代時間乘二」。",
+            "width": 460,
+            "height": 310
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-rice.svg",
+            "alt": "剩飯中仙人掌桿菌的 log 菌數對時間圖，橫軸 0 到 8 小時。前 1 小時是遲滯期，菌數停在 10² CFU/g；之後每 30 分鐘乘二，沿直線上升，8 小時達 1.6×10⁶ CFU/g，越過上方橘色虛線 10⁶ CFU/g（表示已增殖、有危害）。灰色虛線是發病常見菌量的下限 10⁵ CFU/g，約在第 6 小時越過。",
+            "width": 460,
+            "height": 320
+           }
+          ],
+          "caption": "每個世代時間乘二；剩飯 8 小時超過 10⁶ CFU/g。"
+         }
+        ]
+       },
+       {
+        "label": "菌數怎麼量",
+        "body": "平板計數數的是長成菌落的單位 CFU；稀釋、計數範圍與培養基決定數到誰。其他方法各量不同的東西：細胞總數、濁度、代謝活性。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-count.svg",
+            "alt": "平板計數的簡圖：樣品依序做十倍系列稀釋（三支試管，各 1:10），取稀釋液培養在平板上，每個能分裂的細胞長成一個菌落；數菌落再乘回稀釋倍數，得到每克或每毫升的菌落形成單位 CFU。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "稀釋、培養、數菌落、乘回去。"
+         }
+        ]
+       },
+       {
+        "label": "量不到的活細胞",
+        "body": "受傷細胞在選擇性培養基長不出來，要先修復；VBNC 細胞活著卻在任何平板都不長，要用不靠培養的方法驗。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-injured.svg",
+            "alt": "同一份加熱過的樣品塗在兩種平板上。左邊非選擇性培養基：健康細胞與受傷細胞都長成菌落，菌落多。右邊選擇性培養基：受傷細胞擋不住選擇劑，長不出來，菌落少。兩者相減就是受傷細胞；VBNC 細胞兩種平板都長不出來。",
+            "width": 460,
+            "height": 250
+           }
+          ],
+          "caption": "兩種培養基的差就是受傷細胞。"
+         }
+        ]
+       },
+       {
+        "label": "食品裡不只一種菌",
+        "body": "多種菌一起長時會競爭、拮抗、互利，或前一群改變環境讓下一群接手；酸菜、優格、克菲爾、康普茶都是這樣長出來的。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmp-tour-mixed.svg",
+            "alt": "兩種菌的順序生長示意曲線，縱軸菌量，橫軸時間。先長的菌（綠）快速增加，產酸改變環境，然後自己也被酸壓下；耐酸的菌（金）接著增加成為優勢。灰色虛線是 pH，隨先長的菌產酸而下降。",
+            "width": 460,
+            "height": 280
+           }
+          ],
+          "caption": "前一群菌改變環境，決定下一群誰長。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-stress",
+     "title": "影響生長的因素：水活性、pH、氧、溫度與障礙技術",
+     "principle": "上一課知道菌怎麼變多；這一課問食品的條件讓誰能長。每個因子都回答同一題：它讓細胞的哪件事做不下去。水活性低，水留不住；pH 低，質子擋不住；氧與氧化還原電位決定電子交給誰；溫度決定反應快慢與構造穩不穩。一個因子壓不住就疊起來，就是障礙技術；細胞也會反擊，靠壓力適應、抗氧化與 DNA 修復。",
+     "stops": [
+      {
+       "lesson": "micro-factor-aw",
+       "name": "水活性",
+       "after": null,
+       "link": "起點：食品就是微生物的環境，每個因子都問同一題：它讓細胞的哪件事做不下去。第一個是水：水活性低，水往細胞外走，細胞要耗能量把水留住，耗不起就停止生長。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-factor-ph",
+       "name": "pH 與有機酸",
+       "after": "micro-factor-aw",
+       "link": "上一節是水留不住；這一節是質子擋不住：環境越酸，H⁺ 越往細胞裡進，細胞要耗 ATP 打出去。弱酸的未解離分子能直接穿過細胞膜，所以同樣 pH 下有機酸更有效。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-factor-oxygen",
+       "name": "氧與氧化還原電位",
+       "after": "micro-factor-ph",
+       "link": "前兩節管水與酸；這一節管電子交給誰：食品的氧化還原電位決定好氧菌還是厭氧菌能長。真空與調氣包裝改的就是這個條件，也因此留下肉毒桿菌的風險。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-factor-temperature",
+       "name": "溫度：生長範圍、冷藏與冷凍",
+       "after": "micro-factor-oxygen",
+       "link": "前三節的因子都在固定溫度下談；這一節看溫度本身：每種菌有最低、最適、最高生長溫度，冷藏只是減慢並選出耐冷菌，冷凍則靠冰晶與溶質濃縮造成傷害。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-hurdles",
+       "name": "障礙技術",
+       "after": "micro-factor-temperature",
+       "link": "前四節各看一個因子，單獨用都要很強才壓得住；這一節把幾道溫和的障礙疊起來：細胞得同時在幾處維持恆定，能量耗盡就長不起來。"
+      },
+      {
+       "lesson": "micro-stress-response",
+       "name": "壓力適應與耐熱性",
+       "after": "micro-hurdles",
+       "link": "上一節從人的角度疊障礙；這一節看細胞怎麼反擊：亞致死的壓力會打開壓力反應，使它對下一道障礙更耐，所以障礙的順序與食品成分都會改變耐熱性。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-ros-defense",
+       "name": "抗殺菌壓力的三種機制",
+       "after": "micro-stress-response",
+       "link": "上一節說細胞會打開壓力反應；這一節拆開它靠什麼撐過殺菌：加熱、照射與氧化劑最後都經活性氧傷害細胞，細胞用酵素清除、用小分子擋，擋不住再修 DNA。"
+      }
+     ],
+     "overview": "micro-environment-overview",
+     "extras": [
+      {
+       "lesson": "processing-preservative",
+       "name": "弱酸防腐劑",
+       "follows": 2
+      },
+      {
+       "lesson": "micro-cold-adaptation",
+       "name": "耐冷菌",
+       "follows": 4
+      },
+      {
+       "lesson": "micro-nonenzymatic-defense-evidence",
+       "name": "非酵素型抗氧化：錳與小分子",
+       "follows": 7
+      },
+      {
+       "lesson": "micro-dna-repair-evidence",
+       "name": "DNA 修復：鹼基切除修復與 8-oxoG",
+       "follows": 7
+      }
+     ]
+    },
+    {
+     "id": "micro-spoilage",
+     "title": "腐敗：食品的性質決定誰長",
+     "principle": "腐敗是微生物在食品裡長起來，把成分代謝成異味、黏液與氣體。哪一群菌勝出，由食品本身的水活性、pH、養分與氧化還原電位，加上儲存溫度與包裝決定；所以從食品的性質就能推出它會被誰腐敗、出現什麼徵狀。",
+     "stops": [
+      {
+       "lesson": "micro-spoilage-selection",
+       "name": "腐敗的原理",
+       "after": null,
+       "link": "起點：腐敗就是微生物在食品裡長起來並代謝；食品的水活性、pH、養分與氧化還原電位，加上儲存溫度與包裝，決定哪一群菌長得最快，那一群的代謝產物就是異味。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-spoilage-foods",
+       "name": "各類食品的腐敗",
+       "after": "micro-spoilage-selection",
+       "link": "上一節說食品性質選出優勢菌；這一節把肉、魚、乳、蛋、蔬果、穀物與罐頭逐一代進去，看每一類由誰腐敗、出現什麼徵狀。",
+       "foundation": true
+      }
+     ],
+     "tour": {
+      "lead": "上一課說食品的條件讓誰能長；這一課看長了的後果之一：變壞（腐敗）。它是一條鏈：食品的內在與外在因子把雜亂的起始菌相篩成少數特定腐敗菌，它們先吃葡萄糖、再分解胺基酸，留下酸、氣體、腐敗臭或變色，這些變化也就是檢定腐敗的依據。同一條鏈套到肉、魚、乳、蛋、蔬果、穀物與罐頭，就推得出每一類食品由誰腐敗、壞成什麼樣子。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mspmap-map-all.svg",
+       "alt": "這一課的導覽圖。上排是腐敗的原理：食品的內在因子與外在因子把起始菌相篩成少數特定腐敗菌（SSO），SSO 先用葡萄糖、再分解胺基酸，產生酸、氣體、腐敗臭等腐敗跡象，這是第 1 節。下排把同一條鏈套到各類食品：肉、魚、乳、蛋、蔬果、穀物與麵包、罐頭與果汁，這是第 2 節。",
+       "width": 660,
+       "height": 290
+      },
+      "steps": [
+       {
+        "label": "條件選菌",
+        "body": "內在因子（aw、pH、營養、Eh、抗菌物、構造）與外在因子（溫度、氣體、濕度）篩出一兩種特定腐敗菌（SSO）；換一種儲存就換一群。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mspmap-tour-sieve.svg",
+            "alt": "腐敗的全貌。最上面是起始菌相：剛污染時有多種菌，包括 Pseudomonas、腸桿菌科、乳酸菌、微球菌、酵母、黴菌孢子與 Bacillus 孢子。它們先通過內在因子的篩子（aw、pH、營養、Eh、天然抗菌物、構造），再通過外在因子的篩子（溫度、氣體、相對濕度），最後只剩一兩種長得最快的菌，稱特定腐敗菌（SSO）。SSO 代謝食品成分，產生酸、氣體、腐敗臭、黏液等腐敗跡象。",
+            "width": 460,
+            "height": 380
+           }
+          ],
+          "caption": "條件一層層篩，剩下的少數菌決定腐敗的樣子。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mspmap-tour-storage.svg",
+            "alt": "同一塊生鮮肉（aw 0.99、pH 5.6）放在三種條件下，長出不同的優勢菌。冷藏有氧：耐冷、好氧的 Pseudomonas 主導，出現黏液與氨臭。冷藏真空或高 CO₂：好氧的陰性菌被抑制，乳酸菌與 Brochothrix 主導，只有酸味。室溫：長得快的嗜溫菌主導，如腸桿菌科與梭菌，一兩天就腐敗。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "同一塊肉，換一種儲存就換一群優勢菌。"
+         }
+        ]
+       },
+       {
+        "label": "先醣後胺基酸，變化可以量",
+        "body": "SSO 先用葡萄糖，供不應求後才分解胺基酸成 NH₃、胺與 H₂S；有氧冷藏肉約 10⁷ CFU/cm² 才有腐敗臭。H₂S 或 H₂O₂ 使肉變綠；感官、物理、化學（VBN）、微生物四類檢定量這些變化。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mspmap-tour-switch.svg",
+            "alt": "冷藏有氧生鮮肉表面的變化示意圖，橫軸是時間。綠線是菌數的對數，持續上升。藍線是表面的葡萄糖，菌數升高後很快被用完。橘線是胺基酸分解的產物（NH₃、胺類、H₂S），在葡萄糖供不應求之後才陡升；虛線標出這個轉折，對應菌數約 10⁷ CFU/cm²，腐敗臭在這裡出現。",
+            "width": 460,
+            "height": 310
+           }
+          ],
+          "caption": "葡萄糖供不應求，胺基酸產物才陡升。"
+         }
+        ]
+       },
+       {
+        "label": "推出每一類食品",
+        "body": "依序問 aw、pH、加熱過沒有、冷藏時有沒有氧：穀物與果汁交給真菌，罐頭與殺菌乳交給孢子，肉、魚、乳、蛋交給 Pseudomonas。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mspmap-tour-tree.svg",
+            "alt": "推出優勢腐敗菌的判斷順序。第一問：aw 低於 0.91 嗎？是，交給酵母與黴菌，例如穀物、果醬。第二問：pH 低於約 4.5 嗎？是，交給酵母、黴菌與乳酸菌，例如水果、果汁。第三問：加熱過嗎？是，只剩孢子或耐熱酵素，例如罐頭、殺菌乳、麵包的黏絲（麵包表面的黴菌是烤後落下的）。第四問：冷藏時有氧嗎？有氧由 Pseudomonas 主導，例如生鮮肉、魚、乳、蛋；缺氧由乳酸菌主導，例如真空包裝肉。",
+            "width": 460,
+            "height": 400
+           }
+          ],
+          "caption": "四個問題推出優勢腐敗菌。"
+         }
+        ]
+       },
+       {
+        "label": "要記的特例",
+        "body": "海水魚的 TMAO 被 Shewanella 還原成 TMA；生乳室溫變酸、冷藏變苦；平酸罐不膨；硫化物腐敗的 H₂S 與鐵生成黑色 FeS；PA3679 比肉毒桿菌耐熱，用來驗證殺菌。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mspmap-tour-cans.svg",
+            "alt": "四種罐頭的外觀與內容物。正常罐：兩端微凹。平酸罐：Geobacillus stearothermophilus 產酸不產氣，罐平，內容物 pH 下降、變酸。膨罐：嗜熱厭氧菌產生 H₂ 與 CO₂，兩端鼓起，內容物有乳酪味或酪酸味。硫化物腐敗：Desulfotomaculum 產生 H₂S 被內容物吸收，罐平，內容物變黑、臭蛋味。硫化物罐的 H₂S 與鐵生成黑色的 FeS。三種腐敗都由嗜熱孢子造成，罐頭存放在約 43 °C 以上（最適 50–55 °C）時才發作。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "罐不膨不代表沒壞。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-contamination",
+     "title": "病原與污染：食品中毒的類型、主要病原菌與污染路徑",
+     "principle": "前一課看長了會變壞；這一課看長了會致病。先分怎麼生病：吃進活菌在腸內感染、吃進食品裡已做好的毒素，或吃進活菌後在腸內產毒，類型決定加熱有沒有用。再認是誰，接著問它怎麼進到食品、在哪一步變多；每一項控制都對到它擋的那一段：防止污染、防止增殖、殺滅。最後套到禽肉與海鮮。",
+     "stops": [
+      {
+       "lesson": "micro-infection-intoxication",
+       "name": "食品中毒的類型",
+       "after": null,
+       "link": "起點：先問造成病的是活菌還是毒素、毒素在食品裡還是在腸內做出來；加熱能不能救、潛伏期長短都由此決定。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-pathogen-profiles",
+       "name": "主要病原菌對照",
+       "after": "micro-infection-intoxication",
+       "link": "上一節分出感染型、毒素型與腸內產毒型；這一節把主要病原菌放進同一張表，從各自的性質（耐冷、嗜鹽、產孢子、感染劑量低）推出常見食品與控制方法。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-contamination-chain",
+       "name": "污染來源與控制",
+       "after": "micro-pathogen-profiles",
+       "link": "前兩節知道怎麼生病、是誰；這一節問它怎麼進到食品、在哪一步變多：中毒要同時有污染、增殖、沒被殺滅三個條件，控制就是各擋一個。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-poultry-contamination",
+       "name": "禽肉：沙門氏菌與彎曲桿菌",
+       "after": "micro-contamination-chain",
+       "link": "上一節的三個條件套到禽肉：兩種菌都住在禽類腸道，屠宰時從腸道與羽毛沾上屠體；牧場、屠宰場、廚房各擋一段。"
+      },
+      {
+       "lesson": "micro-seafood-hazard-evidence",
+       "name": "海鮮：弧菌、組織胺與病毒",
+       "after": "micro-poultry-contamination",
+       "link": "同一個架構換到海鮮：海水裡原有的弧菌要擋離水後的增殖，污水帶來的病毒要擋水域來源，魚肉裡細菌做出的組織胺加熱也除不掉。"
+      }
+     ],
+     "tour": {
+      "lead": "在「它是誰 → 它怎麼活 → 它怎麼變多 → 食品的條件讓誰能長」之後，這一課是長了的後果之一：致病。先分中毒的類型、認識主要病原，再看病原怎麼進到食品、在哪一步變多、為什麼沒被殺死，每一環對一道防線，最後套到禽肉與海鮮。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mctmap-map-all.svg",
+       "alt": "這一課的導覽圖：食品怎麼讓人生病，是一條鏈。先分中毒類型（感染型、毒素型、毒素媒介感染），再認識主要病原與它們的性質；接著是中毒的三個條件：病原進入食品、在食品中增殖或產毒、吃之前沒被殺滅，每一環各有一道防線；最後把三環套到禽肉與海鮮。第 1 節講類型，第 2 節講病原對照，第 3 節講污染來源與三道防線，第 4 節講禽肉的沙門氏菌與彎曲桿菌，第 5 節講海鮮的弧菌、組織胺與病毒。",
+       "width": 660,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "怎麼生病：活菌還是毒素",
+        "body": "感染型吃下活菌、在腸道定殖；毒素型吃下食品中現成的毒素；毒素媒介感染吃下大量活菌、在腸道產毒。型別決定潛伏期與再加熱能不能補救。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-types.svg",
+            "alt": "三型食品中毒的分界，每一列由左到右是食品、吃下、腸道。感染型：食品裡有少量活菌，吃下後菌在腸道定殖、增殖或侵入黏膜。毒素型：菌在食品中增殖並分泌毒素（橘色），吃下的是現成毒素，腸道裡只有毒素在作用，菌死活都一樣。毒素媒介感染：食品裡有大量活菌但沒有毒素，吃下後菌在腸道中形成孢子時才產生毒素。",
+            "width": 460,
+            "height": 372
+           }
+          ],
+          "caption": "毒素在食品中還是腸道中形成，分出三型。"
+         }
+        ]
+       },
+       {
+        "label": "是誰：性質決定食品與控制",
+        "body": "依革蘭氏染色、孢子與需氧性分群；耐冷、嗜鹽、產孢、致病量低這些性質，直接指出它出現在哪種食品、要怎麼擋。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-groups.svg",
+            "alt": "食品病原分四群。革蘭氏陰性、不產孢的桿菌：沙門氏菌、彎曲桿菌、大腸桿菌 O157:H7、腸炎弧菌、耶氏桿菌、志賀氏菌，怕乾燥與冷凍，多為感染型。革蘭氏陽性、不產孢：金黃色葡萄球菌、李斯特菌，耐乾、耐鹽。革蘭氏陽性產孢桿菌：肉毒桿菌、產氣莢膜梭菌、仙人掌桿菌，孢子耐過烹煮，多為毒素型或毒素媒介感染。病毒：諾羅病毒、A 型肝炎病毒，不在食品中增殖。",
+            "width": 460,
+            "height": 350
+           }
+          ],
+          "caption": "先分細菌與病毒，細菌再依革蘭氏染色與孢子分群。"
+         }
+        ]
+       },
+       {
+        "label": "三個條件同時成立才中毒",
+        "body": "病原從土壤與水、動物腸道、人、器具與生食進入食品；在 7–60 °C 增殖或產毒；吃之前沒被殺滅。少一環就不會中毒。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-sources.svg",
+            "alt": "五個污染來源的箭頭都指向中央的食品。土壤與水：孢子菌、弧菌。動物腸道與外皮：沙門氏菌、彎曲桿菌。人：金黃色葡萄球菌、諾羅病毒。器具與生物膜：李斯特菌。生食傳到熟食：交叉污染，可帶任何一種病原。",
+            "width": 460,
+            "height": 360
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-three.svg",
+            "alt": "食品中毒的三個條件排成一條鏈：病原進入食品（污染）、在食品中增殖或產毒、吃之前沒被殺滅，三環都成立才發生食品中毒。每一環下方是擋它的防線：防止污染、防止增殖、殺滅。任何一環被擋住，鏈就斷了。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "五個來源匯到食品；三環都成立才中毒。"
+         }
+        ]
+       },
+       {
+        "label": "三道防線各擋一環",
+        "body": "防止污染（洗手、生熟分開）、防止增殖（冷藏 7 °C 以下、保溫 60 °C 以上）、殺滅（中心 70 °C 以上）。孢子與耐熱毒素只能擋在增殖之前。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-triad.svg",
+            "alt": "三道防線並排成三欄。防止污染：要洗手、要新鮮、要生熟食分開。防止增殖：要注意保存溫度，冷藏 7 °C 以下、保溫 60 °C 以上。殺滅：要澈底加熱，中心 70 °C 以上。五要原則分到三道防線之下。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "五要原則分屬三道防線。"
+         }
+        ]
+       },
+       {
+        "label": "禽肉：兩菌沿屠宰線進入",
+        "body": "沙門氏菌與彎曲桿菌住在禽類腸道，經燙毛、脫毛、取內臟、冷卻沾到屠體，到廚房再經砧板交叉污染；靠屠宰衛生、生熟分開與煮透。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-poultry.svg",
+            "alt": "禽肉沿屠宰線的污染點：活禽腸道帶沙門氏菌與彎曲桿菌，經燙毛、脫毛、取內臟、冷卻，每一步都會讓腸道內容物與外皮的菌在屠體間傳開；到了廚房，生肉的菌再經砧板與手交叉污染熟食，最後靠充分加熱殺滅。",
+            "width": 364,
+            "height": 214
+           }
+          ],
+          "caption": "燙毛、脫毛、取內臟、冷卻都會讓菌在屠體間傳開。"
+         }
+        ]
+       },
+       {
+        "label": "海鮮：弧菌、組織胺與病毒",
+        "body": "腸炎弧菌原本住在海水，離水後增殖；鯖科魚的組織胺耐熱、煮不掉；雙殼貝濃縮諾羅病毒。各自對準它的性質擋：低溫、冰藏、水域管理與加熱。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mctmap-tour-seafood.svg",
+            "alt": "海鮮的三類危害各成一欄。腸炎弧菌：海水原生、嗜鹽，離水後在溫暖下快速增殖，靠低溫與加熱擋。組織胺：鯖科魚的組胺酸被細菌的組胺酸脫羧酶轉成組織胺，耐熱，煮不掉，只能捕撈後立即冰藏。諾羅病毒：雙殼貝濾水時濃縮糞便污染的病毒，不在食品中增殖，靠採收水域管理與加熱擋。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "三類危害各有各的擋法。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-control",
+     "title": "控制微生物：D 值、z 值、F 值、非熱殺菌與防腐劑",
+     "principle": "前面知道誰會長、誰會致病；這一課是人怎麼擋。目標是把菌數降到夠低，或讓剩下的長不起來。加熱下的死亡按比例進行：每過一個 D 值存活數剩十分之一；溫度每升一個 z 值，D 值變為十分之一；把整個製程換算成一個數就是 F 值，12D 與商業滅菌用它來訂。不加熱也能殺（高壓、照射），不殺只抑則靠防腐劑。",
+     "stops": [
+      {
+       "lesson": "micro-decimal-reduction",
+       "name": "D 值與對數減量",
+       "after": null,
+       "link": "起點：「生長」課的世代時間是每代乘二；加熱下的死亡方向相反、一樣按比例：每過一個 D 值存活數乘十分之一，所以用對數來算減了多少。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-z-temperature",
+       "name": "z 值與溫度",
+       "after": "micro-decimal-reduction",
+       "link": "上一節的 D 值只在一個溫度成立；這一節讓溫度變動：溫度升高一個 z 值，D 值縮為十分之一，也因此高溫短時間能殺菌又保住品質。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-thermal-process",
+       "name": "F 值、12D、巴氏殺菌與商業滅菌",
+       "after": "micro-z-temperature",
+       "link": "有了 D 值與 z 值，就能把整個加熱製程換算成一個數（F 值）；這一節用它訂低酸性罐頭的 12D，並分清巴氏殺菌與商業滅菌各殺到哪裡、之後還要配什麼。"
+      },
+      {
+       "lesson": "micro-nonthermal",
+       "name": "非熱殺菌",
+       "after": "micro-thermal-process",
+       "link": "前三節用熱殺菌；這一節換成高壓、脈衝電場、照射、紫外光與電漿，看各自打壞細胞的哪個部位、為什麼孢子特別難殺，減量仍用 D 值來算。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-preservatives",
+       "name": "化學防腐劑",
+       "after": "micro-nonthermal",
+       "link": "殺菌把菌數降下來，防腐劑則讓殘存的菌長不起來；這一節看弱酸、亞硝酸鹽、亞硫酸鹽、乳酸鏈球菌素與納他黴素各打在哪裡、對誰有效。",
+       "foundation": true
+      }
+     ],
+     "tour": {
+      "lead": "在「它是誰 → 它怎麼活 → 它怎麼變多 → 食品的條件讓誰能長 → 長了的後果 → 人怎麼擋」這條鏈上，這一課是「人怎麼擋」：目標是把菌數降到夠低，或讓剩下的長不起來。先算定溫加熱殺多少（D）、溫度怎麼改變它（z）、整個製程合起來夠不夠（F、12D），再看不加熱的殺法，最後是不殺只抑的防腐劑。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mcomap-map-all.svg",
+       "alt": "這一課的導覽圖：人怎麼擋微生物，是一條鏈。目標是把菌數降到夠低，或讓剩下的長不起來；定溫加熱時 log 存活菌數對時間成直線，每過一個 D 值剩十分之一；溫度每升一個 z 值，D 變為十分之一；把整個製程換成一個 F 值，分成巴氏殺菌與商業滅菌；不加熱的殺法用高壓、電場、照射與紫外光；化學防腐劑不殺菌，只讓剩下的菌長不起來。第 1 節講 D 值，第 2 節講 z 值，第 3 節講 F 值、12D、巴氏殺菌與商業滅菌，第 4 節講非熱殺菌，第 5 節講化學防腐劑。",
+       "width": 660,
+       "height": 280
+      },
+      "steps": [
+       {
+        "label": "加熱下的死亡是對數的",
+        "body": "定溫下每個細胞死的機率相同，log 存活菌數對時間成直線；每過一個 D 值剩十分之一，L＝t／D 與起始菌數無關。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-dots.svg",
+            "alt": "三格方框代表同一份樣品加熱前後。第一格 100 個活細胞（綠點）。在定溫下加熱一段時間後，每個細胞被殺死的機率都是 90%，第二格只剩 10 個綠點，其餘 90 個變成灰色叉（死細胞，不能再長成菌落）。再加熱同樣長的時間，10 個中又死 90%，第三格剩 1 個。每段相同時間死掉的是同一比例，不是同一個數目。",
+            "width": 460,
+            "height": 300
+           },
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-dcurve.svg",
+            "alt": "存活曲線，縱軸 log 存活菌數 2 到 6，橫軸加熱時間 0 到 16 分鐘，115 °C。直線由 6 降到 2，每降 1 格（一個對數週期，菌數剩十分之一）所走的橫向距離都相同，就是 D 值，這裡 D＝4.0 分鐘；直線的斜率是 −1／D。",
+            "width": 460,
+            "height": 320
+           }
+          ],
+          "caption": "每個細胞死的機率相同，所以每過一個 D 剩十分之一。"
+         }
+        ]
+       },
+       {
+        "label": "溫度改變 D",
+        "body": "升高一個 z 值，D 變為十分之一：D₂＝D₁×10^((T₁ − T₂)／z)。菌的 z 約 10 °C，品質反應的 z 大得多，所以高溫短時間保留較多品質。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-trc.svg",
+            "alt": "耐熱曲線：橫軸溫度 105 到 125 °C，縱軸 log D 由 −0.5 到 1.8。五個點（105、110、115、120、125 °C 的 log D＝1.60、1.10、0.60、0.10、−0.40）落在一條向下的直線上。橘色階梯標出：由 105 °C 升到 115 °C，log D 由 1.60 降到 0.60，正好降 1（D 變為十分之一），所跨的溫度 10 °C 就是 z 值。直線斜率是 −1／z。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "log D 對溫度是直線；降一格所跨的溫度＝z。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-window.svg",
+            "alt": "加熱時間（對數）對溫度的示意圖。黑線是「剛好殺到目標」所需的時間，斜率陡（z＝10 °C）；橘線是「維生素損失達上限」的時間，斜率緩（z＝25 °C）。兩線在中溫交叉。黑線以上才殺得夠，橘線以下品質才可接受，兩者同時成立的是右側高溫的綠色區：高溫短時間（綠點）落在綠區；低溫長時間（灰點）在黑線上但高過橘線，殺夠了，品質卻損失太多。",
+            "width": 460,
+            "height": 350
+           }
+          ],
+          "caption": "兩種 z 不同，高溫端出現殺夠又保品質的區域。"
+         }
+        ]
+       },
+       {
+        "label": "整個製程換成一個數",
+        "body": "F＝n×D，以 121.1 °C、z＝10 °C 為基準記為 F₀；低酸罐頭以肉毒桿菌孢子減 12 個對數週期（12D）設計。巴氏殺菌只殺營養細胞，商業滅菌使剩下的菌在常溫下長不起來。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-process.svg",
+            "alt": "整個製程換成一個數的簡圖。左邊是一條存活曲線，橘色短線標出每一個 D，F＝n×D：減幾個對數週期就乘幾個 D。右邊兩個方框：巴氏殺菌 100 °C 以下，只殺營養細胞，產品要冷藏；商業滅菌（低酸罐頭以肉毒桿菌孢子為目標、121.1 °C）使剩下的菌在常溫下長不起來。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "整個製程換成一個 F 值，再分巴氏殺菌與商業滅菌。"
+         }
+        ]
+       },
+       {
+        "label": "不加熱的殺法",
+        "body": "高壓、脈衝電場打膜與蛋白質，游離輻射與紫外光打 DNA；減量一樣用 D 值算，內生孢子最難殺。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-nonthermal.svg",
+            "alt": "四種非熱殺菌的物理因子與標的。高壓處理以 400–600 MPa 靜水壓作用於細胞膜、核糖體與蛋白質；脈衝電場以 10–50 kV/cm 的短脈衝打穿細胞膜；游離輻射（γ 射線、電子束、X 射線）打斷 DNA，並經水產生的羥自由基間接傷 DNA；紫外光 UV-C 254 nm 使 DNA 形成胸腺嘧啶二聚體，只作用於表面。四者都不靠升溫。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "四種非熱殺菌各打一個標的。"
+         }
+        ]
+       },
+       {
+        "label": "不殺只抑",
+        "body": "防腐劑多半不殺菌，而是讓殘存的菌長不起來：弱酸靠未解離型穿膜，亞硝酸鹽、亞硫酸鹽、乳酸鏈球菌素與納他黴素各有標的。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mcomap-tour-preserv.svg",
+            "alt": "防腐劑作用在細胞的哪裡。左邊是細菌：① 弱酸（己二烯酸、苯甲酸、丙酸）以未解離態穿過細胞膜，在胞內解離成 H⁺ 與陰離子；② 亞硝酸鹽生成的一氧化氮 NO 進入細胞，破壞含鐵硫的酵素；③ 亞硫酸鹽以分子態 SO₂ 進入，與雙硫鍵、NAD⁺ 等反應；④ nisin 結合膜上的 lipid II 並打孔；⑤ 溶菌酶水解細胞壁肽聚醣。右邊是真菌：⑥ 鏈黴菌素（natamycin）結合膜上的麥角固醇。",
+            "width": 460,
+            "height": 340
+           }
+          ],
+          "caption": "防腐劑打在細胞的不同位置。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-detection",
+     "title": "檢測：培養、指標菌、MPN、PCR 與溯源",
+     "principle": "擋了之後要知道擋住沒有；這一課是怎麼知道。先把菌養出來、分成純培養；病原太少、太難驗，就用指標菌代表污染；數量少時用多管發酵估最確數；不想等它長，就直接找它的基因（PCR、qPCR）；最後問是哪一種、是不是同一株，才能把病人、食品與工廠連起來。",
+     "stops": [
+      {
+       "lesson": "micro-pure-culture",
+       "name": "純培養與培養基",
+       "after": null,
+       "link": "起點：檢測從培養開始：在平板上劃線分出單一菌落得到純培養，再用選擇性培養基壓住不要的菌、用鑑別性培養基讓目標菌現出顏色。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-indicator-organisms",
+       "name": "指標微生物",
+       "after": "micro-pure-culture",
+       "link": "上一節的選擇與鑑別培養基，就是驗指標菌的工具；這一節講為什麼驗大腸桿菌群、糞便大腸桿菌群與大腸桿菌，以及各自能說明什麼。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-mpn",
+       "name": "MPN 最確數",
+       "after": "micro-indicator-organisms",
+       "link": "大腸桿菌群數量少、樣品又是液體時，平板數不準；這一節用多管發酵看陽性管的組合，依卜瓦松分布推出最確數（MPN）。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-qpcr-evidence",
+       "name": "PCR 與 qPCR",
+       "after": "micro-mpn",
+       "link": "前三節都要等菌長出來；PCR 跳過培養，直接放大目標基因：引子選出目標、每循環加倍，qPCR 再由螢光越過閾值的循環數回推起始量。它量的是 DNA，不分死活。"
+      },
+      {
+       "lesson": "micro-outbreak-evidence",
+       "name": "菌種鑑定、菌株比對與溯源",
+       "after": "micro-qpcr-evidence",
+       "link": "上一節只知道樣品裡有某段基因；這一節問是哪一種、是不是同一株：鑑定到種用生化反應、16S rRNA 定序或質譜，種以下要分型，才能把病人、食品與工廠連起來。"
+      }
+     ],
+     "overview": "micro-measurement-overview",
+     "extras": [
+      {
+       "lesson": "micro-pcr-viability",
+       "name": "PCR 與活菌"
+      },
+      {
+       "lesson": "micro-pcr-control-evidence",
+       "name": "PCR 的對照"
+      },
+      {
+       "lesson": "micro-isolate-confirmation",
+       "name": "分離株確認"
+      }
+     ]
+    },
+    {
+     "id": "micro-haccp-validation",
+     "title": "食品安全管理：HACCP、確效、微生物標準與風險評估",
+     "principle": "知道怎麼擋、怎麼驗之後，這一課是怎麼管。成品抽驗抓不完，所以改管製程：先找出危害、在重要管制點設界限（HACCP），再證明這些界限真的有效（確效、監測、查核）；合格線用微生物標準與採樣計畫寫成數字；最後用預測微生物學預先估菌量，接到風險評估。",
+     "stops": [
+      {
+       "lesson": "micro-haccp",
+       "name": "HACCP：危害分析與重要管制點",
+       "after": null,
+       "link": "起點：成品抽驗抓不完，所以改管製程：逐步驟找出危害，只在非管不可的步驟設重要管制點，再為每一點訂管制界限、監測與矯正措施。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-process-validation",
+       "name": "製程確效：確效、監測與查核",
+       "after": "micro-haccp",
+       "link": "上一節為管制點訂了界限；這一節問界限憑什麼有效：確效先證明做得到，監測看現場有沒有守住，查核回頭看整套系統有沒有照做。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-criteria-sampling",
+       "name": "微生物標準與採樣計畫",
+       "after": "micro-process-validation",
+       "link": "前兩節管製程；這一節回到成品的合格線：微生物標準寫明驗哪種菌、採幾件、容許幾件超過，也說明抽樣為什麼不能證明整批沒有。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-risk-integration",
+       "name": "預測微生物學與風險評估",
+       "after": "micro-criteria-sampling",
+       "link": "前三節訂了管制點與合格線；這一節用模型預先估：一級模型描述菌數隨時間的變化，二級模型加進溫度、pH，再接上劑量反應，得到風險。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "micro-spoilage-indicators",
+       "name": "腐敗、危害與指標的判讀",
+       "follows": 3
+      },
+      {
+       "lesson": "micro-sampling-probability",
+       "name": "抽樣機率",
+       "follows": 3
+      }
+     ],
+     "tour": {
+      "lead": "在「它是誰 → 它怎麼活 → 它怎麼變多 → 食品的條件讓誰能長 → 長了的後果 → 人怎麼擋 → 怎麼知道」這條鏈上，這一課是「怎麼管」：驗成品抓不到少數污染，所以改管製程，找出危害並在重要管制點設界限（HACCP），再證明界限真的有效。接著用數字訂合格線與採樣計畫，最後用模型事先估計菌量與生病的風險。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mhmap-map-all.svg",
+       "alt": "這一課的導覽圖：人怎麼管食品裡的微生物，是一條四格的鏈。檢驗成品抓不到少數污染，所以改管製程，找出危害並在重要管制點設界限（第 1 節 HACCP）；再證明管制點真的有效，並每批監測、定期查核（第 2 節製程確效）；用數字訂合格線，規定一批抽幾件、怎麼判定（第 3 節微生物標準與採樣計畫）；最後用模型事先估計菌量與生病的風險（第 4 節預測微生物學與風險評估）。每一格下方掛著它的節號。",
+       "width": 660,
+       "height": 230
+      },
+      "steps": [
+       {
+        "label": "驗成品抓不完",
+        "body": "一批 100 包只有 1 包帶病原，抽 10 包全陰性的機率約 90%：安全不能靠驗出來，要在製程中做出來。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-sample.svg",
+            "alt": "一批 100 包豆乾畫成 10 × 10 的方格，其中只有 1 包帶有病原（橘色）。隨機抽 10 包檢驗（粗框），這 10 包剛好都沒抽到那一包的機率是 0.99 的 10 次方，約 90%，所以這批多半會被判為合格。下方結論：檢驗成品抓不到少數污染，安全要在製程中做出來。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "1% 帶病原，抽 10 包全陰性的機率約 90%。"
+         }
+        ]
+       },
+       {
+        "label": "改管製程：HACCP",
+        "body": "前提計畫管一般污染；HACCP 先做危害分析，只在必要的步驟設 CCP，配上界限、監測、矯正、查核與紀錄七原則。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-steps.svg",
+            "alt": "HACCP 的十二個步驟分成兩段。上段是五項準備：1 組成 HACCP 小組，2 描述產品，3 寫出預定用途與消費者，4 畫流程圖，5 到現場核對流程圖。下段是七原則，也就是步驟 6 到 12：① 危害分析，② 決定重要管制點，③ 訂定管制界限，④ 建立監測，⑤ 建立矯正措施，⑥ 建立查核，⑦ 建立紀錄與文件。七原則再分三組：①② 管什麼、在哪管；③④⑤ 怎麼管、失控怎麼辦；⑥⑦ 證明有效、留下紀錄。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "十二步驟：五項準備，加上七原則。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-doukan.svg",
+            "alt": "豆乾製程的流程圖，由上到下：黃豆驗收、浸泡磨漿、煮漿、凝固、壓榨成型、滷煮、冷卻、添加防腐劑與真空包裝、冷藏貯運。右邊標出重要管制點與管制界限：滷煮是 CCP 1，中心溫度 74 °C 以上、15 秒，殺死營養細胞；冷卻是 CCP 2，由 57 °C 起 2 小時內降到 21 °C、共 6 小時內降到 5 °C；己二烯酸添加是 CCP 3，2.0 g/kg 以下；冷藏貯運是 CCP 4，7 °C 以下並訂有效期限，擋住蛋白分解型肉毒桿菌、壓慢其他產孢菌。黃豆驗收的黴菌毒素與異物交給供應商管理等前提計畫。底部說明：冷藏也可改成包裝後再加熱。",
+            "width": 460,
+            "height": 470
+           }
+          ],
+          "caption": "豆乾的四個 CCP，各對準一個危害。"
+         }
+        ]
+       },
+       {
+        "label": "證明管制點真的有效",
+        "body": "確效在實施前證明做得到（低酸罐頭 F₀＝12×0.21＝2.52 min），監測每批看有沒有照做，查核定期檢查系統是否一直有效。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-when.svg",
+            "alt": "一條時間軸上的三個問題。設計時、全面實施之前做確效，回答「這樣做有沒有效」；每批生產時做監測，回答「現在有沒有照做」；事後與定期做查核，回答「系統是否一直照計畫運作」。時間軸上方是時間點，下方是執行的人：確效由管制小組或熱處理專家，監測由現場操作人員，查核由品保或管制小組。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "確效、監測、查核：三個時間點，三個問題。"
+         }
+        ]
+       },
+       {
+        "label": "用數字訂合格線",
+        "body": "標準是法規、規格是買賣契約；採樣計畫以 n、c、m、M 判定整批允收或拒收，但抽驗只能以機率擋下壞批。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-threeclass.svg",
+            "alt": "三級採樣計畫，以乾酪的大腸桿菌為例：n 等於 5、c 等於 2、m 等於 10、M 等於 100 MPN/g。橫軸是對數尺度的每件菌數，分三區：m 以下合格；m 到 M 之間勉強可接受，最多容許 c 件；超過 M 不合格，一件都不容許。五件結果 3、15、小於 3、40、8：15 與 40 落在中間區，共 2 件，不超過 c，沒有一件超過 100，所以允收。",
+            "width": 460,
+            "height": 290
+           }
+          ],
+          "caption": "三級採樣計畫：m 與 M 之間最多容許 c 件。"
+         }
+        ]
+       },
+       {
+        "label": "事先算菌量與風險",
+        "body": "預測模型算出食品從生產到食用的菌量，接上劑量反應成為風險評估，再反推製程與保存期限。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mhmap-tour-chain.svg",
+            "alt": "暴露評估把各段接起來的算例。起始 0.1 CFU/g，儲存 4 小時，世代時間 4 小時，生長 1 代成為 0.2 CFU/g；食用 50 g，劑量 d 等於 10 個；代入指數劑量反應模型，r 等於 0.002，感染機率 P 等於 1 減 e 的負 0.02 次方，等於 0.0198，約 2%。",
+            "width": 354,
+            "height": 170
+           }
+          ],
+          "caption": "模型逐段算菌量，在暴露評估接上風險評估。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-fermentation",
+     "title": "發酵：從原料到風味的一條鏈",
+     "principle": "每一種發酵食品都走同一條鏈：原料的糖能不能直接用，不能就先由麴菌、麥芽或納豆菌的酵素切開；再由酵母產乙醇、乳酸菌產酸；鹽、酸、氧與溫度篩出誰勝出；風味來自酵素切出的小分子、微生物代謝產物與梅納反應；安全疑慮也依鏈上哪一步出問題來找。這條鏈就是考題「製程、原料、風味、微生物、安全」的答題順序。",
+     "stops": [
+      {
+       "lesson": "micro-ferment-raw",
+       "name": "原料與糖化",
+       "after": null,
+       "link": "起點：發酵菌只能吃小分子。乳糖、葡萄糖可以直接發酵；澱粉與蛋白質要先由麴菌、麥芽或納豆菌的酵素切開，切的時間點決定製程是分段還是並行。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-ferment-roles",
+       "name": "三群微生物的分工",
+       "after": "micro-ferment-raw",
+       "link": "上一節說誰負責切開；這一節把參與的菌分成三群：黴菌供酵素，酵母產乙醇與 CO₂，細菌產酸（乳酸菌、醋酸菌）或分泌蛋白酶（納豆菌）。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-starter-cultures",
+       "name": "發酵種與菌相的篩選",
+       "after": "micro-ferment-roles",
+       "link": "知道每群菌做什麼之後，問題是怎麼讓對的菌勝出：接種發酵種或回接，再用鹽、酸、氧、溫度與乙醇當篩子，菌相跟著演替；乳酸菌產酸同時壓住雜菌。"
+      },
+      {
+       "lesson": "micro-ferment-flavor",
+       "name": "風味的三個來源",
+       "after": "micro-starter-cultures",
+       "link": "菌相定了，風味就有了來源：酵素切出的胺基酸與糖、微生物的代謝產物（酸、醇、酯），以及熟成與加熱時的梅納反應。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-ferment-safety",
+       "name": "發酵食品的安全疑慮",
+       "after": "micro-ferment-flavor",
+       "link": "最後一環是安全：沿著同一條鏈找哪一步會出問題，菌種與原料（黴菌毒素）、發酵中（生物胺、胺基甲酸乙酯）、篩子不夠（減鹽、酸化慢）與加熱後殘存的孢子。",
+       "foundation": true
+      }
+     ],
+     "overview": "micro-fermentation-overview"
+    },
+    {
+     "id": "micro-koji-foods",
+     "title": "傳統發酵食品：同一條鏈套到每一種食品",
+     "principle": "每一種發酵食品都是同一條鏈，差別只在原料要不要切、由誰切，以及用什麼篩子選菌。乳與葡萄汁的糖可直接發酵；啤酒先糖化再發酵，清酒邊糖化邊發酵；醬油與味噌靠麴菌切開，再用高鹽只留耐鹽的乳酸菌與酵母；納豆不加鹽，靠蒸煮與高溫讓納豆菌勝出。",
+     "stops": [
+      {
+       "lesson": "micro-fermented-milk",
+       "name": "發酵乳與乳酪",
+       "after": null,
+       "link": "起點：最簡單的一條鏈：乳糖可以直接發酵，乳酸菌產酸讓酪蛋白在等電點凝固；乳酪另外用凝乳酶切酪蛋白，再靠熟成切出風味。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-wine-beer-vinegar",
+       "name": "葡萄酒、啤酒與醋",
+       "after": "micro-fermented-milk",
+       "link": "葡萄汁的糖可直接給酵母，大麥的澱粉要先靠麥芽糖化再發酵（分段）；醋則在酒精發酵之後，再讓醋酸菌把乙醇氧化成醋酸。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-sake-template",
+       "name": "清酒、米酒與高粱酒",
+       "after": "micro-wine-beer-vinegar",
+       "link": "清酒同樣是米澱粉，但不先糖化完：麴菌一邊切、酵母一邊發酵（並行複發酵），酒母的乳酸先把醪酸化，才能釀到約 20% 的乙醇。"
+      },
+      {
+       "lesson": "micro-soy-sauce-template",
+       "name": "醬油",
+       "after": "micro-sake-template",
+       "link": "醬油的原料多了蛋白質：麴菌的蛋白酶把大豆與小麥切成胺基酸，再加約 18% 的鹽，只留耐鹽的乳酸菌與酵母，熟成與加熱時的梅納反應給顏色與香氣。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-miso-template",
+       "name": "味噌",
+       "after": "micro-soy-sauce-template",
+       "link": "味噌和醬油同一條鏈，但鹽較低、醪是固體，麴的種類（米、麥、豆）決定甜鹹與顏色；減鹽時篩子變弱，要另外控制雜菌。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-natto-template",
+       "name": "納豆",
+       "after": "micro-miso-template",
+       "link": "納豆是不加鹽的例外：蒸大豆殺掉大部分營養細胞，高量接種納豆菌在約 40 °C 好氧發酵，蛋白酶給鮮味、γ-PGA 給黏絲，也因為沒有鹽，要特別注意孢子菌。"
+      }
+     ],
+     "extras": [
+      {
+       "lesson": "carb-yogurt-lactose-fate",
+       "name": "發酵乳的乳糖去向",
+       "follows": 1
+      },
+      {
+       "lesson": "micro-fermented-milk-evidence",
+       "name": "發酵乳的品質研究",
+       "follows": 1
+      },
+      {
+       "lesson": "micro-sake-role-network",
+       "name": "清酒三菌分工的關係圖",
+       "follows": 3
+      },
+      {
+       "lesson": "micro-community-metabolism",
+       "name": "混合菌群的代謝互動",
+       "follows": 3
+      },
+      {
+       "lesson": "micro-soy-fermentation-evidence",
+       "name": "醬油混合接種的香氣",
+       "follows": 4
+      },
+      {
+       "lesson": "micro-miso-salt-evidence",
+       "name": "減鹽味噌的證據",
+       "follows": 5
+      },
+      {
+       "lesson": "micro-natto-ammonia",
+       "name": "納豆的氨味來源",
+       "follows": 6
+      }
+     ],
+     "tour": {
+      "lead": "這一課把「發酵」課那一條鏈（原料 → 切開 → 分工 → 篩選 → 風味 → 安全）套到六節傳統發酵食品。每一種食品都是同一條鏈，差在原料要不要切、誰切、用什麼篩選；六節由簡到繁排列。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mkmap-map-all.svg",
+       "alt": "這一課的導覽圖是一張表：六種發酵食品由簡到繁排成六列，六欄是同一條鏈的六環：原料、切開、分工、篩選、風味、安全。第 1 節發酵乳：乳糖由乳酸菌自己切，篩選靠酸。第 2 節葡萄酒、啤酒與醋：葡萄糖不用切、麥芽澱粉由麥芽自己切，分工是酵母與醋酸菌。第 3 節清酒：米澱粉由麴菌邊切邊發酵，分工是麴酵素供糖給酵母、酒母乳酸菌先酸化，篩選靠酸與乙醇。第 4 節醬油：大豆與小麥由麴菌切，篩選靠 18% 鹽，分工是耐鹽乳酸菌與耐鹽酵母。第 5 節味噌：同一條鏈，鹽 5–13%。第 6 節納豆：大豆蛋白由納豆菌自己切，篩選靠蒸煮與約 40 °C。差別集中在切開與篩選兩欄。",
+       "width": 720,
+       "height": 300
+      },
+      "steps": [
+       {
+        "label": "同一條鏈，同一個答題順序",
+        "body": "導覽圖每一列是一種食品，每一欄是鏈上一環。考哪一種發酵食品，都照原料、製程（含切開）、微生物分工、風味三來源、安全疑慮的順序寫。",
+        "sections": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6
+        ]
+       },
+       {
+        "label": "不用麴：乳糖與葡萄糖",
+        "body": "乳酸菌自己切乳糖，葡萄汁的糖酵母直接用；篩選靠酸或 SO₂ 與乙醇。啤酒的澱粉由麥芽自己的酵素先糖化、再接酵母；醋再加一段好氧的醋酸菌。",
+        "sections": [
+         1,
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s1-lac.svg",
+            "alt": "乳糖在乳酸菌細胞內的去向。乳糖被運進細胞，由 β-半乳糖苷酶水解成葡萄糖與半乳糖；葡萄糖經糖解變成兩個丙酮酸，再還原成兩個乳酸。嗜熱鏈球菌多數只用葡萄糖那一半，把半乳糖排出細胞，所以優格留有半乳糖。",
+            "width": 447,
+            "height": 192
+           }
+          ],
+          "caption": "乳糖由乳酸菌自己切開，鏈最短。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s2-three.svg",
+            "alt": "葡萄酒、啤酒與醋的鏈並排比較。葡萄酒：葡萄汁的葡萄糖與果糖直接給酵母，產生乙醇。啤酒：大麥是澱粉，先發芽製成麥芽，糖化時由麥芽自己的澱粉酶切成麥芽糖，煮沸後再給酵母，切開與發酵分兩段。醋：先由酵母把糖變成乙醇，再由醋酸菌在通氣下把乙醇氧化成醋酸，比酒多一段好氧的氧化。",
+            "width": 460,
+            "height": 330
+           }
+          ],
+          "caption": "葡萄酒直接發酵，啤酒先糖化，醋再加一段氧化。"
+         }
+        ]
+       },
+       {
+        "label": "麴菌切：清酒、醬油、味噌",
+        "body": "米、大豆與小麥是大分子，先在固態好氧下製麴，由麴菌的澱粉酶、蛋白酶切開。清酒邊切邊發酵，米酒、高粱酒再多一道蒸餾；醬油與味噌把麴泡進鹽裡，切好的糖與胺基酸交給耐鹽菌。",
+        "sections": [
+         3,
+         4,
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s4-cut.svg",
+            "alt": "麴菌在製麴時分泌的四類酵素與它們切出的小分子：蛋白酶與胜肽酶把蛋白質切成胜肽再切成胺基酸；澱粉酶把澱粉切成糊精再切成葡萄糖；麩醯胺酸酶把麩醯胺酸轉成麩胺酸並放出 NH₃；細胞壁分解酶從小麥細胞壁釋出阿魏酸。",
+            "width": 414,
+            "height": 192
+           }
+          ],
+          "caption": "麴菌的酵素切出糖、胺基酸與香氣前驅物。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s3-par.svg",
+            "alt": "清酒的並行複發酵與啤酒的分段發酵比較，兩張示意小圖。左邊清酒：麴酵素一邊切出葡萄糖，酵母一邊用掉，所以葡萄糖（藍線）一直維持低檔，乙醇（橘線）持續上升到 17–20%。右邊啤酒：糖化在發酵前完成，一開始糖（藍線）就很高，接種酵母後糖下降、乙醇上升，乙醇停在較低的濃度。",
+            "width": 460,
+            "height": 300
+           }
+          ],
+          "caption": "清酒邊切邊發酵：糖不累積，乙醇才能到 17–20%。"
+         }
+        ]
+       },
+       {
+        "label": "篩選決定分工",
+        "body": "鹽約 18% 使 aw 約 0.86，只留耐鹽乳酸菌與耐鹽酵母，由乳酸菌先降 pH、酵母再接手；味噌 12% 鹽在水相約 21%，篩選一樣強。",
+        "sections": [
+         4,
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s4-aw.svg",
+            "alt": "aw 的梯子：縱軸由上而下是 aw 1.00 到 0.60，右邊標各類微生物能生長的最低 aw：多數細菌 0.91、一般酵母 0.88、金黃色葡萄球菌 0.86、嗜鹽菌 0.75、耐滲透壓酵母 Z. rouxii 0.62。橘線是 18% 食鹽水的 aw 約 0.86：下限高於這條線的菌長不了，低於的還能長，金黃色葡萄球菌剛好在線上。",
+            "width": 460,
+            "height": 350
+           }
+          ],
+          "caption": "18% 鹽把 aw 壓到約 0.86：一般細菌與酵母被擋住。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s4-succ.svg",
+            "alt": "醬油醪中的演替示意：橫軸是熟成時間（共 6–8 個月），縱軸是活菌數（對數）與 pH。前期耐鹽乳酸菌 T. halophilus 先增加、產酸，pH 由約 6.5 降到約 5；乳酸菌下降時耐鹽酵母 Z. rouxii 增加、產乙醇與香氣；後期 Candida 增加、產酚類香氣。",
+            "width": 420,
+            "height": 310
+           }
+          ],
+          "caption": "鹽裡的接力：先乳酸菌產酸，再酵母產香。"
+         }
+        ]
+       },
+       {
+        "label": "菌自己切：納豆",
+        "body": "納豆沒有鹽也沒有酸，蒸煮先殺營養細胞，再大量接種納豆菌在約 40 °C 取勝；同屬的仙人掌桿菌也產孢子，是它的安全疑慮。",
+        "sections": [
+         6
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mkmap-s6-flow.svg",
+            "alt": "納豆的製程：大豆洗淨浸泡過夜；加壓約 1–1.5 bar 蒸煮 20–30 分鐘；冷卻到約 45 °C，噴灑納豆菌孢子液；在 40–45 °C 好氧、無鹽下發酵 18–24 小時；冷卻後在 7 °C 以下冷藏後熟。綠框是納豆菌工作的發酵，橘框是蒸煮：殺營養細胞、留下孢子。",
+            "width": 467,
+            "height": 186
+           }
+          ],
+          "caption": "一種菌、無鹽、一天：靠蒸煮與接種量取勝。"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "micro-biotics",
+     "title": "益生菌、微生物酵素與精準發酵",
+     "principle": "前兩課的微生物替人做食品；這一課的微生物本身或它做的東西就是產品。活菌吃進去要有益，得先講清楚定義與選菌株的條件；它在腸道憑什麼有用，靠競爭排除；不吃菌、只用它做的酵素，以乳糖酶為例；酵素怎麼量產；最後讓菌只做一種指定的成分，就是精準發酵。",
+     "stops": [
+      {
+       "lesson": "micro-biotics-evidence",
+       "name": "益生菌、益生質、合生元與後生元",
+       "after": null,
+       "link": "起點：微生物本身就是產品。先分清四個名詞各指什麼，再看選益生菌菌株的條件：菌數高不等於有效，要對到哪一株、吃多少、到不到得了腸道。"
+      },
+      {
+       "lesson": "micro-competitive-exclusion",
+       "name": "競爭排除",
+       "after": "micro-biotics-evidence",
+       "link": "上一節說益生菌要到得了腸道；這一節看它到了之後憑什麼有用：先占住附著位置與養分、產酸與細菌素，後來的病原就難以立足。"
+      },
+      {
+       "lesson": "micro-enzyme-evidence",
+       "name": "乳糖酶與無乳糖發酵乳",
+       "after": "micro-competitive-exclusion",
+       "link": "前兩節吃的是活菌；這一節不吃菌，只用它做的酵素：乳糖酶把乳糖切成葡萄糖與半乳糖，發酵種能用的糖變了，產酸快慢、甜味與褐變都跟著改變。"
+      },
+      {
+       "lesson": "micro-enzyme-production",
+       "name": "微生物酵素的生產",
+       "after": "micro-enzyme-evidence",
+       "link": "上一節用的乳糖酶從哪來：選一株安全、高產、會把酵素分泌到胞外的菌，用液態或固態發酵生產，再分離純化成製劑。",
+       "foundation": true
+      },
+      {
+       "lesson": "micro-precision-fermentation",
+       "name": "精準發酵與單細胞蛋白",
+       "after": "micro-enzyme-production",
+       "link": "上一節讓菌生產酵素；同樣的做法推到底：把指定蛋白質的基因放進宿主，讓它在發酵槽裡只做那一種成分；整個菌體當蛋白質來源，就是單細胞蛋白。",
+       "foundation": true
+      }
+     ],
+     "tour": {
+      "lead": "在「長了的好處：發酵、傳統發酵食品、益生菌與酵素」這一段，這一課把微生物本身當成產品：先把活的菌吃進去（益生菌、益生質、合生元與後生元），看它在腸道憑什麼擋得住病原（競爭排除）。接著不吃菌，只用它做出來的東西：乳糖酶把乳糖切開，這種酵素由篩選過的菌株在發酵槽量產再純化；最後把做法推到極致，讓菌只做一個指定成分（精準發酵），或乾脆吃菌體本身（單細胞蛋白）。",
+      "map": {
+       "img": "data/sugar-diagrams/b50-mbmap-map-all.svg",
+       "alt": "這一課的導覽圖：微生物本身就是產品，是一條鏈。先把活的菌吃進去（益生菌、益生質、合生元與後生元）；它在腸道占住位置、搶走養分並產生抑制物，使病原難以定殖（競爭排除）；接著不吃菌，只用它做的酵素，例如乳糖酶把乳糖切開；這種酵素由篩選過的菌株在發酵槽中量產再純化；最後把做法推到極致，讓菌只做一個指定成分（精準發酵），或直接吃菌體本身（單細胞蛋白）。第 1 節講益生菌家族與選株，第 2 節講競爭排除，第 3 節講乳糖酶，第 4 節講酵素的生產，第 5 節講精準發酵與單細胞蛋白。",
+       "width": 720,
+       "height": 248
+      },
+      "steps": [
+       {
+        "label": "活的菌吃進去：家族與選株",
+        "body": "益生菌是活的、足量、對宿主有健康效益的微生物；益生質是基質，合生元兩者合給，後生元是失活的製備物。效益與安全屬於特定菌株，菌數高只回答「有多少」。",
+        "sections": [
+         1
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-family.svg",
+            "alt": "益生菌家族的四個名詞：益生菌是活的微生物，益生質是給菌吃的基質，合生元是兩者合給，後生元是有意失活的菌體或其組件的製備物。四者的差別在於給進去的是什麼材料。",
+            "width": 460,
+            "height": 230
+           }
+          ],
+          "caption": "同一個家族，差在給進去的材料。"
+         }
+        ]
+       },
+       {
+        "label": "它在腸道憑什麼有用",
+        "body": "常駐菌先占住附著位置、用掉養分，再加上有機酸與細菌素，後到的病原就難以定殖；這是競爭排除，效果是機率下降，不是歸零。",
+        "sections": [
+         2
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-gut.svg",
+            "alt": "競爭排除示意。上方是腸道上皮，綠色的常駐菌已經占滿附著位置並用掉養分；橘色的新來病原找不到位置也拿不到養分，被腸內容物往前帶走，所以定殖不成。常駐菌同時產生有機酸與細菌素，使環境更不利於病原。",
+            "width": 460,
+            "height": 240
+           }
+          ],
+          "caption": "位置與養分先被占住，後到的就留不下來。"
+         }
+        ]
+       },
+       {
+        "label": "不吃菌，只用它做的酵素",
+        "body": "乳糖酶水解乳糖的 β(1→4) 鍵，得到葡萄糖與半乳糖：乳糖降低，發酵種可用的糖也跟著改變。產酵素的菌與發酵菌是兩回事。",
+        "sections": [
+         3
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-lactase.svg",
+            "alt": "乳糖酶的作用：乳糖加水，由乳糖酶（β-半乳糖苷酶）水解 β(1→4) 糖苷鍵，產物是葡萄糖與半乳糖。這個處理降低乳基的乳糖，也改變發酵種可以利用的糖。",
+            "width": 527,
+            "height": 120
+           }
+          ],
+          "caption": "換成只用它做出來的酵素。"
+         }
+        ]
+       },
+       {
+        "label": "酵素怎麼量產",
+        "body": "篩出安全又高產的菌株，以液態或固態發酵生產，分離菌體（胞內酵素先破碎）、濃縮純化成以活性單位標示的製劑。養分是大分子還是小分子，決定用麴菌還是細菌與酵母。",
+        "sections": [
+         4
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-production.svg",
+            "alt": "食品酵素的生產鏈：先篩選安全又高產的菌株，在發酵槽中發酵，分離菌體（胞內酵素要先破碎細胞），濃縮與純化，配方成以活性單位標示的製劑，最後加進食品製程，在目標 pH 與溫度下作用、殺菌時失活。橘色標出的是要交付的產品：酵素製劑。",
+            "width": 467,
+            "height": 214
+           }
+          ],
+          "caption": "要交付的是酵素製劑，不是菌。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-ssf.svg",
+            "alt": "固態發酵與液態發酵的養分形態比較。左邊固態：基質是濕潤的固體顆粒（蒸米、麥麩），養分是澱粉與蛋白質等大分子，自由水少；麴菌（黴菌）伸出菌絲穿進顆粒，把水解酵素分泌到顆粒裡，先把大分子切成小分子再吸收，所以耐得住低水活性與高滲透壓，黴菌最低 aw 約 0.80。右邊液態：養分是溶解的糖與氮源，細菌與酵母用膜上的運輸蛋白直接吸收溶解的小分子，懸浮均勻、生長快，溫度、pH 與溶氧可即時控制；多數細菌最低 aw 約 0.91。",
+            "width": 460,
+            "height": 340
+           }
+          ],
+          "caption": "養分的形態決定用哪一類菌。"
+         }
+        ]
+       },
+       {
+        "label": "讓菌只做指定成分，或直接吃菌體",
+        "body": "精準發酵把目標基因放進生產宿主，做出重組凝乳酶、β-乳球蛋白、大豆血紅蛋白這類單一成分；單細胞蛋白則是吃菌體本身，限制在核酸含量。",
+        "sections": [
+         5
+        ],
+        "figures": [
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-target.svg",
+            "alt": "微生物當作產品的三種方式。左：傳統發酵，吃的是整份發酵食品，微生物留在食品中或留下代謝物，例如優格。中：生物質發酵，吃的是乾燥後的菌體本身，也就是單細胞蛋白，例如菌絲體蛋白。右：精準發酵，只取微生物做出的一個指定分子，生產菌在純化時被去除，例如重組凝乳酶。",
+            "width": 460,
+            "height": 290
+           }
+          ],
+          "caption": "產品是整份食品、菌體，還是一個分子。"
+         },
+         {
+          "items": [
+           {
+            "img": "data/sugar-diagrams/b50-mbmap-tour-rna.svg",
+            "alt": "單細胞蛋白的核酸問題。第一行：菌體核酸含量高，細菌乾重 8 到 12%，真菌與酵母 7 到 10%，多數是 RNA。第二行：RNA 的嘌呤在人體代謝，因為人缺乏尿酸酶，終產物是尿酸，累積會引起痛風與腎結石。第三行：處理方式是加熱到 60 到 70 度，活化菌體自己的核酸酶把 RNA 切開並流失，使 RNA 降到乾重 2% 以下。第四行：建議每日由單細胞蛋白額外攝入的核酸不超過 2 公克。",
+            "width": 587,
+            "height": 192
+           }
+          ],
+          "caption": "吃菌體的代價是核酸。"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "more": []
+  }
+ ],
+ "links": [
+  {
+   "from": "enzyme-specificity",
+   "to": "carb-hfcs-process",
+   "why": "液化用內切酶、糖化用外切酶，靠的是「酵素的專一性」那一節教的內切、外切與切割位點。"
+  },
+  {
+   "from": "protein-structure-hierarchy",
+   "to": "carb-xylan-xylitol",
+   "why": "木糖醇晶體溶解吸熱，要拆開分子間氫鍵；氫鍵是 N、O 上的 H 與孤對電子的吸引。"
+  },
+  {
+   "from": "carb-reducing-end",
+   "to": "carb-hfcs-process",
+   "why": "比較糖漿與蔗糖要看異頭碳有沒有被糖苷鍵占用：蔗糖兩個都占用，是非還原糖；DE 也是在量還原端。"
+  },
+  {
+   "from": "carb-reducing-end",
+   "to": "carb-xylan-xylitol",
+   "why": "木糖水解出來後要先開環、露出游離的醛基，才能被還原；開環靠還原端一節教的環與開鏈互變。"
+  },
+  {
+   "from": "carb-reducing-end",
+   "to": "browning-maillard",
+   "why": "只有異頭碳游離、能開環露出羰基的還原糖，才能提供梅納反應需要的游離羰基。"
+  },
+  {
+   "from": "water-activity",
+   "to": "browning-maillard",
+   "why": "RVP 就是水活性 p／p₀，要先懂 aw 的定義，才讀得懂水分對梅納速率的影響。"
+  },
+  {
+   "from": "protein-amino-forms",
+   "to": "flavor-strecker",
+   "why": "Strecker 醛的碳數要用胺基酸通式 R–CH(NH₂)–COOH 來數：R 的碳數加 2 對加 1。"
+  },
+  {
+   "from": "water-activity",
+   "to": "flavor-maillard-aroma",
+   "why": "雜環生成要「水分相對較低」，水太多稀釋反應物、乾到極低又不易移動，這是 aw 影響反應速率的同一個道理。"
+  },
+  {
+   "from": "protein-denaturation",
+   "to": "protein-nitrosation-pathways",
+   "why": "這一節要判斷哪個氮能被亞硝化：肽鍵的醯胺氮，孤對電子被羰基分散而不像胺那樣反應；這一節有簡述，先讀會更清楚。"
+  },
+  {
+   "from": "water-buffer",
+   "to": "protein-nitrosation-pathways",
+   "why": "亞硝酸根要在酸性下接 H⁺ 變成亞硝酸，才形成能亞硝化的物種；這是弱酸與共軛鹼的關係，緩衝那一節教過同一件事。"
+  },
+  {
+   "from": "browning-electron-condensation",
+   "to": "flavor-strecker",
+   "why": "Strecker 降解的第一步（胺基酸的胺基加到羰基、脫水成亞胺）就是亞胺縮合；先懂箭頭怎麼走，才看得懂這一步。"
+  },
+  {
+   "from": "protein-denaturation",
+   "to": "browning-ppo",
+   "why": "加熱防褐是因為酵素是蛋白質：高溫破壞維持摺疊的作用力而失活。"
+  },
+  {
+   "from": "lipid-antioxidants",
+   "to": "browning-ppo",
+   "why": "抗壞血酸供氫把醌還原、自己耗盡，和抗氧化劑供氫、只延緩新的氧化是同一個道理；先讀會更懂為何耗盡就失效。"
+  },
+  {
+   "from": "enzyme-specificity",
+   "to": "browning-ppo",
+   "why": "PPO 只是加快鄰二酚氧化的催化劑，不改變反應物與產物；這是第 1 節教的催化劑性質。"
+  },
+  {
+   "from": "lipid-antioxidants",
+   "to": "lipid-unsaponifiable-fraction",
+   "why": "生育醇把氫給過氧自由基 LOO• 使鏈中斷，是不皂化物舉例「延長誘導期」的原理；這一節名詞區只講一句，完整的鏈與斷鏈在抗氧化劑一節。"
+  },
+  {
+   "from": "lipid-oleate-oxidation",
+   "to": "lipid-unsaponifiable-fraction",
+   "why": "光敏劑吸光後把能量轉給氧產生單重態氧，直接作用於雙鍵；不皂化物的葉綠素例子（透明瓶裝油光氧化）靠的就是這個原理。"
+  },
+  {
+   "from": "lipid-pos-structure",
+   "to": "lipid-antioxidants",
+   "why": "酯化：羧酸的 –COOH 與醇的 –OH 脫水接成酯鍵；抗壞血酸 C6 羥基接上棕櫚酸就是同一個反應。這一節只用一句話交代，酯化的完整說明在 β-POS 一節。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "lipid-oleate-oxidation",
+   "why": "自由基那一半：烯丙位奪氫、未成對電子離域、O₂ 加在任一個碳，這串在自氧化一節已教到 8、9、10、11 位；油酸一節用它對照單重態氧。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "lipid-antioxidants",
+   "why": "斷鏈抗氧化劑 AH 把 H 給過氧自由基 LOO•，LOO• 變成 LOOH，鏈就停下，這是自氧化「終止」一步已教的；抗氧化劑一節把它具體化到生育醇。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "lipid-frying-metrics",
+   "why": "誘導期是自氧化先慢後快的那段慢期（自由基少、LOOH 累積慢）；誘導期指標量的就是它，Rancimat 用高溫通氣把它縮短到能量測。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "lipid-frying-indicators",
+   "why": "過氧化價 PV 量的是氫過氧化物 LOOH，它是傳播步驟生成的中間體、誘導期之後才大量累積；先懂這條鏈，才知道 PV 量的是哪個階段。"
+  },
+  {
+   "from": "micro-starter-cultures",
+   "to": "protein-isoelectric",
+   "why": "乳酸菌發酵產生乳酸使 pH 下降；等電點一節用這個酸化，把牛乳 pH 降到酪蛋白 pI 附近而凝乳。等電點一節沒有講發酵本身，只用結果。"
+  },
+  {
+   "from": "protein-amino-stereochemistry",
+   "to": "protein-amino-forms",
+   "why": "胺基酸骨架 H₂N–CH(R)–COOH 與 α碳：立體一節先畫清楚，解離一節的題目說明也用同一個通式（並提到 L 型）；但解離計算本身不靠手性。"
+  },
+  {
+   "from": "protein-isoelectric",
+   "to": "protein-structure-hierarchy",
+   "why": "離子作用靠酸性側鏈（Asp、Glu）去質子化帶負電、鹼性側鏈接著 H⁺ 帶正電；結構一節只直接寫出「帶負電、帶正電」，為什麼帶電在等電點一節。"
+  },
+  {
+   "from": "protein-isoelectric",
+   "to": "protein-denaturation",
+   "why": "pH 改變使側鏈得失 H⁺、電荷跟著變，離子作用才會成立或不成立；變性一節直接用這個電荷來源。"
+  },
+  {
+   "from": "protein-salt-ph",
+   "to": "protein-denaturation",
+   "why": "鹽的離子聚在帶相反電荷的基團周圍而遮蔽靜電（電荷遮蔽）；變性一節用它說明鹽如何擾動離子作用。"
+  },
+  {
+   "from": "protein-isoelectric",
+   "to": "protein-solvent-evidence",
+   "why": "溶解度看分子與水的作用對上分子與分子的作用，近 pI 排斥與水合最低；這一節用同一拉鋸解釋乙醇下溶解度下降（這一節名詞區也自己講了 pI）。"
+  },
+  {
+   "from": "enzyme-specificity",
+   "to": "protein-heat-quality",
+   "why": "抑制劑與酵素結合使作用變弱，基質被切得更慢；這一節名詞區用一句話交代。酵素怎麼辨認基質在「酵素的專一性」那一節，抑制劑的類型在「酵素動力學」那一課，兩者不衝突，是背景連結。"
+  },
+  {
+   "from": "browning-maillard",
+   "to": "protein-heat-quality",
+   "why": "梅納反應是還原糖的羰基與胺基的反應；過度加熱把離胺酸側鏈胺基反應掉，就是可利用離胺酸的損失。這一節名詞區只用一句話交代機制。"
+  },
+  {
+   "from": "proc-mass-basis",
+   "to": "protein-alternative-quality",
+   "why": "乾基與濕基的分母不同；替代蛋白比蛋白量時要先對齊基準。這一節只用一句話交代定義，兩種基準的換算在乾基濕基一節。"
+  },
+  {
+   "from": "carb-hydrolysis",
+   "to": "pigment-glycoside-absorption",
+   "why": "去醣就是糖苷鍵水解：加回一分子水、由糖苷酶催化；「糖苷鍵與水解」那一節先教這個水解式。這一節有簡述，先讀更好懂。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "pigment-resveratrol-evidence",
+   "why": "白藜蘆醇的機制一接在脂質自由基鏈上：LOO• 奪氫使鏈傳播，酚供氫才能中斷；要先懂鏈怎麼傳。"
+  },
+  {
+   "from": "lipid-antioxidants",
+   "to": "pigment-resveratrol-evidence",
+   "why": "斷鏈抗氧化劑把 H 供給 LOO•，並因共振而穩定；白藜蘆醇的酚羥基就是這個作用。"
+  },
+  {
+   "from": "water-sorption-comparison",
+   "to": "proc-drying-rate",
+   "why": "平衡含水量取決於材料與空氣的水分平衡；乾燥的終點含水量必須高於它，速率才不會降到 0。"
+  },
+  {
+   "from": "water-activity",
+   "to": "proc-drying-quality",
+   "why": "水活性描述水被抓得多緊而非多寡；乾燥為何能保存，以及含水量相同 aw 卻可不同，都靠這個區分。"
+  },
+  {
+   "from": "browning-maillard",
+   "to": "proc-drying-quality",
+   "why": "梅納反應需要還原糖、胺基與適當水分；乾燥後段食品升溫又仍有反應物時，褐變才可能加快。"
+  },
+  {
+   "from": "proc-psychrometric-chart",
+   "to": "proc-drying-rate",
+   "why": "恆率期要熱風的溫度與濕度固定才成立；平衡含水量 Xe 也隨空氣溫度與濕度而變。濕空氣圖就是描述「空氣乾不乾、離飽和多遠」的工具。"
+  },
+  {
+   "from": "proc-drying-quality",
+   "to": "proc-freeze-drying",
+   "why": "乾燥那一課講過蒸發吸熱，熱要持續傳入、蒸氣要被帶離；冷凍乾燥的昇華是同一套供熱與移汽，只換成冰。"
+  },
+  {
+   "from": "proc-drying-quality",
+   "to": "proc-freeze-drying-collapse",
+   "why": "界面溫度由傳入的熱與蒸發（昇華）帶走的熱平衡決定；崩塌的原因一就是這個熱收支讓產品溫度升到 Tc 以上。"
+  },
+  {
+   "from": "proc-membrane-driving",
+   "to": "proc-probiotic-encapsulation",
+   "why": "滲透壓使水由溶質少處往多處走；凍結濃縮相溶質變濃後，細胞內的水就被往外抽，這是凍乾傷菌的第一步。"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "proc-probiotic-encapsulation",
+   "why": "障礙技術的重點是減緩、不是殺滅；讀懂它才知道乾粉水活性低，活菌仍會慢慢減少（這一節自己也講了一次，依賴偏弱）。"
+  },
+  {
+   "from": "micro-spores",
+   "to": "proc-thermal-process-comparison",
+   "why": "營養細胞不耐熱、孢子更耐熱；這一節依此把巴氏殺菌（只針對營養細胞）與商業滅菌（連內生孢子）分開，不過它自己也簡述了一遍。"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "proc-thermal-process-comparison",
+   "why": "pH 限制微生物生長，所以酸性與低酸性食品的殺菌選擇不同；這一節用它說明牛乳為何要商業滅菌。"
+  },
+  {
+   "from": "micro-decimal-reduction",
+   "to": "proc-blanching-endpoint-dz",
+   "why": "D 值是固定溫度下減少 1 個對數的時間，t = n×D 的算法由這一節教；殺菁終點拿它算指標酵素的失活時間。"
+  },
+  {
+   "from": "micro-z-temperature",
+   "to": "proc-blanching-endpoint-dz",
+   "why": "z 值是 D 隨溫度改變的幅度，升高一個 z，D 縮成十分之一；殺菁用它把一個溫度量到的 D 換到別的溫度。"
+  },
+  {
+   "from": "micro-z-temperature",
+   "to": "proc-temperature-history",
+   "why": "升高一個 z，D 縮成十分之一，殺滅速率變十倍，才有變溫時的權重 10^[(T−Tref)/z]；冷點比較靠它。"
+  },
+  {
+   "from": "proc-vacuum-evaporation",
+   "to": "proc-canning-headspace",
+   "why": "那一節給了總壓＝各氣體分壓相加、水蒸氣分壓另算；這一節把罐內壓力拆成空氣與水蒸氣分開算，但自己也重講了一遍。"
+  },
+  {
+   "from": "protein-denaturation",
+   "to": "proc-whey-ro-fo-fouling",
+   "why": "乳清蛋白受熱或吸附後變性，是污堵物的來源之一；要懂變性是高階結構被破壞，才看得出它為何沉積。"
+  },
+  {
+   "from": "water-activity",
+   "to": "proc-supercritical-co2",
+   "why": "蒸氣壓是分子逃到氣相的傾向，溫度愈高愈大；那一節談的是水，這一節把同一個想法用在溶質，解釋升溫為何讓溶質較易被流體帶走。"
+  },
+  {
+   "from": "proc-vacuum-evaporation",
+   "to": "proc-supercritical-co2",
+   "why": "那一節教了怎麼讀 P–T 相圖；這一節靠相圖認出臨界點與超臨界區，不過它自己也從頭講了一遍相圖。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "proc-package-functions-evidence",
+   "why": "包裝要擋氧，是因為氧會進入脂質氧化的自由基連鎖反應；這一節只說氧使食品氧化變質，連鎖反應的機制靠脂質氧化那一課補。"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "proc-meat-map-evidence",
+   "why": "氧是自由基連鎖反應的反應物；高氧配方維持鮮紅，同時給了脂質氧化更多的氧，所以要取捨。"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "proc-meat-map-evidence",
+   "why": "調整氣體是障礙技術的一道障礙，只讓菌增長變慢，不等於殺菌，所以 CO₂ 之外仍須維持低溫。"
+  },
+  {
+   "from": "micro-growth-cycle",
+   "to": "proc-meat-map-evidence",
+   "why": "CO₂ 的效果是拉長遲滯期（細菌增殖前的停滯期），不是殺菌；先知道生長曲線有遲滯期，才看懂「延長保存期」延長的是什麼。"
+  },
+  {
+   "from": "proc-vacuum-evaporation",
+   "to": "proc-extrusion-evidence",
+   "why": "沸點由壓力決定；那一節講的是降壓降沸點，擠壓把它反過來用：高壓下水超過 100°C 仍是液體，出模降到大氣壓即汽化而膨發。"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "proc-fermentation-physical-state",
+   "why": "微生物生長需要水、氧、合適溫度並各有範圍；比較固態與液態發酵就是看兩種系統給得起多少。"
+  },
+  {
+   "from": "proc-temperature-history",
+   "to": "proc-fermentation-physical-state",
+   "why": "傳導靠分子傳分子、對流靠流體帶走熱；固態堆層不流動、導熱差，所以代謝熱較難散出。"
+  },
+  {
+   "from": "micro-qpcr-evidence",
+   "to": "micro-phage-evidence",
+   "why": "PCR 只放大 DNA、不分死活；先懂這點，才看得懂為何樣本檢出噬菌體 DNA 不能證明有新子代（這一節會自己再講結論）。"
+  },
+  {
+   "from": "protein-denaturation",
+   "to": "micro-spores",
+   "why": "加熱使蛋白質展開而變性；先懂變性，才看得懂孢子核心含水少為何讓關鍵蛋白質較不易受熱損傷。"
+  },
+  {
+   "from": "micro-spores",
+   "to": "micro-decimal-reduction",
+   "why": "殺菌設計的目標菌選孢子，因為孢子是比營養細胞更耐熱的休眠構造；懂孢子才知道 12D 為何以肉毒桿菌孢子為對象。"
+  },
+  {
+   "from": "micro-decimal-reduction",
+   "to": "micro-injured-cells",
+   "why": "兩種方法的差用對數差 ΔL 表示，讀法就是 D 值那一節的 log₁₀(N₀/N)：差 100 倍是 2 個 log。（這一節有自己的算例）"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "micro-risk-integration",
+   "why": "二級模型講溫度、pH、水活性怎樣改變生長參數，而這些條件各有菌能生長的範圍，障礙技術先建立這個觀念。"
+  },
+  {
+   "from": "micro-generation-time",
+   "to": "micro-risk-integration",
+   "why": "一級模型的倍增式 N = N₀ × 2^(t÷Td) 就是世代時間那一節的式子；這一節用它推各階段的菌量，遲滯與平臺時不能用。"
+  },
+  {
+   "from": "micro-z-temperature",
+   "to": "micro-risk-integration",
+   "why": "這一節把 z 值歸為二級模型：溫度怎樣改變 D 值，是「條件改變參數」的一例；但只點名一次，沒有拿它算題。"
+  },
+  {
+   "from": "water-activity",
+   "to": "micro-hurdles",
+   "why": "水活性降低是障礙之一；水活性那一節說明它是水可被微生物利用的程度，才看得懂低 aw 為何讓細胞耗能。（這一節自己有簡述）"
+  },
+  {
+   "from": "lipid-autoxidation",
+   "to": "micro-ros-defense",
+   "why": "自由基奪走別的分子的氫或電子，使對方被氧化；先懂這點，才知道活性氧為何傷膜脂、蛋白質與 DNA。"
+  },
+  {
+   "from": "minerals-redox",
+   "to": "micro-ros-defense",
+   "why": "Fe²⁺ 把電子交給過氧化物、使 O–O 鍵斷開，在脂質是 LOOH，在這一節是 H₂O₂（Fenton）；配平電荷的算法也相同。"
+  },
+  {
+   "from": "micro-cell-state-evidence",
+   "to": "micro-contamination-chain",
+   "why": "冷藏只減慢代謝、不殺菌，有些菌靠低溫適應仍能生長；所以污染架構把冷藏歸為「限制增殖」，不是殺滅。"
+  },
+  {
+   "from": "micro-decimal-reduction",
+   "to": "micro-contamination-chain",
+   "why": "污染架構只說有效加熱是殺滅原有病原，沒說殺到什麼程度；D 值那一節教加熱是按比例殺（每個 D 值少九成），才懂為何要「有證據的」加熱。"
+  },
+  {
+   "from": "micro-spores",
+   "to": "micro-poultry-contamination",
+   "why": "禽肉那一節說兩種菌不形成內生孢子所以充分加熱可殺滅；孢子為何更耐熱，是孢子那一節教的。"
+  },
+  {
+   "from": "micro-decimal-reduction",
+   "to": "micro-poultry-contamination",
+   "why": "「最慢熱到的部位也要夠熱」的原因是熱穿透：中心最慢升溫，所以處理時間要按最慢處算。"
+  },
+  {
+   "from": "micro-spores",
+   "to": "micro-seafood-hazard-evidence",
+   "why": "海鮮那一節說充分加熱殺死弧菌等營養細胞；加熱殺的主要是營養細胞，這個前提由孢子那一節交代。"
+  },
+  {
+   "from": "micro-cell-state-evidence",
+   "to": "micro-seafood-hazard-evidence",
+   "why": "全程冷鏈的目的是限制增殖而非殺菌，依據是冷藏只減慢代謝；原生弧菌在溫度濫用時才大量增殖。"
+  },
+  {
+   "from": "micro-generation-time",
+   "to": "micro-qpcr-evidence",
+   "why": "PCR 每循環拷貝數加倍、n 個循環放大 2ⁿ 倍，就是固定倍數的指數成長，與世代時間的倍增同一個數學。"
+  },
+  {
+   "from": "micro-decimal-reduction",
+   "to": "micro-qpcr-evidence",
+   "why": "D 值那一節教用對數把「乘幾倍」換成「差幾格」；qPCR 的 ΔCq 也是把起始量的倍數換成循環數的差，只是底數是 (1＋E)，不是 10。"
+  },
+  {
+   "from": "micro-contamination-chain",
+   "to": "micro-outbreak-evidence",
+   "why": "污染架構那一節已點出：型別相同只表示有關聯，不能判定方向；菌株比對那一節接著教怎樣比、還需哪些證據。"
+  },
+  {
+   "from": "micro-plate-count",
+   "to": "micro-qpcr-evidence",
+   "why": "平板計數那一節教 CFU 是培養後長成菌落的活菌單位；qPCR 量的是 DNA、死菌也被放大，所以 Cq 不能直接換成 CFU。兩者是對照。"
+  },
+  {
+   "from": "water-buffer",
+   "to": "micro-starter-cultures",
+   "why": "發酵種那一節說同樣產酸量下緩衝能力高的原料 pH 降得少；pH 與可滴定酸度是兩種測量，是緩衝那一節教的。"
+  },
+  {
+   "from": "micro-ros-defense",
+   "to": "micro-starter-cultures",
+   "why": "乳酸拮抗的過氧化氫機制，前提是缺過氧化氫酶的菌清不掉 H₂O₂；清除機制由抗氧化酵素那一節教。"
+  },
+  {
+   "from": "carb-hydrolysis",
+   "to": "micro-enzyme-evidence",
+   "why": "乳糖酶切開 β(1→4) 糖苷鍵、消耗一分子水而得兩個單醣；乳糖酶那一節會簡述，糖苷鍵水解那一節講得更完整。"
+  },
+  {
+   "from": "carb-hfcs-process",
+   "to": "micro-sake-template",
+   "why": "米澱粉要經澱粉酶切成葡萄糖，酵母才有糖可用；澱粉的酶水解步驟在澱粉糖漿那一節有完整說明。"
+  },
+  {
+   "from": "micro-hurdles",
+   "to": "micro-sake-template",
+   "why": "酒母變酸能抑制雜菌，前提是各菌能生長的酸度範圍不同；酸化是障礙而非滅菌，障礙技術那一節教這個原理。"
+  },
+  {
+   "from": "micro-spores",
+   "to": "micro-natto-template",
+   "why": "納豆菌與仙人掌桿菌都形成內生孢子，蒸煮殺不掉孢子，是納豆最主要的安全疑慮；孢子的耐熱由孢子那一節教。"
+  },
+  {
+   "from": "micro-phage-evidence",
+   "to": "micro-natto-template",
+   "why": "納豆那一節說噬菌體讓黏絲消失，只是品質問題；噬菌體專感染細菌、不感染人，這一點在噬菌體那一節。"
+  },
+  {
+   "from": "micro-plate-count",
+   "to": "micro-biotics-evidence",
+   "why": "益生菌那一節說菌數（CFU）只算能長成菌落的活菌；平板計數那一節教為什麼 CFU 只是特定培養條件下的單位。益生菌那一節自己也簡述一次。"
+  },
+  {
+   "from": "micro-starter-cultures",
+   "to": "micro-sake-template",
+   "why": "生酛酒母靠乳酸菌把糖變成乳酸而變酸，用的是發酵種那一節教的乳酸發酵；速釀則直接加乳酸，不經這一步。"
+  },
+  {
+   "from": "carb-hydrolysis",
+   "to": "carb-hfcs-process",
+   "why": "液化與糖化都是糖苷鍵水解：每切一條鍵耗一分子水，把澱粉的長鏈切短、再切成葡萄糖。"
+  },
+  {
+   "from": "carb-hydrolysis",
+   "to": "carb-xylan-xylitol",
+   "why": "木聚糖要先水解：β(1→4) 糖苷鍵一條一條加水切開，才得到木糖。"
+  },
+  {
+   "from": "carb-ring-chain",
+   "to": "carb-xylan-xylitol",
+   "why": "木糖要先開環、露出游離的醛基才能被還原；環與開鏈的互變在這一節教。"
+  },
+  {
+   "from": "browning-electron-condensation",
+   "to": "protein-nitrosation-pathways",
+   "why": "亞胺縮合那一節教了胺氮的孤對電子會攻擊缺電子的羰基碳；亞硝化是同一個原理換對象，改去攻擊亞硝基缺電子的氮。"
+  }
+ ]
+}
