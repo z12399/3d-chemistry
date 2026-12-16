@@ -151,6 +151,13 @@ panel.onclick = e => {
 
 // The hierarchy is a study aid. A reaction is identified explicitly, separate from a subclass.
 const examples = {
+  'phenethyl-glc':['苯乙基 β-D-葡萄糖苷','醇的 O-葡萄糖苷','沿著苯環外的 –CH₂–CH₂–O– 追到葡萄糖 C1，連接氧位於側鏈上。'],
+  'phenethyl-alcohol':['2-苯乙醇','芳香醇','苯環和 –OH 之間隔了兩個碳，羥基在側鏈末端。'],
+  'arbutin':['β-熊果苷','酚的 O-葡萄糖苷','對苯二酚的一個酚羥基接糖，另一個仍是 –OH。'],
+  'hydroquinone':['對苯二酚','簡單酚','兩個羥基直接連到同一個苯環，位於相對的 1、4 位。'],
+  'daucosterol':['β-穀固醇葡萄糖苷','Daucosterol','先找四個稠合環，再找第 3 位連出去的氧。它把固醇和葡萄糖基連在一起。'],
+  'sitosterol':['β-穀固醇','植物固醇','固醇又稱甾醇。可辨認三個六員環與一個五員環相接，羥基位於第 3 位。'],
+  'chol-glc':['膽固醇葡萄糖苷','固醇配醣體','膽固醇的第 3 位透過氧接上葡萄糖基。哺乳類也能形成這種配醣體。'],
   'isoquercetin':['槲皮素 3-O-葡萄糖苷','黃酮醇配醣體','從槲皮素第 3 位沿氧找到葡萄糖 C1。紫色是槲皮素部分，綠色是葡萄糖基。'],
   'quercetin':['槲皮素','洋蔥','黃酮醇有 C2=C3、C4 羰基和 C3 羥基。這裡是去醣後的苷元。'],
   'catechin':['兒茶素','茶','黃烷醇。第 3 位有羥基，第 4 位沒有羰基。'],
@@ -325,7 +332,7 @@ function comparison(p) {
     ${idx<2 ? skeleton(fig)+`<button class="related" data-mol="${pairDrawings[idx][side]}">看${examples[pairDrawings[idx][side]][0]}鍵線式 ↗</button>` : diagramButton(pairDrawings[idx][side])}
     ${idx>=2 ? `<div class="word">${fig}</div>` : ''}
     <p>${desc}</p></article>`).join('')}</div>
-    ${idx===3?'<a href="#terms" class="related">逐步看糖苷鍵在哪裡 →</a>':''}
+    ${idx===3?'<a href="#glyco-cases" class="related" data-quercetin>用槲皮素逐步看糖苷鍵 →</a>':''}
     ${idx===4?'<button data-mol="betanin" class="related">另看甜菜紅素的鍵線式 ↗</button>':''}
     ${idx===6?'<div class="extra-links"><button class="related" data-mol="glucoraphanin">看蘿蔔硫苷 ↗</button><button class="related" data-mol="alliin">看蒜胺酸 ↗</button><button class="related" data-mol="sulfenic">看烯丙基次磺酸 ↗</button></div>':''}
     <div class="takeaway">${p.key}</div><p class="cite">${p.cite}</p>`;
@@ -340,34 +347,74 @@ document.querySelectorAll('[data-pair]').forEach(el => el.onclick = () => select
 selectPair(0);
 $('#basics').onclick = () => show(`<h2 id="panel-title" tabindex="-1">初級與次級代謝物</h2>${comparison(pairs[5])}`);
 
-const steps=[
-  ['配醣體','Glycoside','整個分子叫配醣體','在植化素裡，糖的異頭碳透過糖苷鍵接上非糖成分，形成的整個化合物就叫配醣體，也寫作配糖體或糖苷。','例子裡的全名是「槲皮素 3-O-葡萄糖苷」。糖和槲皮素之間有共價鍵，單把兩種粉末混在一起不會得到它。','split'],
-  ['苷元','Aglycone','去掉糖基後，非糖部分補上氫','苷元是把配醣體的糖基換成氫後，得到的非糖化合物。這裡的苷元是槲皮素。','紫色部分是槲皮素在配醣體中的骨架。水解後，原本連著糖的氧補上 H，回到 –OH。先看這個骨架，才能判斷它屬於黃酮醇。','show-agly'],
-  ['糖基','Glycosyl group','接在分子上的糖叫糖基','葡萄糖用異頭碳 C1 接到別的分子時，接上去的這一部分叫葡萄糖基。糖基也可以由多個糖單元組成。','綠色部分有多個 –OH，能和水形成氫鍵。水解後 C1 補回 –OH，就得到游離葡萄糖。','show-sugar'],
-  ['糖苷鍵','Glycosidic bond','要斷的是糖 C1 和氧之間的鍵','異頭碳是糖在開鏈時的羰基碳，葡萄糖的異頭碳就是 C1。這裡 C1 透過氧連到槲皮素 C3，所以是 O-配醣體。','沿著「槲皮素 C3–O–葡萄糖 C1」讀。橘色虛線標出水解位置。氧留在槲皮素這邊，C3–O 仍連著。','show-bond'],
-  ['水解','Hydrolysis','一分子配醣體和水，生成兩個分子','以這個 O-葡萄糖苷為例，β-葡萄糖苷酶可催化糖苷鍵水解。淨結果是槲皮素端得到 H，糖端得到 OH。','產物是苷元「槲皮素」和游離糖「葡萄糖」。不同的鍵型需要不同酵素，去醣後是否容易吸收也要看分子。','products']
+const glycosides = [
+  {id:'phenethyl-glc',free:'phenethyl-alcohol',family:'醇類',site:'側鏈末端的氧',
+    cue:'苯環跟 –OH 中間隔了兩個碳。–OH 連在側鏈上，所以 2-苯乙醇是芳香醇。',
+    trace:'從苯環沿著 –CH₂–CH₂–O– 走到葡萄糖 C1。斷開 C1–O，側鏈就能恢復成 –CH₂–CH₂–OH。'},
+  {id:'arbutin',free:'hydroquinone',family:'簡單酚類',site:'酚羥基的氧',
+    cue:'兩個 –OH 都直接接到苯環上。拿 2-苯乙醇來比較，關鍵在羥基接的位置。',
+    trace:'盯著連接糖與苯環的氧。水解斷開 C1–O，芳香環和氧仍相連，恢復一個酚羥基。'},
+  {id:'daucosterol',free:'sitosterol',family:'固醇類（甾醇）',site:'固醇 C3 上的氧',
+    cue:'固醇也是醇的一種。找出相連的三個六員環與一個五員環，再看第 3 位接出的 –OH。',
+    trace:'從固醇 C3–O 追到葡萄糖 C1。水解時保留 C3–O，斷開的是糖端的 C1–O。'},
+  {id:'isoquercetin',free:'quercetin',family:'類黃酮中的黃酮醇',site:'槲皮素 C3 上的氧',
+    cue:'槲皮素是多酚，也是黃酮醇。C2=C3、C4 羰基和去醣後的 C3 羥基可幫你辨認骨架。',
+    trace:'沿槲皮素 C3–O–葡萄糖 C1 讀。氧留在槲皮素這一端，C3–O 仍連著。名稱的 3-O 就標出了接點。'}
 ];
+const steps=[
+  ['配醣體','Glycoside','整個分子叫配醣體','糖的異頭碳透過糖苷鍵和非糖部分相連。這四例都屬 O-配醣體，糖與非糖部分透過氧相連。','split'],
+  ['苷元','Aglycone','把糖基換成氫，得到苷元','紫色標出非糖部分。圖裡的氧仍接著糖，水解後補回氫才變成游離苷元的 –OH。','show-agly'],
+  ['糖基','Glycosyl group','接在分子上的是糖基','葡萄糖用異頭碳 C1 接到別的分子時，接上去的這一部分叫葡萄糖基。糖基也可以由多個糖單元組成。','show-sugar'],
+  ['糖苷鍵','Glycosidic bond','找出糖 C1 和氧之間的鍵','葡萄糖的異頭碳 C1 同時連著環內氧與環外氧。橘色圓點是 C1，虛線標出水解時要斷的那條鍵。','show-bond'],
+  ['水解','Hydrolysis','水解後得到苷元和游離糖','這四種 O-葡萄糖苷水解時，非糖端的氧得到 H，葡萄糖的 C1 補回 –OH。不同底物需要能辨認它的酵素。','products']
+];
+let termIndex=0, currentCase=glycosides[0];
 function termFigure(mode) {
-  if(mode==='products') return `<div class="products"><div>槲皮素 3-O-葡萄糖苷 ＋ H₂O</div><div class="enzyme">↓　β-葡萄糖苷酶</div>
-    <div class="products-row">${diagramButton('quercetin','槲皮素 · 苷元')}<b>＋</b>${diagramButton('glucose','葡萄糖 · 游離糖')}</div></div>`;
-  return `<div class="term-figure"><button data-mol="isoquercetin" aria-label="放大配醣體鍵線式">${lineDrawing('isoquercetin',mode)}</button>
-    <div class="legend"><span>槲皮素部分</span><span>葡萄糖基</span><span>糖苷鍵</span></div></div>`;
+  const {id,free}=currentCase;
+  const agly=examples[free][0];
+  if(mode==='products') return `<div class="products"><div>${examples[id][0]} ＋ H₂O</div><div class="enzyme">↓　水解</div>
+    <div class="products-row">${diagramButton(free,agly+' · 苷元')}<b>＋</b>${diagramButton('glucose','葡萄糖 · 游離糖')}</div></div>`;
+  return `<div class="term-figure"><button data-mol="${id}" aria-label="放大${examples[id][0]}鍵線式">${lineDrawing(id,mode)}</button>
+    <div class="legend"><span>非糖部分</span><span>葡萄糖基</span><span>糖苷鍵</span></div></div>`;
 }
-let termIndex=0;
 function termStep(i) {
   termIndex=i;
-  const [zh,en,title,definition,clue,mode]=steps[i];
+  const {id,free,cue,site,trace}=currentCase;
+  const agly=examples[free][0];
+  const clues=[
+    `在這裡，${agly}透過${site}接上葡萄糖基。整體叫「${examples[id][0]}」。`,
+    cue,
+    '試著換一個苷元。綠色部分雖然方向可能改變，仍然是同一種 β-D-葡萄糖基。多個羥基使它容易與水形成氫鍵。',
+    trace,
+    id==='isoquercetin' ? '適合的 β-葡萄糖苷酶可催化這一步，釋出槲皮素和葡萄糖。接著可以比較去醣前後的親水性。' :
+      `產物是${agly}和葡萄糖。換一個例子，看看哪一個產物保持不變。`
+  ];
+  const [zh,en,title,definition,mode]=steps[i];
   document.querySelectorAll('#term-steps button').forEach((el,j)=>el.setAttribute('aria-pressed',i===j));
-  $('#term-view').innerHTML=termFigure(mode)+`<div class="term-explain"><div class="kicker">${zh}　<em lang="en">${en}</em></div><h3>${title}</h3><p>${definition}</p><p class="takeaway">${clue}</p></div>`;
+  $('#term-view').innerHTML=termFigure(mode)+`<div class="term-explain"><div class="kicker">${zh}　<em lang="en">${en}</em></div><h3>${title}</h3><p>${definition}</p><p class="takeaway">${clues[i]}</p></div>`;
   $('#prev-term').disabled=i===0;
   $('#next-term').textContent=i===steps.length-1?'重新看圖':'下一步 →';
   $('#where').textContent=`${i+1} / ${steps.length}`;
 }
+function selectGlycoside(choice) {
+  currentCase=choice;
+  document.querySelectorAll('#aglycones button').forEach((el,i)=>el.setAttribute('aria-pressed',glycosides[i]===choice));
+  $('#case-name').innerHTML=`<b>${examples[choice.id][0]}</b><span>苷元為${examples[choice.free][0]}，經${choice.site}接糖。</span>`;
+  termStep(termIndex);
+}
+$('#aglycones').innerHTML=glycosides.map(({free,family})=>`<button aria-controls="glyco-lesson"><small>${family}</small>${lineDrawing(free)}<b>${examples[free][0]}</b></button>`).join('');
+document.querySelectorAll('#aglycones button').forEach((el,i)=>el.onclick=()=>selectGlycoside(glycosides[i]));
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-quercetin]')){
+    termIndex=3;
+    selectGlycoside(glycosides.find(c=>c.id==='isoquercetin'));
+  }
+});
 $('#term-steps').innerHTML=steps.map(([name],i)=>`<button>${i+1}　${name}</button>`).join('');
 document.querySelectorAll('#term-steps button').forEach((el,i)=>el.onclick=()=>termStep(i));
 $('#prev-term').onclick=()=>termStep(termIndex-1);
 $('#next-term').onclick=()=>termStep((termIndex+1)%steps.length);
-termStep(0);
+selectGlycoside(currentCase);
 const anchors = [...document.querySelectorAll('nav a')];
 function highlight() {
   const threshold = $('header').offsetHeight + 60;
@@ -406,7 +453,15 @@ const questions = [
   ['這個 O-配醣體去醣時，哪一條鍵斷開？',
     ['連接氧與葡萄糖 C1','槲皮素 C3 與連接氧','葡萄糖 C1 與 C2'],0,'連接氧留在槲皮素上並補回氫。葡萄糖的異頭碳 C1 補回羥基。','isoquercetin'],
   ['這兩種咖啡成分都有氮嗎？左圖為咖啡醇，右圖為咖啡因。',
-    ['兩者都有','只有咖啡醇有','只有咖啡因有'],2,'左圖只有碳、氫、氧，咖啡醇是二萜。右圖有四個 N，咖啡因是嘌呤類生物鹼。','coffee']
+    ['兩者都有','只有咖啡醇有','只有咖啡因有'],2,'左圖只有碳、氫、氧，咖啡醇是二萜。右圖有四個 N，咖啡因是嘌呤類生物鹼。','coffee'],
+  ['這個分子的糖基接在苯環外的側鏈上，水解後的苷元屬於哪一類？',
+    ['芳香醇','簡單酚','固醇'],0,'得到 2-苯乙醇。羥基在 –CH₂–CH₂– 的末端，沒有直接接到苯環。','phenethyl-glc'],
+  ['β-熊果苷水解釋出對苯二酚與葡萄糖。哪個名稱指整個配醣體？',
+    ['對苯二酚','葡萄糖','β-熊果苷'],2,'對苯二酚是苷元，葡萄糖是游離糖。兩部分靠糖苷鍵相連的整體是 β-熊果苷。','arbutin'],
+  ['圖中的四個稠合環在水解後仍留在非糖產物中，這個產物是什麼？',
+    ['葡萄糖','β-穀固醇','槲皮素'],1,'β-穀固醇（甾醇類）是這個配醣體的苷元。水解後，第 3 位恢復成 –OH。','daucosterol'],
+  ['只知道某化合物是配醣體，能判定它一定是植物次級代謝物嗎？',
+    ['能，植物成分都有糖','不能，還要看來源與功能','能，接糖表示有防禦作用'],1,'配醣體描述結構。哺乳類體內也有膽固醇葡萄糖苷。反過來，咖啡因是常見植化素，本身沒有糖基。']
 ];
 let round;
 function start(list = questions) {
@@ -480,15 +535,25 @@ $('#download').onclick = () => {
     .agly{color:#673982}.sugar{color:#06745a}.bridge,.positions{color:#bf531b}.positions{display:none}.show-bond .positions{display:block}
     .products-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center}
     .branch{border-left:1px solid #708e77;padding-left:14px;margin:0 0 8px 8px}.branch span{color:#356847}
-    .reaction{text-align:center}.reaction .molecule{height:210px}
+    .reaction{text-align:center}.reaction .molecule{height:170px}
+    .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .cases>div{break-inside:avoid;border-top:1px solid #b7c7be;padding-top:6px}
+    .cases .molecule{display:block;height:142px}.cases b{color:#633880}
+    @media screen and (max-width:600px){.cases{grid-template-columns:1fr}}
     </style><h1>植化素與次級代謝物 · 複習卡</h1><p>先認酚類，再配對其他三組。植物來源和代謝角色是兩個不同問題。</p>
     ${families.map((f,i)=>`<div><b>${f.name} ${f.en}</b>　${f.cue}　·　${['紫葡萄皮 → 花青素、白藜蘆醇','胡蘿蔔 → β-胡蘿蔔素，番茄 → 茄紅素','咖啡 → 咖啡因，可可 → 可可鹼','青花菜 → 蘿蔔硫素，大蒜 → 大蒜素'][i]}</div>`).join('')}
     ${familiesTree.map((branches,i)=>`<h3>${families[i].name}</h3>${printBranches(branches)}`).join('')}
-    <h2 class="page">配醣體的水解</h2>
+    <h2 class="page">配醣體（糖苷）與苷元</h2>
+    <p>配醣體看結構，植化素看植物來源與活性，次級代謝物看代謝角色。咖啡因是植化素，沒有接糖。哺乳類體內也有膽固醇葡萄糖苷。</p>
+    <p><b>O-配醣體水解</b>　R–O–糖基 ＋ 水 → R–OH（苷元）＋ 游離糖。下圖以槲皮素 3-O-葡萄糖苷為例。</p>
     <div class="reaction">${lineDrawing('isoquercetin','show-bond')}<br>配醣體 ＋ 水　↓　糖苷鍵水解</div>
     <div class="products-row"><div>${lineDrawing('quercetin')}槲皮素 · 苷元</div>＋<div>${lineDrawing('glucose')}葡萄糖 · 游離糖</div></div>
     ${steps.map(([zh,en,,def])=>`<p><b>${zh} ${en}</b>　${def}</p>`).join('')}
     <small>〔Food Chem I_week 4_Mono_oligosaccharides p.16–17、33〕</small>
+    <h2 class="page">同一種糖，四種苷元</h2>
+    <p>紫色是非糖部分，綠色是葡萄糖基，橘色是糖苷鍵。沿著接糖的氧往回找，看看它連到哪種骨架。</p>
+    <div class="cases">${glycosides.map(({id,free,family,cue})=>`<div><strong>${examples[id][0]}</strong>${lineDrawing(id,'show-bond')}<b>${examples[free][0]} · ${family}</b><p>${cue}</p></div>`).join('')}</div>
+    <p>糖也可以換成鼠李糖或雙糖。遇到蘿蔔硫苷，記得它透過硫相連，屬於 S-配醣體。</p>
     <h2 class="page">類黃酮　C₆–C₃–C₆</h2><small>先背六類，最後兩類是 114 年第 4 題另列的骨架。圖省略外環取代基及立體化學。</small>
     ${types.map((t,i)=>`<section>${skeleton(i)}<div><b>${t.zh} ${t.en}</b>　${t.food} · ${t.example}<br>${t.rule}${i===7?' 白葡萄皮例為糖苷 astilbin。':''}</div></section>`).join('')}
     <small>〔PAN-Bioactives p.11–19〕〔natural colorant 2-P p.23〕</small>

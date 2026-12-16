@@ -77,17 +77,49 @@
     </section>
     <section id="terms" class="block" aria-labelledby="terms-heading">
       <div class="heading"><h2 id="terms-heading"><svg class="icon"><use href="#book"/></svg>配醣體、苷元與糖基</h2></div>
-      <p class="terms-intro">以槲皮素 3-O-葡萄糖苷為例。把整個分子圈起來，就是<strong>配醣體</strong>。把糖基水解掉，得到的非糖分子槲皮素就是<strong>苷元</strong>。</p>
-      <div class="lesson">
+      <p class="terms-intro">在天然物的語境裡，<strong>配醣體、配糖體、糖苷、苷類化合物</strong>都可以指 glycosides。糖的<strong>異頭碳</strong>透過糖苷鍵接到非糖部分，連成的整個分子就叫配醣體。</p>
+      <div class="glyco-rule">
+        <div class="glyco-pattern">
+          <b>常見的 O-配醣體</b>
+          <div class="formula-word" aria-label="R 經過氧，與糖的異頭碳相連"><span>R–O</span><i>–</i><span>糖基</span></div>
+          <p>R 代表可變的非糖骨架，O 是氧。<br>水解橘色的鍵後，R–O 這一端補回 H。</p>
+        </div>
+        <dl>
+          <div><dt>苷元 <em>Aglycone</em></dt><dd>將糖基換成氫後得到的非糖化合物。圖中的苷元是 <b>R–OH</b>，包括接糖的那個氧。</dd></div>
+          <div><dt>糖基 <em>Glycosyl group</em></dt><dd>接在分子上的糖部分，可以含一個或多個糖單元。水解後，糖端補回 –OH，成為游離糖。</dd></div>
+          <div><dt>糖苷鍵 <em>Glycosidic bond</em></dt><dd>從糖的異頭碳往外找。這個碳在開鏈時是羰基碳，以葡萄糖為例就是第 1 個碳（C1）。</dd></div>
+        </dl>
+      </div>
+      <div class="glyco-title"><h3>配醣體一定是植化素嗎？</h3><a href="#glyco-cases">直接看四種苷元 ↓</a></div>
+      <p class="terms-intro"><strong>不一定。</strong>許多植物會把活性成分接上糖，所以這些詞常一起出現。遇到新分子，分別判斷結構、來源和功能。</p>
+      <div class="glyco-axes">
+        <div><b>配醣體</b><strong>分子怎麼接？</strong><p>看糖基與非糖部分之間的鍵。哺乳類體內也有膽固醇葡萄糖苷，所以配醣體可以來自植物以外的生物。</p><button data-mol="chol-glc">看膽固醇葡萄糖苷 ↗</button></div>
+        <div><b>植化素</b><strong>是哪裡的成分？</strong><p>食化課常指植物性食物中的非必需生物活性成分。茶裡的咖啡因屬於植化素，分子裡沒有糖基。</p><button data-mol="caffeine">看咖啡因 ↗</button></div>
+        <div><b>次級代謝物</b><strong>在生物體內做什麼？</strong><p>常參與防禦、傳訊等特化功能。青花菜的蘿蔔硫苷是防禦物質的前驅物，也是植化素，糖透過硫相連，三個名稱都適用。</p><button data-mol="glucoraphanin">找出糖與硫 ↗</button></div>
+      </div>
+      <p class="glyco-note">「有生物活性」還要說明對什麼過程有何影響。光看有沒有接糖，無法判斷作用或強弱。</p>
+      <div id="glyco-cases">
+        <div class="glyco-title"><h3>同一種糖，可以接哪些苷元？</h3></div>
+        <p class="terms-intro"><strong>苷元是相對於某個配醣體來說的。</strong>例如，對苯二酚本身是酚類，也是 β-熊果苷的苷元。選一個游離苷元，看看它接上 β-D-葡萄糖基後的樣子。切換時會保留目前步驟。</p>
+        <div id="aglycones" role="group" aria-label="選擇苷元比較四種 O-配醣體"></div>
+      </div>
+      <div class="lesson" id="glyco-lesson">
+        <div id="case-name" aria-live="polite"></div>
         <div id="term-steps" role="group" aria-label="分步讀鍵線式"></div>
         <div id="term-view" aria-live="polite"></div>
         <div class="lesson-foot"><button class="outline" id="prev-term">上一步</button><span id="where"></span><button class="solid" id="next-term">下一步</button></div>
       </div>
       <details class="helper">
+        <summary>糖一定是葡萄糖嗎？一定接在氧上嗎？</summary>
+        <p>「葡萄糖苷」只涵蓋糖為葡萄糖的一群。落新婦苷接鼠李糖，柚皮苷則接由葡萄糖與鼠李糖組成的雙糖。只要改變糖的種類、數量或接點，就可能得到另一個配醣體。</p>
+        <p>圖解中的四個例子都用氧相連。青花菜的蘿蔔硫苷則是 S-配醣體，用硫相連。換了接點或鍵型，催化水解的酵素也可能不同。</p>
+        <div class="extra-links"><button class="related" data-mol="astilbin">落新婦苷 ↗</button><button class="related" data-mol="naringin">柚皮苷 ↗</button><button class="related" data-mol="glucoraphanin">蘿蔔硫苷 ↗</button></div>
+      </details>
+      <details class="helper">
         <summary>鍵線式怎麼讀？名稱裡的 3-O 和 β 又是什麼？</summary>
         <p>沒有標元素的折點、交點與線端通常是碳，碳上的氫多半省略。兩條平行線代表雙鍵。O、N、S 各代表氧、氮、硫。實心楔線指向你，虛線楔指向紙面後方。</p>
         <p>槲皮素 <strong>3-O-β-D-葡萄糖苷</strong>的「3」是槲皮素的第 3 位，「O」表示透過氧相連。葡萄糖用自己的 C1 接出去。β 說的是糖的立體配置，在這個 D-葡萄糖環上，C1 接出去的氧和 C5 上的 –CH₂OH 位在環的同一側。</p>
-        <p>糖苷鍵也可以連兩個糖。這頁的「苷元」專指植化素配醣體的非糖部分。碰到糖直接以碳接到母體的 C-配醣體，不能照搬這個 O-配醣體的水解方式。</p>
+        <p>糖苷鍵也可以連兩個糖。例如麥芽糖水解後只得到葡萄糖，找不到非糖苷元。若糖的異頭碳直接和非糖部分的碳相連，生化上常叫 C-配醣體，不能照搬這裡 O-配醣體的水解方式。</p>
       </details>
       <details class="helper">
         <summary>羥基、羰基、羧基、芳香環、共軛雙鍵怎麼認？</summary>
@@ -134,6 +166,7 @@
       <p>頁碼按 PDF 頁序。複習順序取自近兩年臺大食科所食化試題，並不預測下一年配分。四組是方便記憶的常見例子，同一種食物可能出現在好幾組。</p>
       <ul>
         <li>糖苷鍵與苷元　〔Food Chem I_week 4_Mono_oligosaccharides p.16–17、33〕。另見 <a href="https://goldbook.iupac.org/terms/view/A00185">IUPAC 苷元定義</a>與<a href="https://iupac.qmul.ac.uk/2carb/noGreek/33.html">糖苷的命名與範圍</a>。</li>
+        <li>四種 O-配醣體的立體結構　<a href="https://pubchem.ncbi.nlm.nih.gov/compound/11289099">苯乙基葡萄糖苷</a>、<a href="https://pubchem.ncbi.nlm.nih.gov/compound/440936">熊果苷</a>、<a href="https://pubchem.ncbi.nlm.nih.gov/compound/5742590">β-穀固醇葡萄糖苷</a>、<a href="https://pubchem.ncbi.nlm.nih.gov/compound/5280804">槲皮素葡萄糖苷</a>。延伸閱讀有<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7666875/">哺乳類中的固醇配醣體</a>。</li>
         <li>圖中的四個家族方便整理食物成分，只列常見分支。可對照<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8167155/">植化素的不同分法</a>、<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12108659/">萜類的碳數</a>與<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11858793/">咖啡的生物鹼</a>。</li>
         <li>鍵線式用 RDKit 依 PubChem 結構繪製。點分子可查原始紀錄。圖中以一種代表形式示意，離子化、立體配置或酸鹼型態以各筆資料為準。</li>
         <li>初級與次級代謝物、蔬菜切碎後的變化　〔食品加工製程－蔬果加工-1 p.54、88〕</li>
