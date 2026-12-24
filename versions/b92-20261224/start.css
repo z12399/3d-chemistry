@@ -1,0 +1,96 @@
+/* 首頁（b91）：還有幾天、今天的主題、三十格、每一課。和筆記頁同一套顏色。 */
+:root { color-scheme: light; --shell: #f3f4ef; --panel: #fff; --ink: #17232d; --muted: #4f5d69; --line: #e1e4de; --mint: #11665a; --mint-strong: #0b4c43; --tint: #e3f1ec; --font: 'Segoe UI', 'Microsoft JhengHei UI', 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--shell); color: var(--ink); font: 17px/1.7 var(--font); }
+a { color: var(--mint); text-underline-offset: 3px; }
+h1, h2, h3, h4, p, dl, dd { margin: 0; }
+:focus-visible { outline: 3px solid #187766; outline-offset: 3px; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 60; padding: .5rem 1rem; background: var(--mint); color: #fff; }
+.skip-link:focus { left: 8px; top: 8px; }
+
+.home { max-width: 1040px; margin: 0 auto; padding: 20px 24px 56px; }
+.home:focus { outline: 0; }
+.home h2 { font-size: 1.375rem; line-height: 1.5; }
+.home-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 40px; }
+.home-top h1 { font-size: clamp(1.875rem, 4vw, 2.5rem); line-height: 1.3; letter-spacing: .01em; }
+.home-top h1 strong { color: var(--mint); font-variant-numeric: tabular-nums; }
+.home-plan p { margin-top: 6px; color: #33414c; }
+.home-times { padding: 14px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
+.home .home-times h2 { font-size: 1rem; }
+.home-times div { display: grid; grid-template-columns: 3.6em auto; font-size: 1rem; line-height: 1.75; }
+.home-times dt { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.home-today { margin-top: 30px; }
+.today-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 16px; margin-top: 10px; }
+.todays { display: flex; flex-direction: column; gap: 10px; }
+.today-seg { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 22px 26px 24px; border-radius: 16px; background: var(--mint); color: #fff; text-decoration: none; }
+.today-seg:hover { background: var(--mint-strong); }
+.today-seg small { color: #d9ece6; font-size: 1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.today-seg strong { margin-top: 2px; font-size: clamp(1.5rem, 2.6vw, 1.875rem); line-height: 1.4; text-wrap: balance; }
+.today-seg span { margin-top: 8px; color: #e4f2ed; font-size: 1.0625rem; }
+.today-seg strong { word-break: keep-all; overflow-wrap: anywhere; }
+.today-seg span { text-wrap: pretty; }
+.today-seg em { margin-top: auto; padding-top: 18px; font-size: 1.125rem; font-style: normal; font-weight: 650; }
+.today-seg em::after { content: ' →'; }
+.today-seg.is-done { flex: none; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 12px; padding: 14px 20px; background: var(--tint); color: var(--mint-strong); }
+.today-seg.is-done small { color: #33564f; }
+.today-seg.is-done strong { margin: 0; font-size: 1.125rem; }
+.today-seg.is-done em { margin: 0 0 0 auto; padding: 0; font-size: 1rem; }
+.today-seg.is-done em::before { content: '✓ '; }
+.today-seg.is-done em::after { content: ''; }
+.today-seg.is-next { border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.today-seg.is-next:hover { border-color: #9fb9b1; }
+.today-seg.is-next small, .today-seg.is-next span { color: var(--muted); }
+.today-seg.is-next em { color: var(--mint); font-size: 1.0625rem; }
+
+/* 三十格：一格一天，讀完變綠 */
+.month { padding: 16px 20px 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.month h3 { color: var(--muted); font-size: 1rem; font-weight: 600; }
+.month p a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.squares { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; margin: 4px 0 12px; padding: 0; list-style: none; }
+.squares a { display: grid; place-items: center; min-height: 44px; border: 1.5px solid #c3cec8; border-radius: 10px; color: var(--muted); font-weight: 650; font-variant-numeric: tabular-nums; text-decoration: none; }
+.squares a:hover { border-color: var(--mint); color: var(--mint); }
+.squares a[aria-current] { border: 2.5px solid var(--mint); color: var(--mint); }
+.squares a.is-done { border-color: var(--mint); background: var(--mint); color: #fff; }
+
+.home-units { margin-top: 36px; }
+.home-tip { color: var(--muted); }
+.subjects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; margin-top: 12px; }
+.home-subject { padding: 18px 8px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); scroll-margin-top: 16px; }
+.home-subject h3 { padding: 0 14px 6px; font-size: 1.1875rem; }
+.home-subject h4 { margin: 10px 14px 2px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9375rem; font-weight: 600; }
+.units { margin: 0; padding: 0; list-style: none; }
+.unit { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 5px 14px; border-radius: 10px; color: var(--ink); text-decoration: none; }
+.unit:hover { background: #f1f5f1; }
+.unit-title { font-weight: 600; }
+.is-rest .unit-title { font-weight: 500; }
+.unit.is-done .unit-title { color: var(--mint); }
+.home-extra { margin: 10px 14px 4px; padding-top: 10px; border-top: 1px solid var(--line); }
+.home-extra a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.unit-dots { display: flex; flex: none; gap: 5px; }
+.unit-dots i { width: 11px; height: 11px; border: 1.5px solid #a9b8b2; border-radius: 50%; }
+.unit-dots i.on { border-color: var(--mint); background: var(--mint); }
+
+.home-foot { margin-top: 36px; color: var(--muted); font-size: .9375rem; }
+.home-foot p + p { margin-top: 2px; }
+
+@media (max-width: 860px) {
+  .today-row, .subjects { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  /* 手機先看到今天，時間表排在後面 */
+  .home { display: flex; flex-direction: column; padding: 8px 14px 40px; }
+  .home-top { display: contents; }
+  .home-today { order: 1; margin-top: 18px; }
+  .home-times { order: 2; margin-top: 12px; }
+  .home-units { order: 3; margin-top: 30px; }
+  .home-foot { order: 4; }
+  .today-row, .subjects { gap: 12px; }
+  .home-subject { padding: 16px 0 10px; }
+  .today-seg { padding: 18px 18px 20px; }
+  .month { padding: 14px 12px 8px; }
+  .squares { gap: 4px; }
+  .home-times { width: 100%; padding: 12px 14px; }
+  .home-times dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
+}

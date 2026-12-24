@@ -1,0 +1,57 @@
+/* 名詞解釋（b90）：和考卷頁同一個樣子。 */
+:root { color-scheme: light; --shell: #f3f4ef; --panel: #fff; --ink: #17232d; --muted: #4f5d69; --line: #e1e4de; --mint: #11665a; --mint-strong: #0b4c43; --font: 'Segoe UI', 'Microsoft JhengHei UI', 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--shell); color: var(--ink); font: 17px/1.75 var(--font); }
+a { color: var(--mint); text-underline-offset: 3px; }
+h1, h2, p, dl, dd { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid #187766; outline-offset: 3px; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 60; padding: .5rem 1rem; background: var(--mint); color: #fff; }
+.skip-link:focus { left: 8px; top: 8px; }
+.terms { max-width: 1040px; margin: 0 auto; padding: 20px 24px 56px; }
+.terms:focus { outline: 0; }
+.terms h1 { font-size: clamp(1.75rem, 3.4vw, 2.25rem); line-height: 1.35; }
+.terms-head p { max-width: 46em; margin-top: 6px; }
+.terms-loading { padding: 12px 0; color: var(--muted); }
+
+.terms-pick { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.terms-pick button { min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.terms-pick button:hover { border-color: #9fb9b1; }
+.terms-pick [aria-pressed="true"] { border-color: var(--mint); background: var(--mint); color: #fff; font-weight: 650; }
+.terms-pick .terms-all { margin-left: auto; padding-right: 0; border-color: transparent; background: none; color: var(--mint); font-weight: 650; }
+
+/* 一類一張白紙，裡面一個名詞一列 */
+.terms-group { margin-top: 16px; padding: 22px 30px 12px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
+.terms-group h2 { padding-bottom: 8px; font-size: 1.375rem; line-height: 1.5; }
+.terms-group[hidden], .term[hidden] { display: none; }
+.term { border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.term > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto 14px; align-items: baseline; gap: 0 14px; min-height: 48px; padding: 10px 0; list-style: none; cursor: pointer; }
+.term > summary::-webkit-details-marker { display: none; }
+.term > summary::after { content: ''; grid-column: 3; justify-self: end; align-self: center; width: 8px; height: 8px; margin-right: 3px; border-right: 2px solid #8a96a0; border-bottom: 2px solid #8a96a0; transform: translateY(-2px) rotate(45deg); }
+.term[open] > summary::after { transform: translateY(2px) rotate(-135deg); }
+.term > summary:hover b { color: var(--mint); }
+.term-name { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.term-name b { font-weight: 650; }
+.term-name span { color: var(--muted); }
+.term-asked { color: #b3372f; font-size: .9375rem; font-weight: 650; white-space: nowrap; }
+.term-body { padding: 2px 0 16px; }
+.term-rows > div { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); gap: 0 10px; padding: 9px 0; border-top: 1px solid var(--line); }
+.term-rows dt { color: var(--mint-strong); font-weight: 650; }
+.term-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; }
+.term-links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.term-src { color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.terms-foot { margin-top: 30px; color: var(--muted); font-size: .9375rem; }
+@media (max-width: 640px) {
+  .terms { padding: 8px 14px 40px; }
+  .terms-group { margin-top: 12px; padding: 16px 14px 8px; border-radius: 14px; }
+  .terms-group h2 { font-size: 1.25rem; }
+  .terms-pick button { padding: 0 12px; font-size: 1rem; }
+  .terms-pick .terms-all { margin-left: 0; padding: 0; }
+  .term > summary { grid-template-columns: minmax(0, 1fr) 14px; }
+  .term > summary::after { grid-area: 1 / 2 / span 2 / 3; }
+  .term-asked { grid-column: 1; }
+  .term-body { padding: 0 0 12px; }
+  .term-rows > div { display: block; }
+}
+@media print { .terms-pick, .term-links { display: none; } .term { break-inside: avoid; } }

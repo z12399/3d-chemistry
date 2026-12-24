@@ -1,0 +1,49 @@
+/* 怎麼寫答案（b90）。答案卷的樣子在 answer-sheet.css。 */
+:root { color-scheme: light; --shell: #f3f4ef; --panel: #fff; --ink: #17232d; --muted: #4f5d69; --line: #e1e4de; --mint: #11665a; --mint-strong: #0b4c43; --tint: #e3f1ec; --font: 'Segoe UI', 'Microsoft JhengHei UI', 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--shell); color: var(--ink); font: 17px/1.8 var(--font); }
+a { color: var(--mint); text-underline-offset: 3px; }
+h1, h2, h3, h4, h5, p, ul, ol { margin: 0; }
+:focus-visible { outline: 3px solid #187766; outline-offset: 3px; }
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 60; padding: .5rem 1rem; background: var(--mint); color: #fff; }
+.skip-link:focus { left: 8px; top: 8px; }
+.write { max-width: 1040px; margin: 0 auto; padding: 20px 24px 56px; }
+.write:focus { outline: 0; }
+.write-head h1 { font-size: clamp(1.75rem, 3.4vw, 2.25rem); line-height: 1.35; }
+.write-head p { margin-top: 4px; font-size: 1.125rem; }
+.write-box { margin-top: 16px; padding: 24px 30px 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--panel); }
+.write-box h2 { font-size: 1.375rem; line-height: 1.5; }
+.write-table { width: 100%; max-width: 640px; margin-top: 10px; border-collapse: collapse; }
+.write-table th, .write-table td { padding: 8px 12px; border-top: 1px solid var(--line); text-align: left; }
+.write-table thead th { border-top: 0; color: var(--muted); font-size: .9375rem; font-weight: 600; }
+.write-steps { margin-top: 14px; padding-left: 1.5em; }
+.write-steps li { padding: 3px 0 3px .3em; }
+.write-steps li::marker { color: var(--mint); font-weight: 700; }
+.write-form { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 12px 0 14px; }
+.write-form span { display: flex; flex-direction: column; padding: 12px 14px; border-radius: 12px; background: var(--tint); color: var(--mint-strong); font-weight: 700; line-height: 1.5; }
+.write-form small { color: #33564f; font-size: .9375rem; font-weight: 400; }
+.write-compare { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 18px; align-items: start; margin-top: 12px; }
+.write-compare .as { margin-top: 0; }
+.write-ask { margin-top: 8px; padding-left: 14px; border-left: 3px solid #cdd3cc; }
+.write-bad { padding: 16px 18px; border: 1px dashed #cdd3cc; border-radius: 12px; }
+.write-bad h3 { font-size: 1.0625rem; }
+.write-bad p { margin-top: 6px; }
+.write-why { color: var(--muted); font-size: 1rem; }
+.write-types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 36px; margin-top: 8px; padding: 0; list-style: none; }
+.write-types li { padding: 16px 0; border-top: 1px solid var(--line); }
+.write-types li:nth-child(-n+2) { border-top: 0; }
+.write-types h3 { color: var(--mint-strong); font-size: 1.125rem; line-height: 1.5; }
+.write-types a { display: inline-flex; align-items: center; min-height: 40px; }
+.write-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 36px; }
+.write-check { margin-top: 8px; padding-left: 1.25em; }
+.write-check li { padding: 2px 0; }
+.write-check li::marker { color: var(--mint); }
+@media (max-width: 760px) {
+  .write { padding: 8px 14px 40px; }
+  .write-box { margin-top: 12px; padding: 18px 14px 20px; border-radius: 14px; }
+  .write-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .write-compare, .write-types, .write-two { grid-template-columns: minmax(0, 1fr); }
+  .write-types li:nth-child(2) { border-top: 1px solid var(--line); }
+  .write-table th, .write-table td { padding: 8px 6px; }
+}
